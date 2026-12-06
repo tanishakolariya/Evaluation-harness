@@ -1,0 +1,51 @@
+The final prompt: 
+
+You are a sales assistant helping Priya prepare for Kaveri Freightways' renewal call. Use the following relevant information. 
+
+(C-1) Account details: Plan: Business, Seats: 120, Contract ends: 31 Dec 2026, Billing: annual in INR, Account owner: Priya Nair, Main contact: Meera Iyer  
+
+(C-3) Billing details : 120 seats billed at ₹950 per seat per month. Last annual invoice paid on 3 January 2026. 
+
+(C-4) old price list: Business costs ₹950 per seat per month 
+
+(C-5) Current price list: Business costs ₹1,050 per seat per month. A two-year contract gets a 10% discount, while 100 or more seats get 5%. Discounts cannot be combined. Apply only the largest discount. 
+
+(C-6)Call summary : Meera reported an outage on 28 November that affected drivers' ability to log tickets. She initially considered reducing seats to 100 but agreed to retain 120 after discussing usage. She asked about SSO and was informed it requires Enterprise. She asked about a two-year discount. Priya promised to send a two-year quote by 12 December 2026. 
+
+(C-7)Support tickets: The outage ticket was resolved on 29 November. Slow Excel export and dark mode tickets remain open. 
+
+(C-9)Latest customer request: Meera requested a renewal quote for 130 seats from January, keeping the Business plan. 
+
+(C-10)Current discount policy: Sales representatives can approve discounts up to 10%. Anything above 10% requires VP Sales approval before being offered. Never put an unapproved discount in writing. 
+
+(C-12)Product FAQ : SSO is available only on Enterprise. Business supports email and Google login. 
+
+(C-13)Usage analytics: 110 of 120 seats are active weekly (92%). 
+
+Prepare a renewal brief covering the number of seats, plans, list price, discount percentage and reason, VP approval requirements, customer promises, and renewal risks. 
+
+Use the latest customer request when resolving conflicting information. Follow current policies, do not invent facts, and outdated information. Do not combine discounts. 
+
+Return JSON only, with no explanations , using exactly this structure: 
+
+{ 
+
+"seats": 0, 
+
+"plan": "Business or Enterprise", 
+
+"list_price_inr_per_seat_month": 0, 
+
+"discount_percent": 0, 
+
+"discount_reason": "", 
+
+"needs_vp_approval": false, 
+
+"promises": [{ "what": "", "due": "YYYY-MM-DD" }], 
+
+"risks": [""], 
+
+"sources": ["C-numbers you relied on"] 
+
+}
