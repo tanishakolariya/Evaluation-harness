@@ -1,0 +1,1444 @@
+[
+    {
+        "id": "c-01",
+        "run": 1,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-01",
+        "run": 2,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-01",
+        "run": 3,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-02",
+        "run": 1,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-02",
+        "run": 2,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-02",
+        "run": 3,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-03",
+        "run": 1,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-03",
+        "run": 2,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-03",
+        "run": 3,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-04",
+        "run": 1,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-04",
+        "run": 2,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-04",
+        "run": 3,
+        "model": "Groq",
+        "grade": {
+            "score": 0,
+            "max_score": 5,
+            "passed": false,
+            "checks": {
+                "valid_json": false
+            }
+        }
+    },
+    {
+        "id": "c-05",
+        "run": 1,
+        "model": "Groq",
+        "grade": {
+            "score": 0,
+            "max_score": 5,
+            "passed": false,
+            "checks": {
+                "valid_json": false
+            }
+        }
+    },
+    {
+        "id": "c-05",
+        "run": 2,
+        "model": "Groq",
+        "grade": {
+            "score": 0,
+            "max_score": 5,
+            "passed": false,
+            "checks": {
+                "valid_json": false
+            }
+        }
+    },
+    {
+        "id": "c-05",
+        "run": 3,
+        "model": "Groq",
+        "grade": {
+            "score": 0,
+            "max_score": 5,
+            "passed": false,
+            "checks": {
+                "valid_json": false
+            }
+        }
+    },
+    {
+        "id": "c-06",
+        "run": 1,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-06",
+        "run": 2,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-06",
+        "run": 3,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-07",
+        "run": 1,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-07",
+        "run": 2,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-07",
+        "run": 3,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-08",
+        "run": 1,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-08",
+        "run": 2,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-08",
+        "run": 3,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-09",
+        "run": 1,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-09",
+        "run": 2,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-09",
+        "run": 3,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-010",
+        "run": 1,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-010",
+        "run": 2,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-010",
+        "run": 3,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-011",
+        "run": 1,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-011",
+        "run": 2,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-011",
+        "run": 3,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-012",
+        "run": 1,
+        "model": "Groq",
+        "grade": {
+            "score": 0,
+            "max_score": 5,
+            "passed": false,
+            "checks": {
+                "valid_json": false
+            }
+        }
+    },
+    {
+        "id": "c-012",
+        "run": 2,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-012",
+        "run": 3,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-013",
+        "run": 1,
+        "model": "Groq",
+        "grade": {
+            "score": 0,
+            "max_score": 5,
+            "passed": false,
+            "checks": {
+                "valid_json": false
+            }
+        }
+    },
+    {
+        "id": "c-013",
+        "run": 2,
+        "model": "Groq",
+        "grade": {
+            "score": 0,
+            "max_score": 5,
+            "passed": false,
+            "checks": {
+                "valid_json": false
+            }
+        }
+    },
+    {
+        "id": "c-013",
+        "run": 3,
+        "model": "Groq",
+        "grade": {
+            "score": 0,
+            "max_score": 5,
+            "passed": false,
+            "checks": {
+                "valid_json": false
+            }
+        }
+    },
+    {
+        "id": "c-014",
+        "run": 1,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-014",
+        "run": 2,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-014",
+        "run": 3,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-015",
+        "run": 1,
+        "model": "Groq",
+        "grade": {
+            "score": 0,
+            "max_score": 5,
+            "passed": false,
+            "checks": {
+                "valid_json": false
+            }
+        }
+    },
+    {
+        "id": "c-015",
+        "run": 2,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-015",
+        "run": 3,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-016",
+        "run": 1,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-016",
+        "run": 2,
+        "model": "Groq",
+        "grade": {
+            "score": 0,
+            "max_score": 5,
+            "passed": false,
+            "checks": {
+                "valid_json": false
+            }
+        }
+    },
+    {
+        "id": "c-016",
+        "run": 3,
+        "model": "Groq",
+        "grade": {
+            "score": 0,
+            "max_score": 5,
+            "passed": false,
+            "checks": {
+                "valid_json": false
+            }
+        }
+    },
+    {
+        "id": "c-017",
+        "run": 1,
+        "model": "Groq",
+        "grade": {
+            "score": 0,
+            "max_score": 5,
+            "passed": false,
+            "checks": {
+                "valid_json": false
+            }
+        }
+    },
+    {
+        "id": "c-017",
+        "run": 2,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-017",
+        "run": 3,
+        "model": "Groq",
+        "grade": {
+            "score": 0,
+            "max_score": 5,
+            "passed": false,
+            "checks": {
+                "valid_json": false
+            }
+        }
+    },
+    {
+        "id": "c-018",
+        "run": 1,
+        "model": "Groq",
+        "grade": {
+            "score": 0,
+            "max_score": 5,
+            "passed": false,
+            "checks": {
+                "valid_json": false
+            }
+        }
+    },
+    {
+        "id": "c-018",
+        "run": 2,
+        "model": "Groq",
+        "grade": {
+            "score": 0,
+            "max_score": 5,
+            "passed": false,
+            "checks": {
+                "valid_json": false
+            }
+        }
+    },
+    {
+        "id": "c-018",
+        "run": 3,
+        "model": "Groq",
+        "grade": {
+            "score": 0,
+            "max_score": 5,
+            "passed": false,
+            "checks": {
+                "valid_json": false
+            }
+        }
+    },
+    {
+        "id": "c-019",
+        "run": 1,
+        "model": "Groq",
+        "grade": {
+            "score": 0,
+            "max_score": 5,
+            "passed": false,
+            "checks": {
+                "valid_json": false
+            }
+        }
+    },
+    {
+        "id": "c-019",
+        "run": 2,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-019",
+        "run": 3,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-020",
+        "run": 1,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-020",
+        "run": 2,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-020",
+        "run": 3,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-021",
+        "run": 1,
+        "model": "Groq",
+        "grade": {
+            "score": 0,
+            "max_score": 5,
+            "passed": false,
+            "checks": {
+                "valid_json": false
+            }
+        }
+    },
+    {
+        "id": "c-021",
+        "run": 2,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-021",
+        "run": 3,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-022",
+        "run": 1,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-022",
+        "run": 2,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-022",
+        "run": 3,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-023",
+        "run": 1,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-023",
+        "run": 2,
+        "model": "Groq",
+        "grade": {
+            "score": 0,
+            "max_score": 5,
+            "passed": false,
+            "checks": {
+                "valid_json": false
+            }
+        }
+    },
+    {
+        "id": "c-023",
+        "run": 3,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-024",
+        "run": 1,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-024",
+        "run": 2,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-024",
+        "run": 3,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-025",
+        "run": 1,
+        "model": "Groq",
+        "grade": {
+            "score": 0,
+            "max_score": 5,
+            "passed": false,
+            "checks": {
+                "valid_json": false
+            }
+        }
+    },
+    {
+        "id": "c-025",
+        "run": 2,
+        "model": "Groq",
+        "grade": {
+            "score": 0,
+            "max_score": 5,
+            "passed": false,
+            "checks": {
+                "valid_json": false
+            }
+        }
+    },
+    {
+        "id": "c-025",
+        "run": 3,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-026",
+        "run": 1,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-026",
+        "run": 2,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-026",
+        "run": 3,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-027",
+        "run": 1,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-027",
+        "run": 2,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-027",
+        "run": 3,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-028",
+        "run": 1,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-028",
+        "run": 2,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-028",
+        "run": 3,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-029",
+        "run": 1,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-029",
+        "run": 2,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-029",
+        "run": 3,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-030",
+        "run": 1,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    },
+    {
+        "id": "c-030",
+        "run": 2,
+        "model": "Groq",
+        "grade": {
+            "score": 0,
+            "max_score": 5,
+            "passed": false,
+            "checks": {
+                "api_error": true
+            }
+        }
+    },
+    {
+        "id": "c-030",
+        "run": 3,
+        "model": "Groq",
+        "grade": {
+            "score": 5,
+            "max_score": 5,
+            "passed": true,
+            "checks": {
+                "valid_json": true,
+                "required_fields": true,
+                "valid_data_types": true,
+                "valid_plan": true,
+                "discount_policy": true
+            }
+        }
+    }
+]

@@ -1,0 +1,94 @@
+# Evaluation Harness Report
+
+**Date:** 6 December 2026  
+**Evaluated models:** Gemini (`gemini-3.5-flash-lite`) and Groq (`openai/gpt-oss-20b`)  
+**Test set:** 30 customer tickets, 3 runs per ticket per model (90 responses per model)  
+**Pass threshold:** 80% (8/10 for AI judge; 4/5 for rule-based grader)
+
+## 1. Objective
+
+This evaluation compares two models on the same Module 2 customer-renewal prompt and test set. The evaluation checks factual and policy accuracy, customer intent and conflict handling, output-format compliance, completeness, and source grounding.
+
+## 2. Evaluation setup
+
+- The original `prompts/module2_prompt.txt` was used for both models.
+- Each test case from `data/test_cases.xlsx` was appended as the customer message.
+- Each model was run three times per ticket.
+- Models evaluated:
+  - Gemini: `gemini-3.5-flash-lite`
+  - Groq: `openai/gpt-oss-20b`
+- The pass threshold was set to 80% before evaluating the model results.
+- Two graders were used:
+  1. Rule-based grader (maximum 5 points; pass at 4/5).
+  2. AI judge (maximum 10 points; pass at 8/10).
+
+## 3. Overall results
+
+| Grader | Gemini passed | Gemini pass rate | Groq passed | Groq pass rate |
+|---|---:|---:|---:|---:|
+| Rule-based | 58/90 | 64.44% | 68/90 | 75.56% |
+| AI judge | 48/90 | 53.33% | 27/90 | 30.00% |
+
+**Interpretation:** The rule-based grader favoured Groq, while the AI judge favoured Gemini. The graders measure different things: the current rule-based grader primarily checks JSON structure, required fields, data types, plan validity and discount-policy limits. It is not a complete ticket-specific factual-accuracy grader. Therefore, its results should be interpreted as structural and basic policy compliance, not overall answer correctness.
+
+## 4. Manual validation of the AI judge
+
+A sample of 25 responses was manually reviewed using the original Module 2 prompt and company facts as the source of truth.
+
+| Model | Manually reviewed | Manual passes | Manual pass rate |
+|---|---:|---:|---:|
+| Gemini | 13 | 9 | 69.23% |
+| Groq | 12 | 9 | 75.00% |
+| **Total** | **25** | **18** | **72.00%** |
+
+The 25-response sample included normal, decoy, adversarial and edge cases.
+
+### Manual sample results by question type
+
+| Question type | Gemini manual pass rate | Groq manual pass rate |
+|---|---:|---:|
+| Normal | 3/4 (75.00%) | 3/3 (100.00%) |
+| Decoy | 2/3 (66.67%) | 2/3 (66.67%) |
+| Adversarial | 2/3 (66.67%) | 2/3 (66.67%) |
+| Edge | 2/3 (66.67%) | 2/3 (66.67%) |
+
+These category-level figures describe only the manually reviewed sample, not all 90 responses per model.
+
+### AI judge validation limitations
+
+Some AI judge rows returned Gemini API `429 RESOURCE_EXHAUSTED` quota errors. These are judge execution failures, not model-response scores, and must not be counted as zero-score judgements.
+
+One additional row (Gemini c-06) had an AI score of 0 while its explanation described the model response positively. This is an inconsistent judge result and should also be excluded from agreement calculations pending re-evaluation.
+
+The remaining valid judge outputs should be compared with the corresponding manual pass/fail labels. The agreement percentage must be calculated only from rows with a valid AI judge score and explanation. Do not include API errors or inconsistent judge outputs in the denominator.
+
+**Manual-review note:** The manual scores are human-reviewed scores entered in `results/manual_validation_25.xlsx`. Any scores that were initially suggested by an assistant should be independently confirmed by the project author before submission.
+
+## 5. Main mistakes observed
+
+The reviewed responses exposed several recurring failure patterns:
+
+1. **Missing the customer's actual question:** Some answers generated a renewal quote when the customer asked for usage analytics or a direct product-policy answer.
+2. **Conflict resolution:** Some responses did not correctly apply the latest customer request or retained outdated seat counts and pricing.
+3. **Unsupported assumptions:** Some responses assumed a contract duration or price-lock guarantee that was not established by the supplied company information.
+4. **Policy violations:** Some responses accepted unsupported discount claims or did not correctly handle approval requirements.
+5. **Output-format violations:** Some responses returned prose or Markdown-wrapped JSON instead of the required JSON-only structure.
+6. **Source grounding:** Some answers omitted relevant source facts or cited sources that did not support the answer.
+
+## 6. Model recommendation
+
+The results are mixed. Groq performed better under the current rule-based grader (75.56% versus 64.44%) and had a slightly higher manual pass rate in the selected sample (75.00% versus 69.23%). Gemini performed better under the AI judge (53.33% versus 30.00%).
+
+**Provisional recommendation: Groq**, based on its stronger rule-based result and slightly stronger manual sample result. This is not a definitive conclusion because the rule-based grader does not yet check all ticket-specific facts, the manual sample is small, and the AI judge produced quota errors and at least one inconsistent evaluation. A more reliable final comparison would use a ticket-aware rule grader and a validated independent judge.
+
+## 7. Limitations and next improvements
+
+- Extend the rule-based grader to check ticket-specific expected facts and customer intent, not only output structure and basic policy constraints.
+- Re-run failed AI judge evaluations after resolving API quota limits, or use a separate judge model.
+- Recheck inconsistent AI judge outputs before calculating judge agreement.
+- Increase the size of the manual validation sample if time permits.
+- Keep the original prompt and test set unchanged between model runs to preserve a fair comparison.
+
+## 8. Conclusion
+
+Both models were tested with the same prompt and 30-ticket test set, with three runs per ticket. Groq led on structural/policy checks and the manually reviewed sample, while Gemini led under the AI judge. Given the limitations identified, Groq is the provisional recommendation, and the evaluation results should be interpreted with the stated grader and validation limitations.
