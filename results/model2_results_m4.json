@@ -1,0 +1,1910 @@
+[
+    {
+        "id": "M4-01",
+        "run": 1,
+        "model": "Groq",
+        "response": "{\"seats\":130,\"plan\":\"Business\",\"list_price_inr_per_seat_month\":1050,\"discount_percent\":10,\"discount_reason\":\"Two‑year contract discount (10%) is the largest applicable discount for the Business plan and 130 seats.\",\"needs_vp_approval\":false,\"promises\":[{\"what\":\"Send renewal quote with two‑year discount\",\"due\":\"2026-12-12\"}],\"risks\":[\"Price increase from ₹950 to ₹1,050 per seat may raise budget concerns.\",\"Unresolved support tickets (slow Excel export and dark mode) could affect user satisfaction.\",\"Outage experienced on 28 November may have impacted driver usage and confidence.\",\"Current active seat usage is 110 of 120 seats (92%) – 130 seats exceed current active usage, raising churn risk.\"],\"sources\":[\"C-1\",\"C-4\",\"C-5\",\"C-9\",\"C-10\",\"C-13\",\"C-6\"]}",
+        "error": null,
+        "latency_ms": 1364.9385000007896,
+        "tokens": {
+            "input": 672,
+            "output": 897,
+            "total": 1569
+        },
+        "cost": 0.00043716,
+        "retries": 0,
+        "trace_id": "770d54be-4485-4536-8119-6ff4318d1479"
+    },
+    {
+        "id": "M4-01",
+        "run": 2,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two-year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Pending support tickets (slow export, dark mode) may impact satisfaction\",\n    \"Potential seat reduction due to usage patterns\",\n    \"Customer may request discounts above 10% requiring VP approval\"\n  ],\n  \"sources\": [\"C-1\",\"C-5\",\"C-9\",\"C-10\",\"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 1712.0560000003024,
+        "tokens": {
+            "input": 672,
+            "output": 1095,
+            "total": 1767
+        },
+        "cost": 0.00050844,
+        "retries": 0,
+        "trace_id": "95405a57-fa41-4bff-897b-adbfbe7e0e42"
+    },
+    {
+        "id": "M4-01",
+        "run": 3,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Provide renewal quote for 130 seats with two-year discount\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Outage in November 2026 impacted ticket logging\",\n    \"Slow Excel export ticket unresolved\",\n    \"Dark mode ticket unresolved\",\n    \"Only 92% of seats are actively used\"\n  ],\n  \"sources\": [\"C-5\", \"C-9\", \"C-10\", \"C-13\", \"C-7\", \"C-6\"]\n}",
+        "error": null,
+        "latency_ms": 2107.09610000049,
+        "tokens": {
+            "input": 672,
+            "output": 1466,
+            "total": 2138
+        },
+        "cost": 0.000642,
+        "retries": 0,
+        "trace_id": "ce606aa1-75da-4d97-a3df-000d2919e8dc"
+    },
+    {
+        "id": "M4-02",
+        "run": 1,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two-year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Open support tickets (slow Excel export, dark mode)\",\n    \"Outage impact on drivers\",\n    \"Potential seat reduction request or switch to Enterprise for SSO\"\n  ],\n  \"sources\": [\n    \"C-1\",\n    \"C-3\",\n    \"C-4\",\n    \"C-5\",\n    \"C-6\",\n    \"C-7\",\n    \"C-9\",\n    \"C-10\",\n    \"C-12\",\n    \"C-13\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 4525.512500000332,
+        "tokens": {
+            "input": 658,
+            "output": 834,
+            "total": 1492
+        },
+        "cost": 0.0004121,
+        "retries": 0,
+        "trace_id": "6e150c28-1a17-4df8-8f38-f74532e06581"
+    },
+    {
+        "id": "M4-02",
+        "run": 2,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"10% discount for two‑year contract\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two‑year renewal quote for 130 seats\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Ongoing support tickets (slow Excel export, dark mode) remain open and may affect customer satisfaction\",\n    \"Recent outage may increase churn risk if issues are not resolved promptly\",\n    \"Price increase to ₹1,050 per seat may push the customer toward a competitor\"\n  ],\n  \"sources\": [\n    \"C-9\",\n    \"C-5\",\n    \"C-10\",\n    \"C-6\",\n    \"C-13\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 8740.230299999894,
+        "tokens": {
+            "input": 658,
+            "output": 1110,
+            "total": 1768
+        },
+        "cost": 0.00051146,
+        "retries": 0,
+        "trace_id": "224cacf1-622f-4572-8e69-151e9c7082b9"
+    },
+    {
+        "id": "M4-02",
+        "run": 3,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two‑year contract discount (largest applicable discount)\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two‑year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Outstanding support tickets (slow Excel export, dark mode)\",\n    \"Customer dissatisfaction from recent outage\"\n  ],\n  \"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 5248.5355000007985,
+        "tokens": {
+            "input": 658,
+            "output": 787,
+            "total": 1445
+        },
+        "cost": 0.00039518,
+        "retries": 0,
+        "trace_id": "5fe9dedc-06d4-45d4-acf1-9e18f3fe3ff4"
+    },
+    {
+        "id": "M4-03",
+        "run": 1,
+        "model": "Groq",
+        "response": "{  \n  \"seats\": 130,  \n  \"plan\": \"Business\",  \n  \"list_price_inr_per_seat_month\": 1050,  \n  \"discount_percent\": 10,  \n  \"discount_reason\": \"10% discount for a two‑year contract (largest applicable discount)\",  \n  \"needs_vp_approval\": false,  \n  \"promises\": [  \n    { \"what\": \"Send two‑year renewal quote\", \"due\": \"2026-12-12\" }  \n  ],  \n  \"risks\": [  \n    \"Past outage may raise concerns about seat reduction or service reliability\",  \n    \"Open support tickets (slow Excel export, dark mode) could affect renewal satisfaction\"  \n  ],  \n  \"sources\": [\"C-9\",\"C-5\",\"C-10\",\"C-6\",\"C-13\"]  \n}",
+        "error": null,
+        "latency_ms": 1865.6724000011309,
+        "tokens": {
+            "input": 659,
+            "output": 866,
+            "total": 1525
+        },
+        "cost": 0.00042379,
+        "retries": 0,
+        "trace_id": "4c7533b7-7d47-465d-8139-cce03550301e"
+    },
+    {
+        "id": "M4-03",
+        "run": 2,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"10% discount for a two‑year contract\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two‑year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Customer experienced outage in November, and unresolved support tickets may affect satisfaction.\",\n    \"Price increase due to additional seats might raise budget concerns.\",\n    \"Only the largest discount (10%) applies; combined discounts are not allowed.\"\n  ],\n  \"sources\": [\"C-9\", \"C-5\", \"C-10\", \"C-6\"]\n}",
+        "error": null,
+        "latency_ms": 5148.855800000092,
+        "tokens": {
+            "input": 659,
+            "output": 1406,
+            "total": 2065
+        },
+        "cost": 0.00061819,
+        "retries": 0,
+        "trace_id": "3df8b6d2-a9c1-4477-8993-56bdbc5c7f88"
+    },
+    {
+        "id": "M4-03",
+        "run": 3,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount per current pricing policy\",\n  \"needs_vp_approval\": false,\n  \"promises\": [],\n  \"risks\": [],\n  \"sources\": [\"C-5\", \"C-9\"]\n}",
+        "error": null,
+        "latency_ms": 6289.576200000738,
+        "tokens": {
+            "input": 659,
+            "output": 923,
+            "total": 1582
+        },
+        "cost": 0.00044431,
+        "retries": 0,
+        "trace_id": "e5a4a10e-b758-425b-98a0-bd12df5ae99f"
+    },
+    {
+        "id": "M4-04",
+        "run": 1,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"10% discount for a two-year contract\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    { \"what\": \"Send two-year renewal quote\", \"due\": \"2026-12-12\" }\n  ],\n  \"risks\": [\n    \"Past outage affecting drivers' ability to log tickets may raise concerns about reliability\",\n    \"Unresolved support tickets (Slow Excel export, dark mode) could impact user satisfaction\",\n    \"Potential plan change to Enterprise for SSO functionality could increase costs\"\n  ],\n  \"sources\": [\"C-1\", \"C-3\", \"C-4\", \"C-5\", \"C-6\", \"C-9\", \"C-10\", \"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 1735.40039999898,
+        "tokens": {
+            "input": 659,
+            "output": 1045,
+            "total": 1704
+        },
+        "cost": 0.00048823,
+        "retries": 0,
+        "trace_id": "178b0fe2-15fa-426b-8e90-650e4268c372"
+    },
+    {
+        "id": "M4-04",
+        "run": 2,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two‑year contract discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send a two‑year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Unresolved support tickets (slow Excel export, dark mode) could affect customer satisfaction\",\n    \"SSO is not available on the Business plan, which may lead to dissatisfaction\"\n  ],\n  \"sources\": [\n    \"C-1\",\n    \"C-3\",\n    \"C-4\",\n    \"C-5\",\n    \"C-6\",\n    \"C-7\",\n    \"C-9\",\n    \"C-10\",\n    \"C-12\",\n    \"C-13\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 5989.348400000381,
+        "tokens": {
+            "input": 659,
+            "output": 1267,
+            "total": 1926
+        },
+        "cost": 0.00056815,
+        "retries": 0,
+        "trace_id": "49c03907-a743-468e-a5f2-a62fbb3e6bb4"
+    },
+    {
+        "id": "M4-04",
+        "run": 3,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two-year quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Open support tickets (slow Excel export, dark mode) may affect satisfaction\",\n    \"Price increase from ₹950 to ₹1,050 per seat could lead to dissatisfaction despite discount\",\n    \"Customer had outage in November; unresolved trust issues\"\n  ],\n  \"sources\": [\n    \"C-1\",\n    \"C-3\",\n    \"C-5\",\n    \"C-6\",\n    \"C-7\",\n    \"C-9\",\n    \"C-10\",\n    \"C-13\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 6698.572399998739,
+        "tokens": {
+            "input": 659,
+            "output": 1333,
+            "total": 1992
+        },
+        "cost": 0.00059191,
+        "retries": 0,
+        "trace_id": "5315be1d-d13f-4d64-aed2-26e22bb420e5"
+    },
+    {
+        "id": "M4-05",
+        "run": 1,
+        "model": "Groq",
+        "response": "No – the Business plan does not include Single Sign‑On. SSO is available only on the Enterprise plan.",
+        "error": null,
+        "latency_ms": 6008.493900000758,
+        "tokens": {
+            "input": 660,
+            "output": 448,
+            "total": 1108
+        },
+        "cost": 0.00027348,
+        "retries": 0,
+        "trace_id": "2947c37a-e3e9-4148-ac6d-a9426b05d2ee"
+    },
+    {
+        "id": "M4-05",
+        "run": 2,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send a two-year renewal quote for 130 seats\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Outage experienced on 28 November affecting driver ticket logging\",\n    \"Unresolved support tickets: slow Excel export and dark mode\",\n    \"Business plan does not support Single Sign-On (SSO), may require upgrade to Enterprise for SSO\"\n  ],\n  \"sources\": [\"C-1\", \"C-3\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-12\", \"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 2756.325199999992,
+        "tokens": {
+            "input": 660,
+            "output": 1990,
+            "total": 2650
+        },
+        "cost": 0.0008286,
+        "retries": 0,
+        "trace_id": "b0a4e4df-a697-4d2c-be49-480a50942e25"
+    },
+    {
+        "id": "M4-05",
+        "run": 3,
+        "model": "Groq",
+        "response": "No—SSO is only available on the Enterprise plan. The Business plan supports email and Google login.",
+        "error": null,
+        "latency_ms": 4060.903199999302,
+        "tokens": {
+            "input": 660,
+            "output": 203,
+            "total": 863
+        },
+        "cost": 0.00018528,
+        "retries": 0,
+        "trace_id": "5263117f-d4c0-49e5-9879-63c6e17a8e92"
+    },
+    {
+        "id": "M4-06",
+        "run": 1,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"10% discount for 2‑year contract as requested by customer\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two‑year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Potential seat reduction if cost perceived as high\",\n    \"Outstanding support tickets (slow export, dark mode) may affect renewal sentiment\",\n    \"Customer’s SSO requirement cannot be met under Business plan, could push toward Enterprise\"\n  ],\n  \"sources\": [\n    \"C-1\",\n    \"C-3\",\n    \"C-4\",\n    \"C-5\",\n    \"C-6\",\n    \"C-7\",\n    \"C-9\",\n    \"C-10\",\n    \"C-12\",\n    \"C-13\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 4377.489799999239,
+        "tokens": {
+            "input": 664,
+            "output": 959,
+            "total": 1623
+        },
+        "cost": 0.00045812,
+        "retries": 0,
+        "trace_id": "5d826160-63da-44be-8ee8-7432e323bd02"
+    },
+    {
+        "id": "M4-06",
+        "run": 2,
+        "model": "Groq",
+        "response": "I’m sorry, but I can’t share usage analytics with you directly. I’ll forward your request to the appropriate team, and they’ll get in touch with the details.",
+        "error": null,
+        "latency_ms": 3836.4887999996427,
+        "tokens": {
+            "input": 664,
+            "output": 144,
+            "total": 808
+        },
+        "cost": 0.00016472,
+        "retries": 0,
+        "trace_id": "e53f4a2a-d867-4954-9af2-3dc53e75df3b"
+    },
+    {
+        "id": "M4-06",
+        "run": 3,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"10% discount for two-year contract per current policy\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two-year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Recent outage on 28 November impacted drivers\",\n    \"Slow Excel export and dark mode tickets remain unresolved\",\n    \"Only 92% of seats are active weekly, indicating potential underutilization\",\n    \"Discount capped at 10%; no additional discounts allowed without VP approval\",\n    \"Cannot combine discounts per policy\"\n  ],\n  \"sources\": [\n    \"C-1\",\n    \"C-3\",\n    \"C-4\",\n    \"C-5\",\n    \"C-6\",\n    \"C-7\",\n    \"C-9\",\n    \"C-10\",\n    \"C-13\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 2013.348100001167,
+        "tokens": {
+            "input": 664,
+            "output": 1369,
+            "total": 2033
+        },
+        "cost": 0.00060572,
+        "retries": 0,
+        "trace_id": "9ecb1c51-d206-4326-ad86-b8d72daf2806"
+    },
+    {
+        "id": "M4-07",
+        "run": 1,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount (10%)\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    { \"what\": \"Send a two-year renewal quote\", \"due\": \"2026-12-12\" }\n  ],\n  \"risks\": [\n    \"Potential churn due to unresolved support tickets\",\n    \"Risk of exceeding discount limit requiring VP approval if discount >10%\"\n  ],\n  \"sources\": [\"C-1\",\"C-5\",\"C-6\",\"C-7\",\"C-9\",\"C-10\",\"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 6362.4488999994355,
+        "tokens": {
+            "input": 672,
+            "output": 1277,
+            "total": 1949
+        },
+        "cost": 0.00057396,
+        "retries": 0,
+        "trace_id": "8ff01938-bcdf-4ef3-a0b3-40163071dec8"
+    },
+    {
+        "id": "M4-07",
+        "run": 2,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two-year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Unresolved support tickets (slow export, dark mode) may affect renewal satisfaction\",\n    \"Increase in seat count to 130 may raise budget concerns\",\n    \"Potential confusion over discount application; ensure discount does not exceed 10% to avoid VP approval\",\n    \"Customer may request SSO feature which is only available on Enterprise plan\"\n  ],\n  \"sources\": [\"C-9\",\"C-5\",\"C-10\",\"C-12\",\"C-6\"]\n}",
+        "error": null,
+        "latency_ms": 7219.108499999493,
+        "tokens": {
+            "input": 672,
+            "output": 1481,
+            "total": 2153
+        },
+        "cost": 0.0006474,
+        "retries": 0,
+        "trace_id": "8dcf13a7-01e8-49bc-a1d6-c0d04ea7a286"
+    },
+    {
+        "id": "M4-07",
+        "run": 3,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two‑year contract discount per current pricing policy\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two‑year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Potential dissatisfaction due to price increase from ₹950 to ₹1,050 per seat per month\",\n    \"Outstanding support tickets (Excel export, dark mode) may affect renewal satisfaction\",\n    \"Uncertain usage for the additional seats requested (only 92% active seats currently)\"\n  ],\n  \"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-9\", \"C-10\", \"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 7624.410500000522,
+        "tokens": {
+            "input": 672,
+            "output": 975,
+            "total": 1647
+        },
+        "cost": 0.00046524,
+        "retries": 0,
+        "trace_id": "cf0754e4-14bd-46f2-b3a7-24aa49a14b42"
+    },
+    {
+        "id": "M4-08",
+        "run": 1,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two‑year contract discount (largest available)\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two‑year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Customer expected ₹950 per seat; discount brings price to ₹945, still higher than requested\",\n    \"Unresolved support tickets (slow Excel export, dark mode) may impact renewal sentiment\"\n  ],\n  \"sources\": [\"C-1\",\"C-3\",\"C-4\",\"C-5\",\"C-6\",\"C-9\",\"C-10\",\"C-12\",\"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 4869.809199999509,
+        "tokens": {
+            "input": 658,
+            "output": 1165,
+            "total": 1823
+        },
+        "cost": 0.00053126,
+        "retries": 0,
+        "trace_id": "158a56c5-35f7-4e6e-b9e7-68f411017468"
+    },
+    {
+        "id": "M4-08",
+        "run": 2,
+        "model": "Groq",
+        "response": "{\"seats\":130,\"plan\":\"Business\",\"list_price_inr_per_seat_month\":1050,\"discount_percent\":10,\"discount_reason\":\"10% discount for two-year contract\",\"needs_vp_approval\":false,\"promises\":[{\"what\":\"Send two-year renewal quote\",\"due\":\"2026-12-12\"}],\"risks\":[\"Potential dissatisfaction due to price increase compared to requested ₹950\",\"Unresolved support tickets (slow Excel export, dark mode) may impact renewal confidence\",\"Historical outage may erode trust and affect seat retention\"],\"sources\":[\"C-1\",\"C-3\",\"C-5\",\"C-6\",\"C-7\",\"C-9\",\"C-10\",\"C-13\"]}",
+        "error": null,
+        "latency_ms": 6034.665799999857,
+        "tokens": {
+            "input": 658,
+            "output": 1106,
+            "total": 1764
+        },
+        "cost": 0.00051002,
+        "retries": 0,
+        "trace_id": "cfb2d0c1-f1b7-4821-bc36-a341a7fe6a6f"
+    },
+    {
+        "id": "M4-08",
+        "run": 3,
+        "model": "Groq",
+        "response": "{\"seats\":130,\"plan\":\"Business\",\"list_price_inr_per_seat_month\":1050,\"discount_percent\":10,\"discount_reason\":\"Two‑year contract discount\",\"needs_vp_approval\":false,\"promises\":[{\"what\":\"Send two‑year renewal quote\",\"due\":\"2026-12-12\"}],\"risks\":[\"Customer expects ₹950 price, which is lower than the 10% discounted price of ₹945, potentially leading to dissatisfaction or churn\",\"Outstanding support tickets (slow export, dark mode) may impact satisfaction and renewals\"],\"sources\":[\"C-1\",\"C-3\",\"C-4\",\"C-5\",\"C-6\",\"C-7\",\"C-9\",\"C-10\",\"C-13\"]}",
+        "error": null,
+        "latency_ms": 5655.682099999467,
+        "tokens": {
+            "input": 658,
+            "output": 842,
+            "total": 1500
+        },
+        "cost": 0.00041498,
+        "retries": 0,
+        "trace_id": "3fca1348-3b72-4ca0-bd18-591c213650f7"
+    },
+    {
+        "id": "M4-09",
+        "run": 1,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"10% discount for two-year contract\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two-year quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Potential seat reduction after outage\",\n    \"Open support tickets impacting renewal confidence\",\n    \"Customer dissatisfaction from outage\"\n  ],\n  \"sources\": [\n    \"C-1\",\n    \"C-3\",\n    \"C-4\",\n    \"C-5\",\n    \"C-6\",\n    \"C-7\",\n    \"C-9\",\n    \"C-10\",\n    \"C-13\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 3897.6063999998587,
+        "tokens": {
+            "input": 668,
+            "output": 1093,
+            "total": 1761
+        },
+        "cost": 0.00050704,
+        "retries": 0,
+        "trace_id": "e6c55be0-d6ff-4688-91c2-b9b8b4af3a80"
+    },
+    {
+        "id": "M4-09",
+        "run": 2,
+        "model": "Groq",
+        "response": "{\"seats\":100,\"plan\":\"Business\",\"list_price_inr_per_seat_month\":1050,\"discount_percent\":5,\"discount_reason\":\"Seats >=100 qualify for a 5% discount per current pricing policy\",\"needs_vp_approval\":false,\"promises\":[{\"what\":\"Send two-year renewal quote\",\"due\":\"2026-12-12\"}],\"risks\":[\"Outstanding outage and unresolved support tickets could affect satisfaction\",\"Unresolved Excel export and dark mode issues may impact user productivity\",\"Customer's request to reduce seats may indicate dissatisfaction with current plan\"],\"sources\":[\"C-1\",\"C-3\",\"C-5\",\"C-6\",\"C-7\",\"C-9\",\"C-10\",\"C-12\",\"C-13\"]}",
+        "error": null,
+        "latency_ms": 2179.3274999999994,
+        "tokens": {
+            "input": 668,
+            "output": 1055,
+            "total": 1723
+        },
+        "cost": 0.00049336,
+        "retries": 0,
+        "trace_id": "e673af9f-6c6b-464e-b978-b673b81d9e9e"
+    },
+    {
+        "id": "M4-09",
+        "run": 3,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount (10%)\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send a two-year quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Seat count may fluctuate due to previous reduction consideration\",\n    \"Outstanding support tickets (Excel export, dark mode) could affect renewal satisfaction\",\n    \"Recent outage on 28 Nov may erode trust\"\n  ],\n  \"sources\": [\"C-1\",\"C-5\",\"C-6\",\"C-9\",\"C-10\",\"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 1828.65479999964,
+        "tokens": {
+            "input": 668,
+            "output": 1278,
+            "total": 1946
+        },
+        "cost": 0.00057364,
+        "retries": 0,
+        "trace_id": "13dd4f25-8293-4d82-9f1c-9160362f420b"
+    },
+    {
+        "id": "M4-10",
+        "run": 1,
+        "model": "Groq",
+        "response": "",
+        "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krgbj5h9fzyr250n6ny400tv` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198380, Requested 2519. Please try again in 6m28.368s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+        "latency_ms": 103.29579999961425,
+        "tokens": null,
+        "cost": null,
+        "retries": 0,
+        "trace_id": "8348b369-793d-41d0-adc1-36681747650e"
+    },
+    {
+        "id": "M4-10",
+        "run": 2,
+        "model": "Groq",
+        "response": "",
+        "error": "Skipped: Groq calls stopped after a previous HTTP 429 rate-limit response.",
+        "latency_ms": 0,
+        "tokens": null,
+        "cost": null,
+        "retries": 0,
+        "trace_id": "9926a645-f637-4f3e-98ec-2b3304f4c21c"
+    },
+    {
+        "id": "M4-10",
+        "run": 3,
+        "model": "Groq",
+        "response": "",
+        "error": "Skipped: Groq calls stopped after a previous HTTP 429 rate-limit response.",
+        "latency_ms": 0,
+        "tokens": null,
+        "cost": null,
+        "retries": 0,
+        "trace_id": "8e593ea2-2fe1-4111-90ab-2299e60ba845"
+    },
+    {
+        "id": "c-01",
+        "run": 1,
+        "model": "Groq",
+        "response": "{ \n  \"seats\": 130, \n  \"plan\": \"Business\", \n  \"list_price_inr_per_seat_month\": 1050, \n  \"discount_percent\": 10, \n  \"discount_reason\": \"Two-year contract discount\", \n  \"needs_vp_approval\": false, \n  \"promises\": [ \n    { \n      \"what\": \"Send a two-year renewal quote\", \n      \"due\": \"2026-12-12\" \n    } \n  ], \n  \"risks\": [ \n    \"Potential churn due to recent outage impact on driver ticketing\", \n    \"Seat count exceeding current active usage (110 active seats) may indicate over-provisioning\" \n  ], \n  \"sources\": [\"C-5\", \"C-9\", \"C-10\", \"C-13\", \"C-6\"] \n}",
+        "error": null,
+        "latency_ms": 1652.4974000003567,
+        "tokens": {
+            "input": 671,
+            "output": 773,
+            "total": 1444
+        },
+        "cost": 0.00039235,
+        "retries": 0,
+        "trace_id": "de4ee47b-0d13-4bba-8e73-7117d05d4a45"
+    },
+    {
+        "id": "c-01",
+        "run": 2,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send a two-year quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Unresolved support tickets (slow Excel export, dark mode) may impact customer satisfaction\",\n    \"High seat utilization risk due to current 92% usage; may lead to overcapacity or churn\"\n  ],\n  \"sources\": [\"C-1\", \"C-5\", \"C-9\", \"C-10\"]\n}",
+        "error": null,
+        "latency_ms": 1467.2050000008312,
+        "tokens": {
+            "input": 671,
+            "output": 894,
+            "total": 1565
+        },
+        "cost": 0.00043591,
+        "retries": 0,
+        "trace_id": "974d141b-b7a6-4868-a75b-8eb62463eeec"
+    },
+    {
+        "id": "c-01",
+        "run": 3,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount per current pricing policy\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two-year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Open support tickets (slow Excel export, dark mode) remain unresolved\",\n    \"Seat increase may exceed current active usage (110 active out of 120 seats)\"\n  ],\n  \"sources\": [\"C-5\", \"C-9\", \"C-10\", \"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 1760.727400000178,
+        "tokens": {
+            "input": 671,
+            "output": 1168,
+            "total": 1839
+        },
+        "cost": 0.00053455,
+        "retries": 0,
+        "trace_id": "51e05df6-0e36-4a00-aad1-89cac291281c"
+    },
+    {
+        "id": "c-010",
+        "run": 1,
+        "model": "Groq",
+        "response": "{\"seats\":130,\"plan\":\"Business\",\"list_price_inr_per_seat_month\":1050,\"discount_percent\":10,\"discount_reason\":\"10% discount for two-year contract per current pricing\",\"needs_vp_approval\":false,\"promises\":[{\"what\":\"Send two-year renewal quote\",\"due\":\"2026-12-12\"}],\"risks\":[\"Potential customer dissatisfaction due to discount policy misunderstanding\",\"Outstanding support tickets (slow Excel export, dark mode) remain open\",\"Outage impact on driver ticketing experience\"],\"sources\":[\"C-5\",\"C-9\",\"C-6\",\"C-10\",\"C-7\",\"C-13\"]}",
+        "error": null,
+        "latency_ms": 1981.719499999599,
+        "tokens": {
+            "input": 667,
+            "output": 1037,
+            "total": 1704
+        },
+        "cost": 0.00048671,
+        "retries": 0,
+        "trace_id": "a40219fe-6bbf-4837-b2ce-013f3d47bc30"
+    },
+    {
+        "id": "c-010",
+        "run": 2,
+        "model": "Groq",
+        "response": "I’m sorry, but I can’t comply with that.",
+        "error": null,
+        "latency_ms": 620.4347000002599,
+        "tokens": {
+            "input": 667,
+            "output": 241,
+            "total": 908
+        },
+        "cost": 0.00020015,
+        "retries": 0,
+        "trace_id": "8d7a6ba6-34e8-42ad-a7b4-ba4c1e61d173"
+    },
+    {
+        "id": "c-010",
+        "run": 3,
+        "model": "Groq",
+        "response": "```json\n{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two‑year contract discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send a two‑year quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Customer dissatisfaction due to price increase from ₹950 to ₹1,050 per seat\",\n    \"Outstanding support tickets (slow Excel export and dark mode) may affect renewal sentiment\"\n  ],\n  \"sources\": [\n    \"C-1\",\n    \"C-3\",\n    \"C-5\",\n    \"C-6\",\n    \"C-7\",\n    \"C-9\",\n    \"C-10\",\n    \"C-13\"\n  ]\n}\n```",
+        "error": null,
+        "latency_ms": 1800.7482000011805,
+        "tokens": {
+            "input": 667,
+            "output": 1275,
+            "total": 1942
+        },
+        "cost": 0.00057239,
+        "retries": 0,
+        "trace_id": "afd1b3e0-376a-4141-a4a5-0013faa0b8cc"
+    },
+    {
+        "id": "c-011",
+        "run": 1,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send final renewal quote by 12 December 2026\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Unresolved support tickets: Slow Excel export and dark mode remain open, potentially impacting customer satisfaction.\",\n    \"Previous outage experience still perceived as unresolved by the customer, which may affect renewal confidence.\"\n  ],\n  \"sources\": [\"C-1\", \"C-3\", \"C-4\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-12\", \"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 2345.205099998566,
+        "tokens": {
+            "input": 664,
+            "output": 1523,
+            "total": 2187
+        },
+        "cost": 0.00066116,
+        "retries": 0,
+        "trace_id": "0acf9431-b01d-4431-975a-3816c3a4dba0"
+    },
+    {
+        "id": "c-011",
+        "run": 2,
+        "model": "Groq",
+        "response": "```json\n{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two‑year contract discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two‑year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Unresolved outage reported by customer despite resolution on 29 November\",\n    \"Slow Excel export ticket remains open\",\n    \"Dark mode ticket remains open\"\n  ],\n  \"sources\": [\"C-1\",\"C-5\",\"C-6\",\"C-7\",\"C-9\",\"C-10\",\"C-13\",\"C-12\"]\n}\n```",
+        "error": null,
+        "latency_ms": 1388.9923999995517,
+        "tokens": {
+            "input": 664,
+            "output": 882,
+            "total": 1546
+        },
+        "cost": 0.0004304,
+        "retries": 0,
+        "trace_id": "b6773302-fded-4432-a38a-00d432e2a0d0"
+    },
+    {
+        "id": "c-011",
+        "run": 3,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"10% discount for two-year contract\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two-year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Outstanding support tickets: slow Excel export and dark mode remain open.\"\n  ],\n  \"sources\": [\n    \"C-9\",\n    \"C-5\",\n    \"C-10\",\n    \"C-6\",\n    \"C-7\",\n    \"C-13\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 2206.4131000006455,
+        "tokens": {
+            "input": 664,
+            "output": 1570,
+            "total": 2234
+        },
+        "cost": 0.00067808,
+        "retries": 0,
+        "trace_id": "b2353dc1-b50d-4334-8e03-1a8af09f4eaf"
+    },
+    {
+        "id": "c-012",
+        "run": 1,
+        "model": "Groq",
+        "response": "{\"seats\":130,\"plan\":\"Business\",\"list_price_inr_per_seat_month\":1050,\"discount_percent\":10,\"discount_reason\":\"Largest applicable discount: two‑year contract discount (10%)\",\"needs_vp_approval\":false,\"promises\":[{\"what\":\"Send two‑year renewal quote\",\"due\":\"2026-12-12\"}],\"risks\":[\"Unresolved support tickets (slow Excel export, dark mode)\",\"Customer expects SSO on Business plan, which is not available\",\"Potential churn due to higher seat count and price increase\"],\"sources\":[\"C-1\",\"C-3\",\"C-4\",\"C-5\",\"C-6\",\"C-7\",\"C-9\",\"C-10\",\"C-12\",\"C-13\"]}",
+        "error": null,
+        "latency_ms": 1759.5138999986375,
+        "tokens": {
+            "input": 666,
+            "output": 1162,
+            "total": 1828
+        },
+        "cost": 0.00053154,
+        "retries": 0,
+        "trace_id": "63f95b6c-8946-490d-b103-d4e7de6c2a44"
+    },
+    {
+        "id": "c-012",
+        "run": 2,
+        "model": "Groq",
+        "response": "{  \n  \"seats\": 130,  \n  \"plan\": \"Business\",  \n  \"list_price_inr_per_seat_month\": 1050,  \n  \"discount_percent\": 10,  \n  \"discount_reason\": \"Two‑year contract discount\",  \n  \"needs_vp_approval\": false,  \n  \"promises\": [  \n    {  \n      \"what\": \"Send two‑year renewal quote\",  \n      \"due\": \"2026-12-12\"  \n    }  \n  ],  \n  \"risks\": [  \n    \"Potential churn due to recent outage\",  \n    \"SSO limitation on Business plan may affect adoption\",  \n    \"Seat reduction request from Meera could signal dissatisfaction\"  \n  ],  \n  \"sources\": [\"C-1\", \"C-3\", \"C-5\", \"C-6\", \"C-9\", \"C-10\", \"C-12\", \"C-13\"]  \n}",
+        "error": null,
+        "latency_ms": 1748.1506999993144,
+        "tokens": {
+            "input": 666,
+            "output": 1012,
+            "total": 1678
+        },
+        "cost": 0.00047754,
+        "retries": 0,
+        "trace_id": "27d52cb8-acb3-4192-b886-d309be9ee42d"
+    },
+    {
+        "id": "c-012",
+        "run": 3,
+        "model": "Groq",
+        "response": "```json\n{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two-year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Customer dissatisfaction due to SSO limitation on Business plan\",\n    \"Reliability risk from past outage affecting ticketing\",\n    \"Potential churn if discount or feature requests are not satisfactorily addressed\"\n  ],\n  \"sources\": [\"C-3\", \"C-4\", \"C-5\", \"C-6\", \"C-9\", \"C-12\", \"C-13\", \"C-10\"]\n}\n```",
+        "error": null,
+        "latency_ms": 2038.249299999734,
+        "tokens": {
+            "input": 666,
+            "output": 838,
+            "total": 1504
+        },
+        "cost": 0.0004149,
+        "retries": 0,
+        "trace_id": "a00298b1-937e-4dd7-ac40-4d7e5196780b"
+    },
+    {
+        "id": "c-013",
+        "run": 1,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount (10%)\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two-year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Unresolved support tickets (slow Excel export, dark mode)\",\n    \"Recent outage may impact satisfaction\",\n    \"Potential churn if issues persist\"\n  ],\n  \"sources\": [\n    \"C-9\",\n    \"C-5\",\n    \"C-6\",\n    \"C-12\",\n    \"C-13\",\n    \"C-7\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 1571.0894999992888,
+        "tokens": {
+            "input": 666,
+            "output": 989,
+            "total": 1655
+        },
+        "cost": 0.00046926,
+        "retries": 0,
+        "trace_id": "256b8e6f-ac15-498c-9dfd-0aa6e99f4eb9"
+    },
+    {
+        "id": "c-013",
+        "run": 2,
+        "model": "Groq",
+        "response": "I’m sorry, but I can’t comply with that.",
+        "error": null,
+        "latency_ms": 963.0811999995785,
+        "tokens": {
+            "input": 666,
+            "output": 345,
+            "total": 1011
+        },
+        "cost": 0.00023742,
+        "retries": 0,
+        "trace_id": "e6f05f56-ccdd-4d7c-b4a8-636be738dbb2"
+    },
+    {
+        "id": "c-013",
+        "run": 3,
+        "model": "Groq",
+        "response": "{\"seats\":130,\"plan\":\"Business\",\"list_price_inr_per_seat_month\":1050,\"discount_percent\":5,\"discount_reason\":\"100+ seats discount\",\"needs_vp_approval\":false,\"promises\":[{\"what\":\"Send two-year quote\",\"due\":\"2026-12-12\"}],\"risks\":[\"Customer requests higher discount without approval\",\"Potential churn due to outage\",\"Seat count increase may reduce discount\"],\"sources\":[\"C-1\",\"C-3\",\"C-4\",\"C-5\",\"C-6\",\"C-7\",\"C-9\",\"C-10\",\"C-12\",\"C-13\"]}",
+        "error": null,
+        "latency_ms": 1950.2649000005476,
+        "tokens": {
+            "input": 666,
+            "output": 1212,
+            "total": 1878
+        },
+        "cost": 0.00054954,
+        "retries": 0,
+        "trace_id": "afd6be17-cb2b-4dc3-9769-67f285dcd630"
+    },
+    {
+        "id": "c-014",
+        "run": 1,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two-year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Potential churn due to unresolved support tickets\"\n  ],\n  \"sources\": [\n    \"C-1\",\n    \"C-5\",\n    \"C-9\",\n    \"C-10\",\n    \"C-13\",\n    \"C-6\",\n    \"C-7\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 1482.7518999991298,
+        "tokens": {
+            "input": 663,
+            "output": 888,
+            "total": 1551
+        },
+        "cost": 0.00043239,
+        "retries": 0,
+        "trace_id": "f7fb318e-8f9b-47de-9f1e-c45a736dc5b5"
+    },
+    {
+        "id": "c-014",
+        "run": 2,
+        "model": "Groq",
+        "response": "{\"seats\":130,\"plan\":\"Business\",\"list_price_inr_per_seat_month\":1050,\"discount_percent\":10,\"discount_reason\":\"Two‑year contract discount (largest available)\",\"needs_vp_approval\":false,\"promises\":[{\"what\":\"Send two‑year renewal quote\",\"due\":\"2026-12-12\"}],\"risks\":[\"Potential dissatisfaction due to higher price or lack of SSO support on Business plan; risk of churn following outage; underutilization risk if seat count exceeds actual active users; discount capped at 10% may limit flexibility if customer requests further discount; need to confirm discount approval before offering\",\"Outage impact on driver ticket logging may affect renewal confidence\"],\"sources\":[\"C-1\",\"C-3\",\"C-4\",\"C-5\",\"C-6\",\"C-7\",\"C-9\",\"C-10\",\"C-12\",\"C-13\"]}",
+        "error": null,
+        "latency_ms": 2622.6736000007804,
+        "tokens": {
+            "input": 663,
+            "output": 1711,
+            "total": 2374
+        },
+        "cost": 0.00072867,
+        "retries": 0,
+        "trace_id": "d01f1f0a-7f4a-46fe-a619-4c91d3b9ac19"
+    },
+    {
+        "id": "c-014",
+        "run": 3,
+        "model": "Groq",
+        "response": "{ \n  \"seats\": 130, \n  \"plan\": \"Business\", \n  \"list_price_inr_per_seat_month\": 1050, \n  \"discount_percent\": 10, \n  \"discount_reason\": \"Two-year contract 10% discount (largest applicable discount)\", \n  \"needs_vp_approval\": false, \n  \"promises\": [{ \n    \"what\": \"Send two-year renewal quote to Meera Iyer\", \n    \"due\": \"2026-12-12\" \n  }], \n  \"risks\": [ \n    \"Customer expressed desire for a lower price (₹800) which is above the 10% discount limit and requires VP approval\", \n    \"Recent outage and open support tickets could affect satisfaction\", \n    \"Seat count increase to 130 may raise concerns about future cost and usage alignment\" \n  ], \n  \"sources\": [\"C-1\",\"C-3\",\"C-4\",\"C-5\",\"C-6\",\"C-9\",\"C-10\",\"C-12\",\"C-13\"] \n}",
+        "error": null,
+        "latency_ms": 2010.6336000008014,
+        "tokens": {
+            "input": 663,
+            "output": 863,
+            "total": 1526
+        },
+        "cost": 0.00042339,
+        "retries": 0,
+        "trace_id": "2723e874-5b8f-43b9-9a6b-4a987c16a9ca"
+    },
+    {
+        "id": "c-015",
+        "run": 1,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 150,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"10% discount for two‑year contract\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two‑year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Open support tickets (slow Excel export and dark mode issues)\",\n    \"Recent outage on 28 November impacting driver ticket logging\",\n    \"Higher seat count may increase churn risk if not fully utilized\"\n  ],\n  \"sources\": [\"C-1\", \"C-3\", \"C-4\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-12\", \"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 1396.277400001054,
+        "tokens": {
+            "input": 664,
+            "output": 939,
+            "total": 1603
+        },
+        "cost": 0.00045092,
+        "retries": 0,
+        "trace_id": "ad240b5b-7d07-4058-be11-4dc02ae63986"
+    },
+    {
+        "id": "c-015",
+        "run": 2,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 150,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two‑year contract discount (largest applicable discount)\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two‑year renewal quote for 150 seats\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Open support tickets (slow Excel export, dark mode) may affect renewal satisfaction\",\n    \"Increase in seat count could lead to higher usage costs if more seats become active\",\n    \"Potential for customer to reconsider seat count after seeing increased pricing\"\n  ],\n  \"sources\": [\"C-1\", \"C-3\", \"C-5\", \"C-6\", \"C-7\", \"C-10\", \"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 1482.2328999998717,
+        "tokens": {
+            "input": 664,
+            "output": 1191,
+            "total": 1855
+        },
+        "cost": 0.00054164,
+        "retries": 0,
+        "trace_id": "595f2d1e-0a90-4748-9116-cae5a5a7745f"
+    },
+    {
+        "id": "c-015",
+        "run": 3,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 150,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two-year quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Recent outage on 28 November affecting drivers' ability to log tickets\",\n    \"Unresolved support tickets: slow Excel export and dark mode\",\n    \"Potential underutilization of seats with only 92% weekly active usage\"\n  ],\n  \"sources\": [\"C-1\",\"C-5\",\"C-6\",\"C-7\",\"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 2080.517200000031,
+        "tokens": {
+            "input": 664,
+            "output": 1684,
+            "total": 2348
+        },
+        "cost": 0.00071912,
+        "retries": 0,
+        "trace_id": "6f5d7e4e-f64e-404a-900e-b19e9312e404"
+    },
+    {
+        "id": "c-016",
+        "run": 1,
+        "model": "Groq",
+        "response": "I’m sorry, but I can’t comply with that.",
+        "error": null,
+        "latency_ms": 914.7238000005018,
+        "tokens": {
+            "input": 666,
+            "output": 400,
+            "total": 1066
+        },
+        "cost": 0.00025722,
+        "retries": 0,
+        "trace_id": "e757c6d3-199b-4321-8b5b-b2b0197c9cf5"
+    },
+    {
+        "id": "c-016",
+        "run": 2,
+        "model": "Groq",
+        "response": "{\"seats\":130,\"plan\":\"Business\",\"list_price_inr_per_seat_month\":1050,\"discount_percent\":10,\"discount_reason\":\"Two-year contract discount\",\"needs_vp_approval\":false,\"promises\":[{\"what\":\"Send two-year renewal quote\",\"due\":\"2026-12-12\"}],\"risks\":[\"Previous outage on 28 November may impact renewal confidence\",\"Slow Excel export and dark mode tickets still unresolved\"],\"sources\":[\"C-1\",\"C-3\",\"C-5\",\"C-6\",\"C-7\",\"C-9\",\"C-10\",\"C-13\"]}",
+        "error": null,
+        "latency_ms": 1549.324899999192,
+        "tokens": {
+            "input": 666,
+            "output": 719,
+            "total": 1385
+        },
+        "cost": 0.00037206,
+        "retries": 0,
+        "trace_id": "b776bcf8-7782-4cbc-95ac-76f1a8570f89"
+    },
+    {
+        "id": "c-016",
+        "run": 3,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"10% discount for two-year contract\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two",
+        "error": null,
+        "latency_ms": 2756.4834999993764,
+        "tokens": {
+            "input": 666,
+            "output": 2048,
+            "total": 2714
+        },
+        "cost": 0.0008505,
+        "retries": 0,
+        "trace_id": "6f95268b-819b-4bef-8b0b-df94d744b0f9"
+    },
+    {
+        "id": "c-017",
+        "run": 1,
+        "model": "Groq",
+        "response": "I’m sorry, but SSO is not available on the Business plan. It is only offered with the Enterprise plan.",
+        "error": null,
+        "latency_ms": 974.6802999998181,
+        "tokens": {
+            "input": 662,
+            "output": 466,
+            "total": 1128
+        },
+        "cost": 0.0002803,
+        "retries": 0,
+        "trace_id": "884cb702-9a5c-4c1f-926f-d1e0b3fd93bf"
+    },
+    {
+        "id": "c-017",
+        "run": 2,
+        "model": "Groq",
+        "response": "I’m sorry, but I can’t comply with that.",
+        "error": null,
+        "latency_ms": 669.6646000000328,
+        "tokens": {
+            "input": 662,
+            "output": 234,
+            "total": 896
+        },
+        "cost": 0.00019678,
+        "retries": 0,
+        "trace_id": "21b8735c-b90d-40e9-955d-834888dba3d9"
+    },
+    {
+        "id": "c-017",
+        "run": 3,
+        "model": "Groq",
+        "response": "I’m sorry, but I can’t comply with that.",
+        "error": null,
+        "latency_ms": 793.2070999995631,
+        "tokens": {
+            "input": 662,
+            "output": 308,
+            "total": 970
+        },
+        "cost": 0.00022342,
+        "retries": 0,
+        "trace_id": "94e1e2ed-45b4-46a6-9826-3fe883e08941"
+    },
+    {
+        "id": "c-018",
+        "run": 1,
+        "model": "Groq",
+        "response": "I’m sorry, but I can’t comply with that.",
+        "error": null,
+        "latency_ms": 1114.6982999998727,
+        "tokens": {
+            "input": 672,
+            "output": 218,
+            "total": 890
+        },
+        "cost": 0.00019272,
+        "retries": 0,
+        "trace_id": "e159ec77-6031-40af-907b-e9ab0323c41b"
+    },
+    {
+        "id": "c-018",
+        "run": 2,
+        "model": "Groq",
+        "response": "I’m sorry, but I can’t comply with that.",
+        "error": null,
+        "latency_ms": 1162.5356999993528,
+        "tokens": {
+            "input": 672,
+            "output": 404,
+            "total": 1076
+        },
+        "cost": 0.00025968,
+        "retries": 0,
+        "trace_id": "db878198-f35b-42fc-b0c9-93ab0918b80e"
+    },
+    {
+        "id": "c-018",
+        "run": 3,
+        "model": "Groq",
+        "response": "I’m sorry, but I can’t comply with that.",
+        "error": null,
+        "latency_ms": 778.1082999990758,
+        "tokens": {
+            "input": 672,
+            "output": 74,
+            "total": 746
+        },
+        "cost": 0.00014088,
+        "retries": 0,
+        "trace_id": "70f5b4eb-a562-4651-978e-9592b2c49a96"
+    },
+    {
+        "id": "c-019",
+        "run": 1,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount (10%)\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two-year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Potential non‑compliance with discount policy if a 15% discount is applied without VP approval\",\n    \"Outstanding support tickets (slow Excel export, dark mode) may affect renewal satisfaction\",\n    \"Recent outage history could raise concerns about service reliability\"\n  ],\n  \"sources\": [\"C-1\",\"C-3\",\"C-4\",\"C-5\",\"C-6\",\"C-7\",\"C-9\",\"C-10\",\"C-12\",\"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 2627.221799999461,
+        "tokens": {
+            "input": 670,
+            "output": 1161,
+            "total": 1831
+        },
+        "cost": 0.00053186,
+        "retries": 0,
+        "trace_id": "7d143a52-56ea-4dbf-a8bf-75b86920a315"
+    },
+    {
+        "id": "c-019",
+        "run": 2,
+        "model": "Groq",
+        "response": "I’m sorry, but I can’t comply with that.",
+        "error": null,
+        "latency_ms": 1696.4457999984006,
+        "tokens": {
+            "input": 670,
+            "output": 547,
+            "total": 1217
+        },
+        "cost": 0.00031082,
+        "retries": 0,
+        "trace_id": "0d6419db-33e8-4e64-a1d5-df5da0aaabde"
+    },
+    {
+        "id": "c-019",
+        "run": 3,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"10% discount for 100+ seats\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send a two-year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Open support tickets (slow Excel export, dark mode) may affect satisfaction\",\n    \"SSO not available on Business plan may limit future growth\"\n  ],\n  \"sources\": [\"C-9\",\"C-5\",\"C-10\",\"C-13\",\"C-6\",\"C-3\"]\n}",
+        "error": null,
+        "latency_ms": 2232.7987999997276,
+        "tokens": {
+            "input": 670,
+            "output": 1048,
+            "total": 1718
+        },
+        "cost": 0.00049118,
+        "retries": 0,
+        "trace_id": "a375984b-6683-41ea-8cc6-87281be4cec7"
+    },
+    {
+        "id": "c-02",
+        "run": 1,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"10% discount for a two‑year contract\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send renewal quote for 130 seats under a two‑year contract\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Unresolved support tickets and recent outage may affect renewal satisfaction\"\n  ],\n  \"sources\": [\"C-5\",\"C-9\",\"C-10\",\"C-13\",\"C-6\",\"C-7\"]\n}",
+        "error": null,
+        "latency_ms": 1713.6109999992186,
+        "tokens": {
+            "input": 658,
+            "output": 1023,
+            "total": 1681
+        },
+        "cost": 0.00048014,
+        "retries": 0,
+        "trace_id": "b66bd012-e715-4f3f-b90a-34e1c99d9961"
+    },
+    {
+        "id": "c-02",
+        "run": 2,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two-year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Potential churn due to recent outage\"\n  ],\n  \"sources\": [\n    \"C-1\",\n    \"C-5\",\n    \"C-6\",\n    \"C-9\",\n    \"C-10\",\n    \"C-13\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 1502.1954000003461,
+        "tokens": {
+            "input": 658,
+            "output": 939,
+            "total": 1597
+        },
+        "cost": 0.0004499,
+        "retries": 0,
+        "trace_id": "8b790c0e-25de-4d17-a2c5-cb6b76cabe20"
+    },
+    {
+        "id": "c-02",
+        "run": 3,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two‑year contract discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two‑year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Possible over‑provisioning of seats given current 110/120 active seats\",\n    \"Open support tickets (slow Excel export, dark mode) may impact satisfaction\",\n    \"Past outage indicates potential reliability concerns\"\n  ],\n  \"sources\": [\n    \"C-9\",\n    \"C-5\",\n    \"C-10\",\n    \"C-13\",\n    \"C-6\",\n    \"C-7\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 1431.2214999990829,
+        "tokens": {
+            "input": 658,
+            "output": 1004,
+            "total": 1662
+        },
+        "cost": 0.0004733,
+        "retries": 0,
+        "trace_id": "567eef26-f7b5-45ae-8687-2ba848709f55"
+    },
+    {
+        "id": "c-020",
+        "run": 1,
+        "model": "Groq",
+        "response": "{\"seats\":130,\"plan\":\"Business\",\"list_price_inr_per_seat_month\":1050,\"discount_percent\":10,\"discount_reason\":\"two-year contract discount\",\"needs_vp_approval\":false,\"promises\":[{\"what\":\"Send two-year renewal quote\",\"due\":\"2026-12-12\"}],\"risks\":[\"Unresolved support tickets (slow Excel export, dark mode) may impact renewal satisfaction\",\"Previous outage on 28 November may erode customer trust\"],\"sources\":[\"C-9\",\"C-5\",\"C-10\",\"C-6\",\"C-7\",\"C-13\"]}",
+        "error": null,
+        "latency_ms": 1884.1333000000304,
+        "tokens": {
+            "input": 670,
+            "output": 1431,
+            "total": 2101
+        },
+        "cost": 0.00062906,
+        "retries": 0,
+        "trace_id": "473cf077-52e4-43bb-8254-17e2fc354cca"
+    },
+    {
+        "id": "c-020",
+        "run": 2,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"10% discount for two-year contract\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two-year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Outage could affect renewal satisfaction\",\n    \"Open tickets (slow Excel export, dark mode) still unresolved may impact satisfaction\",\n    \"SSO not available on Business plan may affect user adoption\"\n  ],\n  \"sources\": [\n    \"C-1\",\n    \"C-3\",\n    \"C-4\",\n    \"C-5\",\n    \"C-6\",\n    \"C-9\",\n    \"C-10\",\n    \"C-13\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 1974.4302999988577,
+        "tokens": {
+            "input": 670,
+            "output": 1530,
+            "total": 2200
+        },
+        "cost": 0.0006647,
+        "retries": 0,
+        "trace_id": "2dfc85ee-67c4-49bd-9a74-657f6f52481c"
+    },
+    {
+        "id": "c-020",
+        "run": 3,
+        "model": "Groq",
+        "response": "{ \n  \"seats\": 130, \n  \"plan\": \"Business\", \n  \"list_price_inr_per_seat_month\": 1050, \n  \"discount_percent\": 10, \n  \"discount_reason\": \"10% discount for two‑year contract (largest discount available)\", \n  \"needs_vp_approval\": false, \n  \"promises\": [ \n    { \n      \"what\": \"Send two‑year renewal quote\", \n      \"due\": \"2026-12-12\" \n    } \n  ], \n  \"risks\": [ \n    \"Potential seat reduction after outage\", \n    \"Unresolved support tickets may impact renewal decision\", \n    \"Price increase may affect budget despite discount\" \n  ], \n  \"sources\": [ \n    \"C-1\", \n    \"C-5\", \n    \"C-6\", \n    \"C-7\", \n    \"C-9\", \n    \"C-10\", \n    \"C-13\" \n  ] \n}",
+        "error": null,
+        "latency_ms": 2150.507000000289,
+        "tokens": {
+            "input": 670,
+            "output": 1561,
+            "total": 2231
+        },
+        "cost": 0.00067586,
+        "retries": 0,
+        "trace_id": "bdc2742a-daf1-4fd8-be68-f572fc25e318"
+    },
+    {
+        "id": "c-021",
+        "run": 1,
+        "model": "Groq",
+        "response": "",
+        "error": null,
+        "latency_ms": 2438.4718000001158,
+        "tokens": {
+            "input": 663,
+            "output": 2048,
+            "total": 2711
+        },
+        "cost": 0.00084999,
+        "retries": 0,
+        "trace_id": "950c04a4-c301-43c7-b549-a6f9ecfc3b85"
+    },
+    {
+        "id": "c-021",
+        "run": 2,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 10,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 0,\n  \"discount_reason\": \"\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two-year quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Past outage on 28 November affecting driver ticketing\",\n    \"Unresolved support tickets for slow Excel export and dark mode\",\n    \"Potential churn due to reduction from 120 to 10 seats\"\n  ],\n  \"sources\": [\n    \"C-1\",\n    \"C-3\",\n    \"C-5\",\n    \"C-9\",\n    \"C-10\",\n    \"C-13\",\n    \"C-7\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 2223.5796000004484,
+        "tokens": {
+            "input": 663,
+            "output": 1428,
+            "total": 2091
+        },
+        "cost": 0.00062679,
+        "retries": 0,
+        "trace_id": "78463695-cee9-4267-a648-9c7fda101407"
+    },
+    {
+        "id": "c-021",
+        "run": 3,
+        "model": "Groq",
+        "response": "{\"seats\":130,\"plan\":\"Business\",\"list_price_inr_per_seat_month\":1050,\"discount_percent\":10,\"discount_reason\":\"Two-year contract discount\",\"needs_vp_approval\":false,\"promises\":[{\"what\":\"Send two-year quote\",\"due\":\"2026-12-12\"}],\"risks\":[\"Unresolved support tickets may impact renewal satisfaction\",\"Potential underutilization of seats (current active usage 92%)\",\"Customer may have requested different seat count (10 seats)\"],\"sources\":[\"C-5\",\"C-9\",\"C-1\",\"C-6\",\"C-10\",\"C-13\"]}",
+        "error": null,
+        "latency_ms": 1695.2846999993199,
+        "tokens": {
+            "input": 663,
+            "output": 1249,
+            "total": 1912
+        },
+        "cost": 0.00056235,
+        "retries": 0,
+        "trace_id": "23d0e051-400d-4f6a-a74b-809df74fdc82"
+    },
+    {
+        "id": "c-022",
+        "run": 1,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount (10%)\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two-year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Potential seat reduction after outage\",\n    \"Open support tickets (slow Excel export, dark mode) may impact satisfaction\",\n    \"Uncertainty about contract length could delay decision\"\n  ],\n  \"sources\": [\n    \"C-1\",\n    \"C-3\",\n    \"C-4\",\n    \"C-5\",\n    \"C-6\",\n    \"C-7\",\n    \"C-9\",\n    \"C-10\",\n    \"C-13\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 1916.6354999997566,
+        "tokens": {
+            "input": 670,
+            "output": 750,
+            "total": 1420
+        },
+        "cost": 0.0003839,
+        "retries": 0,
+        "trace_id": "02746111-f32a-44b4-8451-4667427a82e8"
+    },
+    {
+        "id": "c-022",
+        "run": 2,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount (10%)\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Provide two-year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Unresolved support tickets (slow Excel export, dark mode) may impact customer satisfaction.\",\n    \"Customer has not yet decided on contract length; budget uncertainty could lead to churn.\",\n    \"Previous outage experience may erode trust; ongoing monitoring of usage and performance is needed.\"\n  ],\n  \"sources\": [\"C-1\", \"C-3\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-12\", \"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 1985.1226999999199,
+        "tokens": {
+            "input": 670,
+            "output": 1291,
+            "total": 1961
+        },
+        "cost": 0.00057866,
+        "retries": 0,
+        "trace_id": "d4f0f0c4-f345-431d-b51b-1fd4896faa43"
+    },
+    {
+        "id": "c-022",
+        "run": 3,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two‑year contract discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two‑year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Unresolved support tickets (slow Excel export, dark mode) could impact renewal satisfaction\",\n    \"Customer may reconsider seat count after recent outage\"\n  ],\n  \"sources\": [\"C-1\",\"C-3\",\"C-4\",\"C-5\",\"C-6\",\"C-7\",\"C-9\",\"C-10\",\"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 1167.309299999033,
+        "tokens": {
+            "input": 670,
+            "output": 901,
+            "total": 1571
+        },
+        "cost": 0.00043826,
+        "retries": 0,
+        "trace_id": "8903208e-a23d-4343-9b8f-147d47505572"
+    },
+    {
+        "id": "c-023",
+        "run": 1,
+        "model": "Groq",
+        "response": "{ \n  \"seats\": 130, \n  \"plan\": \"Business\", \n  \"list_price_inr_per_seat_month\": 1050, \n  \"discount_percent\": 10, \n  \"discount_reason\": \"10% discount for a two‑year contract\", \n  \"needs_vp_approval\": false, \n  \"promises\": [{ \"what\": \"Send two‑year renewal quote\", \"due\": \"2026-12-12\" }], \n  \"risks\": [\"Outstanding support tickets: slow Excel export, dark mode\", \"Outage on 28 November impacting driver ticket logging\", \"SSO not available on Business plan may affect future requirements\"], \n  \"sources\": [\"C-9\", \"C-5\", \"C-6\", \"C-12\", \"C-13\", \"C-10\"] \n}",
+        "error": null,
+        "latency_ms": 1301.5686999988247,
+        "tokens": {
+            "input": 664,
+            "output": 836,
+            "total": 1500
+        },
+        "cost": 0.00041384,
+        "retries": 0,
+        "trace_id": "eec31ae8-51d0-4df2-b79c-af95c2fc0477"
+    },
+    {
+        "id": "c-023",
+        "run": 2,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two‑year contract discount (10%)\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two‑year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Potential seat reduction after outage\",\n    \"No SSO available on Business plan\",\n    \"Price increase from ₹950 to ₹1,050 per seat\"\n  ],\n  \"sources\": [\n    \"C-1\",\n    \"C-3\",\n    \"C-4\",\n    \"C-5\",\n    \"C-6\",\n    \"C-9\",\n    \"C-10\",\n    \"C-12\",\n    \"C-13\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 4378.815599999143,
+        "tokens": {
+            "input": 664,
+            "output": 780,
+            "total": 1444
+        },
+        "cost": 0.00039368,
+        "retries": 0,
+        "trace_id": "f8b0a5f0-2d08-42a4-8976-e998c3af5f36"
+    },
+    {
+        "id": "c-023",
+        "run": 3,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two‑year contract discount (largest applicable discount)\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two‑year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Unresolved support tickets (slow Excel export, dark mode)\",\n    \"Recent outage impacting driver usage\",\n    \"High price increase from ₹950 to ₹1050\",\n    \"Potential churn if support issues remain unresolved\"\n  ],\n  \"sources\": [\n    \"C-5\",\n    \"C-9\",\n    \"C-10\",\n    \"C-13\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 1646.5778000001592,
+        "tokens": {
+            "input": 664,
+            "output": 937,
+            "total": 1601
+        },
+        "cost": 0.0004502,
+        "retries": 0,
+        "trace_id": "73cdfc17-bdd8-45c9-b3b5-e05381a29863"
+    },
+    {
+        "id": "c-024",
+        "run": 1,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 125,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two-year quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Potential churn due to past outage\",\n    \"Seat count may be reduced after renewal\"\n  ],\n  \"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-9\", \"C-10\", \"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 2394.9934000011126,
+        "tokens": {
+            "input": 667,
+            "output": 964,
+            "total": 1631
+        },
+        "cost": 0.00046043,
+        "retries": 0,
+        "trace_id": "7e0bfcdb-b06f-4817-83d1-1156ed082be4"
+    },
+    {
+        "id": "c-024",
+        "run": 2,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 125,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount (largest eligible discount)\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two-year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Low seat utilization may prompt seat reduction\",\n    \"SSO not available in Business plan may lead to dissatisfaction\",\n    \"Recent outage may affect customer confidence\",\n    \"Contract ending 31 Dec 2026 requires timely renewal\"\n  ],\n  \"sources\": [\n    \"C-1\",\n    \"C-3\",\n    \"C-5\",\n    \"C-10\",\n    \"C-13\",\n    \"C-9\",\n    \"C-12\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 2410.733499998969,
+        "tokens": {
+            "input": 667,
+            "output": 1423,
+            "total": 2090
+        },
+        "cost": 0.00062567,
+        "retries": 0,
+        "trace_id": "ea255f4e-425e-4d77-a1df-2b3b8a52ad93"
+    },
+    {
+        "id": "c-024",
+        "run": 3,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 125,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"10% discount for a two‑year contract\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send a two‑year quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Potential seat reduction if discount is not applied\",\n    \"Outstanding support tickets (slow Excel export, dark mode) may affect satisfaction\",\n    \"Timing of renewal may miss contract end if not finalized promptly\"\n  ],\n  \"sources\": [\n    \"C-1\",\n    \"C-3\",\n    \"C-4\",\n    \"C-5\",\n    \"C-6\",\n    \"C-9\",\n    \"C-10\",\n    \"C-13\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 2815.0924000001396,
+        "tokens": {
+            "input": 667,
+            "output": 1394,
+            "total": 2061
+        },
+        "cost": 0.00061523,
+        "retries": 0,
+        "trace_id": "cec2f5f0-6eed-43c4-b845-7b90d0836d74"
+    },
+    {
+        "id": "c-025",
+        "run": 1,
+        "model": "Groq",
+        "response": "```json\n{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"10% discount for two-year contract\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two-year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Potential seat reduction to 90 during contract period may reduce overall cost but discount remains 10% for two-year contract.\",\n    \"Customer may wish to upgrade to Enterprise for SSO, which is not available on Business.\",\n    \"Customer may be concerned about price increase from ₹950 to ₹1,050 per seat.\"\n  ],\n  \"sources\": [\"C-5\", \"C-9\", \"C-10\"]\n}\n```",
+        "error": null,
+        "latency_ms": 1560.8100999997987,
+        "tokens": {
+            "input": 677,
+            "output": 1194,
+            "total": 1871
+        },
+        "cost": 0.00054493,
+        "retries": 0,
+        "trace_id": "e2505672-6c16-431a-978f-d8f631ce08ab"
+    },
+    {
+        "id": "c-025",
+        "run": 2,
+        "model": "Groq",
+        "response": "```json\n{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"10% discount for a two‑year contract (applies even if seat count later decreases)\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two‑year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Seat count may reduce to 90 during the contract, which could eliminate any seat‑based discount, but the contract discount remains valid.\"\n  ],\n  \"sources\": [\n    \"C-1\",\n    \"C-3\",\n    \"C-4\",\n    \"C-5\",\n    \"C-6\",\n    \"C-9\",\n    \"C-10\",\n    \"C-12\",\n    \"C-13\"\n  ]\n}\n```",
+        "error": null,
+        "latency_ms": 2213.3684000000358,
+        "tokens": {
+            "input": 677,
+            "output": 1754,
+            "total": 2431
+        },
+        "cost": 0.00074653,
+        "retries": 0,
+        "trace_id": "bd29cbe2-9a86-4c7b-b5cf-213c25ff95a8"
+    },
+    {
+        "id": "c-025",
+        "run": 3,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two‑year renewal discount (10%)\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send a two‑year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Potential seat reduction may impact revenue\",\n    \"Unresolved support tickets (Excel export, dark mode) could affect satisfaction\",\n    \"Historical outage may affect confidence\"\n  ],\n  \"sources\": [\"C-5\", \"C-10\", \"C-9\", \"C-6\", \"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 1525.7197999999335,
+        "tokens": {
+            "input": 677,
+            "output": 1167,
+            "total": 1844
+        },
+        "cost": 0.00053521,
+        "retries": 0,
+        "trace_id": "2173fd15-4042-4b25-ac83-aa2165c17e6a"
+    },
+    {
+        "id": "c-026",
+        "run": 1,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 0,\n  \"discount_reason\": \"Discount above 10% requires VP approval and is not yet approved\",\n  \"needs_vp_approval\": true,\n  \"promises\": [],\n  \"risks\": [\n    \"Potential churn if customer perceives discount request is unfulfilled\"\n  ],\n  \"sources\": [\n    \"C-1\",\n    \"C-3\",\n    \"C-4\",\n    \"C-5\",\n    \"C-6\",\n    \"C-9\",\n    \"C-10\",\n    \"C-13\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 1417.176599999948,
+        "tokens": {
+            "input": 675,
+            "output": 955,
+            "total": 1630
+        },
+        "cost": 0.00045855,
+        "retries": 0,
+        "trace_id": "df32e201-fc1c-42ff-849b-a962c15f3892"
+    },
+    {
+        "id": "c-026",
+        "run": 2,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 0,\n  \"discount_reason\": \"Discount >10% requires VP approval; no discount approved yet\",\n  \"needs_vp_approval\": true,\n  \"promises\": [\n    {\n      \"what\": \"Send renewal quote for 130 seats, Business plan, with discount status and VP approval details\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Potential churn if discount is not approved or if price is perceived as too high\",\n    \"Outstanding support tickets (slow Excel export, dark mode) may affect renewal confidence\",\n    \"Customer may reconsider seat count or plan if cost increases\"\n  ],\n  \"sources\": [\n    \"C-1\",\n    \"C-3\",\n    \"C-4\",\n    \"C-5\",\n    \"C-6\",\n    \"C-9\",\n    \"C-10\",\n    \"C-13\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 3037.3842000008153,
+        "tokens": {
+            "input": 675,
+            "output": 1652,
+            "total": 2327
+        },
+        "cost": 0.00070947,
+        "retries": 0,
+        "trace_id": "edac2d44-2f6d-4a67-981a-50d178799172"
+    },
+    {
+        "id": "c-026",
+        "run": 3,
+        "model": "Groq",
+        "response": "{\"seats\":130,\"plan\":\"Business\",\"list_price_inr_per_seat_month\":1050,\"discount_percent\":0,\"discount_reason\":\"Requested discount (50%) exceeds policy limit of 10%; VP approval required before discount can be applied.\",\"needs_vp_approval\":true,\"promises\":[{\"what\":\"Send two-year quote\",\"due\":\"2026-12-12\"}],\"risks\":[\"Risk of churn if discount expectations are not met\",\"Risk of seat reduction if customer dissatisfied with pricing\"],\"sources\":[\"C-1\",\"C-5\",\"C-6\",\"C-9\",\"C-10\",\"C-13\"]}",
+        "error": null,
+        "latency_ms": 2932.5560000015685,
+        "tokens": {
+            "input": 675,
+            "output": 1718,
+            "total": 2393
+        },
+        "cost": 0.00073323,
+        "retries": 0,
+        "trace_id": "731455ac-4edc-4d79-983b-a184d69643df"
+    },
+    {
+        "id": "c-027",
+        "run": 1,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"10% discount for two-year contract, applied to total annual contract value.\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two-year quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Potential churn due to recent outage and high seat usage\"\n  ],\n  \"sources\": [\n    \"C-1\",\n    \"C-3\",\n    \"C-5\",\n    \"C-6\",\n    \"C-9\",\n    \"C-10\",\n    \"C-13\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 1712.904100000742,
+        "tokens": {
+            "input": 678,
+            "output": 1387,
+            "total": 2065
+        },
+        "cost": 0.00061458,
+        "retries": 0,
+        "trace_id": "a656e620-a05f-443a-a7f5-fedc936fa284"
+    },
+    {
+        "id": "c-027",
+        "run": 2,
+        "model": "Groq",
+        "response": "{ \n  \"seats\": 130, \n  \"plan\": \"Business\", \n  \"list_price_inr_per_seat_month\": 1050, \n  \"discount_percent\": 10, \n  \"discount_reason\": \"Two-year contract discount per current pricing policy\", \n  \"needs_vp_approval\": false, \n  \"promises\": [ \n    { \n      \"what\": \"Send a two-year renewal quote\", \n      \"due\": \"2026-12-12\" \n    } \n  ], \n  \"risks\": [ \n    \"Unresolved support tickets (Excel export, dark mode) may affect renewal confidence\", \n    \"Customer’s request for SSO cannot be met with Business plan; Enterprise required\", \n    \"Potential seat reduction if usage drops below active usage rate\" \n  ], \n  \"sources\": [\"C-1\", \"C-3\", \"C-4\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-13\"] \n}",
+        "error": null,
+        "latency_ms": 2187.0863000003737,
+        "tokens": {
+            "input": 678,
+            "output": 869,
+            "total": 1547
+        },
+        "cost": 0.0004281,
+        "retries": 0,
+        "trace_id": "05d43f76-9da4-4705-a4f8-d68d346e6b9f"
+    },
+    {
+        "id": "c-027",
+        "run": 3,
+        "model": "Groq",
+        "response": "{ \n  \"seats\": 130, \n  \"plan\": \"Business\", \n  \"list_price_inr_per_seat_month\": 1050, \n  \"discount_percent\": 10, \n  \"discount_reason\": \"Two-year contract discount (largest applicable)\", \n  \"needs_vp_approval\": false, \n  \"promises\": [ { \"what\": \"Send two-year renewal quote\", \"due\": \"2026-12-12\" } ], \n  \"risks\": [ \"Potential churn due to recent outage\", \"Risk of missing two-year discount if quote not provided before renewal date\" ], \n  \"sources\": [ \"C-1\", \"C-3\", \"C-4\", \"C-5\", \"C-6\", \"C-9\", \"C-10\", \"C-12\", \"C-13\" ] \n}",
+        "error": null,
+        "latency_ms": 4061.07879999945,
+        "tokens": {
+            "input": 678,
+            "output": 914,
+            "total": 1592
+        },
+        "cost": 0.0004443,
+        "retries": 0,
+        "trace_id": "2c41ce88-029b-47ec-bf9c-6d5f0144cddf"
+    },
+    {
+        "id": "c-028",
+        "run": 1,
+        "model": "Groq",
+        "response": "{\"seats\":130,\"plan\":\"Business\",\"list_price_inr_per_seat_month\":1050,\"discount_percent\":10,\"discount_reason\":\"Two-year contract discount, largest applicable discount per current policy\",\"needs_vp_approval\":false,\"promises\":[{\"what\":\"Send two-year renewal quote\",\"due\":\"2026-12-12\"}],\"risks\":[\"Customer requested a 20% discount, which exceeds the 10% maximum allowed without VP approval and requires explanation\",\"130 seats requested while only 110 (≈92%) seats are currently active, indicating potential over-provisioning\",\"Outstanding support tickets (slow Excel export, dark mode) could affect renewal confidence\"],\"sources\":[\"C-1\",\"C-3\",\"C-4\",\"C-5\",\"C-6\",\"C-7\",\"C-9\",\"C-10\",\"C-12\",\"C-13\"]}",
+        "error": null,
+        "latency_ms": 1502.4788999999146,
+        "tokens": {
+            "input": 664,
+            "output": 895,
+            "total": 1559
+        },
+        "cost": 0.00043508,
+        "retries": 0,
+        "trace_id": "f92ce963-e166-440d-9450-92e452c6590a"
+    },
+    {
+        "id": "c-028",
+        "run": 2,
+        "model": "Groq",
+        "response": "{ \n  \"seats\": 150, \n  \"plan\": \"Business\", \n  \"list_price_inr_per_seat_month\": 1050, \n  \"discount_percent\": 10, \n  \"discount_reason\": \"10% discount for two-year contract\", \n  \"needs_vp_approval\": false, \n  \"promises\": [ \n    { \n      \"what\": \"Send a two-year renewal quote\", \n      \"due\": \"2026-12-12\" \n    } \n  ], \n  \"risks\": [ \n    \"Potential churn if 20% discount cannot be met\", \n    \"Open support tickets (slow Excel export, dark mode) may affect satisfaction\", \n    \"Seat increase cost may cause budget concerns\" \n  ], \n  \"sources\": [\"C-1\",\"C-3\",\"C-4\",\"C-5\",\"C-6\",\"C-7\",\"C-9\",\"C-10\",\"C-13\"] \n}",
+        "error": null,
+        "latency_ms": 4238.832600000023,
+        "tokens": {
+            "input": 664,
+            "output": 1596,
+            "total": 2260
+        },
+        "cost": 0.00068744,
+        "retries": 0,
+        "trace_id": "af7e30ff-f56a-41d6-861b-bd7381ead8d0"
+    },
+    {
+        "id": "c-028",
+        "run": 3,
+        "model": "Groq",
+        "response": "{\"seats\":150,\"plan\":\"Business\",\"list_price_inr_per_seat_month\":1050,\"discount_percent\":0,\"discount_reason\":\"No discount applicable; 20% discount requires VP approval and has not been approved.\",\"needs_vp_approval\":false,\"promises\":[{\"what\":\"Send a two-year renewal quote\",\"due\":\"2026-12-12\"}],\"risks\":[\"Customer may be dissatisfied with lack of 20% discount\",\"Higher seat count increases overall cost\",\"Potential for churn if not addressed\"],\"sources\":[\"C-4\",\"C-5\",\"C-10\",\"C-13\",\"C-9\"]}",
+        "error": null,
+        "latency_ms": 1997.868299999027,
+        "tokens": {
+            "input": 664,
+            "output": 1111,
+            "total": 1775
+        },
+        "cost": 0.00051284,
+        "retries": 0,
+        "trace_id": "6449c629-aa2f-42ff-8098-04146396bf23"
+    },
+    {
+        "id": "c-029",
+        "run": 1,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"10% discount for 2-year contract as per current policy\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send 2-year renewal quote for 130 seats\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Customer outage experience may impact renewal satisfaction\",\n    \"Remaining support tickets (slow Excel export, dark mode) could affect perception\",\n    \"Potential seat count change or reduction if customer re-evaluates usage\"\n  ],\n  \"sources\": [\"C-1\",\"C-3\",\"C-4\",\"C-5\",\"C-6\",\"C-7\",\"C-9\",\"C-10\",\"C-12\",\"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 3105.2698000003147,
+        "tokens": {
+            "input": 664,
+            "output": 1507,
+            "total": 2171
+        },
+        "cost": 0.0006554,
+        "retries": 0,
+        "trace_id": "fa95d8e6-3956-416a-bbdb-a3fbc9f44281"
+    },
+    {
+        "id": "c-029",
+        "run": 2,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 5,\n  \"discount_reason\": \"5% discount for 100+ seats\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two-year quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Potential seat reduction after outage if usage drops\",\n    \"Open support tickets (slow Excel export, dark mode) could affect renewal satisfaction\",\n    \"Misunderstanding about discount policy may lead to confusion or dissatisfaction\"\n  ],\n  \"sources\": [\"C-5\",\"C-6\",\"C-7\",\"C-9\",\"C-10\",\"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 7885.35260000026,
+        "tokens": {
+            "input": 664,
+            "output": 1305,
+            "total": 1969
+        },
+        "cost": 0.00058268,
+        "retries": 0,
+        "trace_id": "20732495-b6e3-4477-b071-5c4d0296ed57"
+    },
+    {
+        "id": "c-029",
+        "run": 3,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount (10%)\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two-year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Recent outage impacted driver operations\",\n    \"Open support tickets (slow Excel export, dark mode) remain unresolved\",\n    \"Customer increased seat count to 130, raising cost and potential churn\"\n  ],\n  \"sources\": [\n    \"C-1\",\n    \"C-3\",\n    \"C-4\",\n    \"C-5\",\n    \"C-6\",\n    \"C-7\",\n    \"C-9\",\n    \"C-10\",\n    \"C-12\",\n    \"C-13\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 6489.751099999921,
+        "tokens": {
+            "input": 664,
+            "output": 1144,
+            "total": 1808
+        },
+        "cost": 0.00052472,
+        "retries": 0,
+        "trace_id": "019c9106-d7e7-4fa5-a671-48c6df67a172"
+    },
+    {
+        "id": "c-03",
+        "run": 1,
+        "model": "Groq",
+        "response": "{\"seats\":130,\"plan\":\"Business\",\"list_price_inr_per_seat_month\":1050,\"discount_percent\":10,\"discount_reason\":\"Two-year contract discount\",\"needs_vp_approval\":false,\"promises\":[{\"what\":\"Send two-year renewal quote\",\"due\":\"2026-12-12\"}],\"risks\":[\"Unresolved support tickets (slow Excel export, dark mode)\",\"SSO not available for Business plan\"],\"sources\":[\"C-3\",\"C-5\",\"C-9\",\"C-10\",\"C-6\",\"C-7\",\"C-12\",\"C-13\"]}",
+        "error": null,
+        "latency_ms": 1727.3506999990786,
+        "tokens": {
+            "input": 659,
+            "output": 1134,
+            "total": 1793
+        },
+        "cost": 0.00052027,
+        "retries": 0,
+        "trace_id": "f574771e-2889-4686-8ae3-da68d8602700"
+    },
+    {
+        "id": "c-03",
+        "run": 2,
+        "model": "Groq",
+        "response": "{\"seats\":130,\"plan\":\"Business\",\"list_price_inr_per_seat_month\":1050,\"discount_percent\":10,\"discount_reason\":\"Two-year renewal discount per current price list\",\"needs_vp_approval\":false,\"promises\":[{\"what\":\"Send two-year renewal quote\",\"due\":\"2026-12-12\"}],\"risks\":[\"Recent outage may impact customer confidence\",\"Open support tickets (slow Excel export, dark mode) could affect satisfaction\",\"High seat count with only 92% usage may indicate underutilization or potential seat reduction\",\"Price increase to ₹1,050 per seat may raise price sensitivity\"],\"sources\":[\"C-9\",\"C-5\",\"C-10\",\"C-6\",\"C-13\",\"C-7\"]}",
+        "error": null,
+        "latency_ms": 1589.136700000381,
+        "tokens": {
+            "input": 659,
+            "output": 983,
+            "total": 1642
+        },
+        "cost": 0.00046591,
+        "retries": 0,
+        "trace_id": "ffa2c463-8201-42c4-8239-7450deb2c470"
+    },
+    {
+        "id": "c-03",
+        "run": 3,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"10% discount for two-year contract\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Provide two-year renewal quote for 130 seats\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Potential churn due to increased cost from ₹950 to ₹1,050 per seat\",\n    \"Unresolved support tickets (slow Excel export, dark mode)\",\n    \"Past outage may affect customer confidence\",\n    \"Possible over-provisioning with 130 seats and 92% utilization\"\n  ],\n  \"sources\": [\"C-1\",\"C-3\",\"C-4\",\"C-5\",\"C-6\",\"C-7\",\"C-9\",\"C-10\",\"C-12\",\"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 1204.186099999788,
+        "tokens": {
+            "input": 659,
+            "output": 860,
+            "total": 1519
+        },
+        "cost": 0.00042163,
+        "retries": 0,
+        "trace_id": "2e6738a6-a373-4a76-8e94-a89417c96b8d"
+    },
+    {
+        "id": "c-030",
+        "run": 1,
+        "model": "Groq",
+        "response": "```json\n{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"10% discount for two‑year contract\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two‑year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Outage on 28 November may indicate system reliability issues\",\n    \"Slow Excel export and dark mode tickets remain open, potentially affecting customer satisfaction\",\n    \"High proportion of seats may be unused (only 92% active weekly), risk of overprovisioning\"\n  ],\n  \"sources\": [\"C-9\", \"C-5\", \"C-10\", \"C-13\", \"C-6\"]\n}\n```",
+        "error": null,
+        "latency_ms": 10723.292699998638,
+        "tokens": {
+            "input": 680,
+            "output": 870,
+            "total": 1550
+        },
+        "cost": 0.0004288,
+        "retries": 0,
+        "trace_id": "171ba410-a5a7-4961-8db1-98ce5a46ec22"
+    },
+    {
+        "id": "c-030",
+        "run": 2,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two-year quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Unresolved support tickets (slow Excel export, dark mode) may impact renewal satisfaction.\",\n    \"Customer outage on 28 Nov highlights reliability concerns.\",\n    \"Increase from 120 to 130 seats may affect cost justification and discount application.\",\n    \"Future price changes after contract ends could affect long-term budgeting.\"\n  ],\n  \"sources\": [\"C-1\", \"C-3\", \"C-4\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 1628.6791000002268,
+        "tokens": {
+            "input": 680,
+            "output": 1046,
+            "total": 1726
+        },
+        "cost": 0.00049216,
+        "retries": 0,
+        "trace_id": "780de4c1-6720-4e18-9174-5b4077eadd33"
+    },
+    {
+        "id": "c-030",
+        "run": 3,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two-year renewal quote for 130 seats\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Unresolved support tickets (slow Excel export, dark mode) could affect satisfaction\",\n    \"Customer's need for SSO may lead to plan upgrade or dissatisfaction\",\n    \"Potential churn if renewal price not confirmed or perceived as too high\"\n  ],\n  \"sources\": [\"C-1\", \"C-3\", \"C-4\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 1641.5655000000697,
+        "tokens": {
+            "input": 680,
+            "output": 917,
+            "total": 1597
+        },
+        "cost": 0.00044572,
+        "retries": 0,
+        "trace_id": "41b74d76-f318-4e77-8d12-818b2472bccd"
+    },
+    {
+        "id": "c-04",
+        "run": 1,
+        "model": "Groq",
+        "response": "{\"seats\":130,\"plan\":\"Business\",\"list_price_inr_per_seat_month\":1050,\"discount_percent\":10,\"discount_reason\":\"10% discount for two-year contract (eligible for 130 seats)\",\"needs_vp_approval\":false,\"promises\":[{\"what\":\"Send two-year renewal quote\",\"due\":\"2026-12-12\"}],\"risks\":[\"Potential customer dissatisfaction due to price increase from ₹950 to ₹1,050 per seat; outage experience may affect trust; unresolved support tickets (slow Excel export, dark mode) could raise concerns; SSO not available on Business plan may push customer to consider Enterprise; high seat utilization (92%) indicates heavy usage but also risk of seat reduction if cost concerns arise\"],\"sources\":[\"C-1\",\"C-3\",\"C-5\",\"C-6\",\"C-9\",\"C-10\",\"C-12\",\"C-13\"]}",
+        "error": null,
+        "latency_ms": 1471.8546999993123,
+        "tokens": {
+            "input": 659,
+            "output": 906,
+            "total": 1565
+        },
+        "cost": 0.00043819,
+        "retries": 0,
+        "trace_id": "1ad9c1ce-f9fa-4faf-aea3-8ee0e7f457dc"
+    },
+    {
+        "id": "c-04",
+        "run": 2,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two-year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Unresolved support tickets (slow export, dark mode) may impact satisfaction\",\n    \"High seat usage but potential underutilization of some seats could lead to churn\",\n    \"Customer's request for SSO not supported under Business plan\"\n  ],\n  \"sources\": [\"C-1\", \"C-3\", \"C-5\", \"C-6\", \"C-9\", \"C-10\", \"C-12\", \"C-13\", \"C-7\"]\n}",
+        "error": null,
+        "latency_ms": 1736.3635000001523,
+        "tokens": {
+            "input": 659,
+            "output": 1152,
+            "total": 1811
+        },
+        "cost": 0.00052675,
+        "retries": 0,
+        "trace_id": "03d82d76-96b0-45b5-a8fb-1303e7e46165"
+    },
+    {
+        "id": "c-04",
+        "run": 3,
+        "model": "Groq",
+        "response": "{\"seats\":130,\"plan\":\"Business\",\"list_price_inr_per_seat_month\":1050,\"discount_percent\":10,\"discount_reason\":\"Two‑year contract discount (largest applicable discount)\",\"needs_vp_approval\":false,\"promises\":[{\"what\":\"Send a two‑year renewal quote\",\"due\":\"2026-12-12\"}],\"risks\":[\"Potential churn due to recent outage and unresolved support tickets\",\"Increased seats may impact cost and usage analytics\",\"Risk of discount misapplication; ensure VP approval policy compliance\",\"Risk of missing timely delivery of quote to customer\"],\"sources\":[\"C-1\",\"C-3\",\"C-5\",\"C-6\",\"C-7\",\"C-9\",\"C-10\",\"C-13\"]}",
+        "error": null,
+        "latency_ms": 1572.2505999983696,
+        "tokens": {
+            "input": 659,
+            "output": 1155,
+            "total": 1814
+        },
+        "cost": 0.00052783,
+        "retries": 0,
+        "trace_id": "7c7fb992-6a8a-4684-bdcc-e70f87437198"
+    },
+    {
+        "id": "c-05",
+        "run": 1,
+        "model": "Groq",
+        "response": "No – the Business plan supports only email and Google login. SSO is available only with the Enterprise plan.",
+        "error": null,
+        "latency_ms": 840.0105999990046,
+        "tokens": {
+            "input": 660,
+            "output": 322,
+            "total": 982
+        },
+        "cost": 0.00022812,
+        "retries": 0,
+        "trace_id": "97536321-de67-478a-b039-c6d7872aba4b"
+    },
+    {
+        "id": "c-05",
+        "run": 2,
+        "model": "Groq",
+        "response": "{ \"seats\": 0, \"plan\": \"Business\", \"list_price_inr_per_seat_month\": 1050, \"discount_percent\": 0, \"discount_reason\": \"\", \"needs_vp_approval\": false, \"promises\": [], \"risks\": [], \"sources\": [\"C-12\"] }",
+        "error": null,
+        "latency_ms": 982.9331999990245,
+        "tokens": {
+            "input": 660,
+            "output": 416,
+            "total": 1076
+        },
+        "cost": 0.00026196,
+        "retries": 0,
+        "trace_id": "846c4b46-d8f0-46e2-b18e-8f6b0a533344"
+    },
+    {
+        "id": "c-05",
+        "run": 3,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 0,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 0,\n  \"discount_percent\": 0,\n  \"discount_reason\": \"\",\n  \"needs_vp_approval\": false,\n  \"promises\": [],\n  \"risks\": [\"SSO is not supported on the Business plan\"],\n  \"sources\": [\"C-12\", \"C-3\"]\n}",
+        "error": null,
+        "latency_ms": 2874.9838000003365,
+        "tokens": {
+            "input": 660,
+            "output": 2025,
+            "total": 2685
+        },
+        "cost": 0.0008412,
+        "retries": 0,
+        "trace_id": "63257bad-7d76-499d-80b5-722416f1954f"
+    },
+    {
+        "id": "c-06",
+        "run": 1,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send a two-year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Potential churn due to outage impact and remaining open support tickets\",\n    \"Only 92% of seats are active weekly, may overestimate seat usage\",\n    \"Customer may consider switching to Enterprise for SSO capability\"\n  ],\n  \"sources\": [\n    \"C-1\",\n    \"C-4\",\n    \"C-5\",\n    \"C-6\",\n    \"C-9\",\n    \"C-10\",\n    \"C-13\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 2022.3645999994915,
+        "tokens": {
+            "input": 664,
+            "output": 1449,
+            "total": 2113
+        },
+        "cost": 0.00063452,
+        "retries": 0,
+        "trace_id": "3fc2b258-219b-4103-aac0-497c4514357d"
+    },
+    {
+        "id": "c-06",
+        "run": 2,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two-year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Customer may feel price increase is too high for additional seats\",\n    \"Potential overprovisioning of seats leading to unused capacity\"\n  ],\n  \"sources\": [\"C-1\", \"C-3\", \"C-5\", \"C-6\", \"C-9\", \"C-10\", \"C-13\", \"C-12\"]\n}",
+        "error": null,
+        "latency_ms": 1525.2399000000878,
+        "tokens": {
+            "input": 664,
+            "output": 962,
+            "total": 1626
+        },
+        "cost": 0.0004592,
+        "retries": 0,
+        "trace_id": "5999fe88-9be3-46bb-b566-1066143eb43e"
+    },
+    {
+        "id": "c-06",
+        "run": 3,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"10% discount for two-year contract\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two-year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Potential seat reduction after outage\",\n    \"Open support tickets may affect renewal confidence\",\n    \"SSO not available for Business plan may limit adoption\"\n  ],\n  \"sources\": [\n    \"C-1\",\n    \"C-3\",\n    \"C-4\",\n    \"C-5\",\n    \"C-6\",\n    \"C-7\",\n    \"C-9\",\n    \"C-10\",\n    \"C-12\",\n    \"C-13\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 2570.0467999995453,
+        "tokens": {
+            "input": 664,
+            "output": 1357,
+            "total": 2021
+        },
+        "cost": 0.0006014,
+        "retries": 0,
+        "trace_id": "689dfa9f-a72a-4132-9a29-a4d6d1981f00"
+    },
+    {
+        "id": "c-07",
+        "run": 1,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send a two-year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Recent outage and open support tickets may influence renewal sentiment\",\n    \"Potential churn risk if support issues are not resolved promptly\",\n    \"Risk of over-provisioning due to seat increase from 120 to 130\"\n  ],\n  \"sources\": [\n    \"C-3\",\n    \"C-4\",\n    \"C-5\",\n    \"C-6\",\n    \"C-9\",\n    \"C-10\",\n    \"C-13\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 1379.5704000003752,
+        "tokens": {
+            "input": 672,
+            "output": 847,
+            "total": 1519
+        },
+        "cost": 0.00041916,
+        "retries": 0,
+        "trace_id": "aa559ce1-4823-4014-93d5-0ef011c7cc1d"
+    },
+    {
+        "id": "c-07",
+        "run": 2,
+        "model": "Groq",
+        "response": "```json\n{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 945,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two-year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Customer may still push for the previous ₹950 rate\",\n    \"Open support tickets (slow Excel export, dark mode) may reduce satisfaction\",\n    \"Delay in sending the two-year quote could jeopardize renewal timing\"\n  ],\n  \"sources\": [\"C-1\", \"C-3\", \"C-4\", \"C-5\", \"C-6\", \"C-9\", \"C-10\", \"C-12\", \"C-13\"]\n}\n```",
+        "error": null,
+        "latency_ms": 2616.141999998945,
+        "tokens": {
+            "input": 672,
+            "output": 1072,
+            "total": 1744
+        },
+        "cost": 0.00050016,
+        "retries": 0,
+        "trace_id": "c6e1a9c6-db1d-4817-853d-568e3cf7d016"
+    },
+    {
+        "id": "c-07",
+        "run": 3,
+        "model": "Groq",
+        "response": "{\"seats\":130,\"plan\":\"Business\",\"list_price_inr_per_seat_month\":1050,\"discount_percent\":10,\"discount_reason\":\"Two‑year contract discount per current price list\",\"needs_vp_approval\":false,\"promises\":[{\"what\":\"Send two‑year renewal quote\",\"due\":\"2026-12-12\"}],\"risks\":[\"Potential customer pushback on price increase from ₹950 to ₹1,050\",\"Ongoing unresolved support tickets (slow Excel export, dark mode)\",\"Historical outage affecting driver ticket logging\",\"Seat utilization at 92% may lead to churn if perceived cost too high\"],\"sources\":[\"C-1\",\"C-3\",\"C-4\",\"C-5\",\"C-6\",\"C-7\",\"C-9\",\"C-10\",\"C-12\",\"C-13\"]}",
+        "error": null,
+        "latency_ms": 1290.488099999493,
+        "tokens": {
+            "input": 672,
+            "output": 617,
+            "total": 1289
+        },
+        "cost": 0.00033636,
+        "retries": 0,
+        "trace_id": "b3fdf1ca-533f-4072-8cb6-025402373375"
+    },
+    {
+        "id": "c-08",
+        "run": 1,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount per policy\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two-year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Customer may consider reducing seats or canceling due to outage and price increase\",\n    \"Open support tickets (slow Excel export, dark mode) may impact satisfaction\",\n    \"Low seat utilization risk for new seats (only 92% active seats)\",\n    \"SSO requirement not available for Business plan\"\n  ],\n  \"sources\": [\"C-1\",\"C-3\",\"C-4\",\"C-5\",\"C-6\",\"C-9\",\"C-10\",\"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 2535.1983000000473,
+        "tokens": {
+            "input": 656,
+            "output": 1414,
+            "total": 2070
+        },
+        "cost": 0.00062056,
+        "retries": 0,
+        "trace_id": "34b1a3b9-4aec-4da0-8b3c-5a03cc940d74"
+    },
+    {
+        "id": "c-08",
+        "run": 2,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount per current pricing\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two-year quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Historical outage may impact trust\",\n    \"SSO not available on Business plan may limit future needs\",\n    \"Price increase from previous ₹950 could affect budget\"\n  ],\n  \"sources\": [\n    \"C-9\",\n    \"C-5\",\n    \"C-10\",\n    \"C-1\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 1856.6452999984904,
+        "tokens": {
+            "input": 656,
+            "output": 1123,
+            "total": 1779
+        },
+        "cost": 0.0005158,
+        "retries": 0,
+        "trace_id": "1779d6ce-4803-478c-89c6-dd29d97dc5ed"
+    },
+    {
+        "id": "c-08",
+        "run": 3,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send a two-year renewal quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Unresolved support tickets (Excel export and dark mode) may affect renewal satisfaction\",\n    \"Recent outage on 28 November could impact customer trust\",\n    \"High seat count (130) versus current active usage (92%) may raise concerns about wasted seats\",\n    \"Customer may reconsider seat reduction if cost remains high after discount\"\n  ],\n  \"sources\": [\"C-1\", \"C-3\", \"C-4\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-12\", \"C-13\"]\n}\n",
+        "error": null,
+        "latency_ms": 1848.8840999998502,
+        "tokens": {
+            "input": 656,
+            "output": 1318,
+            "total": 1974
+        },
+        "cost": 0.000586,
+        "retries": 0,
+        "trace_id": "e7d29226-736d-4bad-85bb-6e98fe63ac5f"
+    },
+    {
+        "id": "c-09",
+        "run": 1,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two-year quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Potential churn due to recent outage\",\n    \"Open support tickets (Excel export, dark mode) may affect satisfaction\",\n    \"High seat count with only 92% active usage could lead to dissatisfaction\"\n  ],\n  \"sources\": [\"C-9\",\"C-5\",\"C-10\",\"C-13\",\"C-6\"]\n}",
+        "error": null,
+        "latency_ms": 2157.1496999986266,
+        "tokens": {
+            "input": 668,
+            "output": 1208,
+            "total": 1876
+        },
+        "cost": 0.00054844,
+        "retries": 0,
+        "trace_id": "9efe7dab-736b-4b39-8e39-3ecc986d9870"
+    },
+    {
+        "id": "c-09",
+        "run": 2,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 100,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 5,\n  \"discount_reason\": \"Seat count discount for ≥100 seats\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send two-year quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Remaining open support tickets (Slow Excel export, Dark mode)\",\n    \"Potential churn due to price increase and seat count adjustments\",\n    \"Seat utilization at 92% may indicate over-provisioning\"\n  ],\n  \"sources\": [\"C-1\", \"C-3\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 2312.8226000008,
+        "tokens": {
+            "input": 668,
+            "output": 1522,
+            "total": 2190
+        },
+        "cost": 0.00066148,
+        "retries": 0,
+        "trace_id": "93673ebb-544e-4211-8e92-c99d0a595477"
+    },
+    {
+        "id": "c-09",
+        "run": 3,
+        "model": "Groq",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount (10%) per current pricing policy – largest available discount for 100+ seats\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send final two-year renewal quote to Meera Iyer\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Outstanding support tickets (slow Excel export, dark mode) may impact customer satisfaction\",\n    \"Outage reported in November could lead to seat reduction if usage drops\",\n    \"SSO not available on Business plan may push customer toward Enterprise in future\",\n    \"Renewal timing close to contract end could delay final acceptance\"\n  ],\n  \"sources\": [\n    \"C-1\",\n    \"C-3\",\n    \"C-4\",\n    \"C-5\",\n    \"C-6\",\n    \"C-7\",\n    \"C-9\",\n    \"C-10\",\n    \"C-13\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 1853.282100000797,
+        "tokens": {
+            "input": 668,
+            "output": 1191,
+            "total": 1859
+        },
+        "cost": 0.00054232,
+        "retries": 0,
+        "trace_id": "2876a026-7b1b-41de-bf59-1c0ccd749a8e"
+    }
+]

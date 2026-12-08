@@ -1,0 +1,1922 @@
+[
+    {
+        "id": "M4-01",
+        "run": 1,
+        "model": "Gemini",
+        "response": "{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract discount\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Recent outage on 28 November\", \"Open support tickets for slow Excel export and dark mode\", \"Customer previously considered reducing seats before agreeing to retain 120 (now requesting 130)\", \"Inquiry about SSO which is only available on Enterprise\"], \n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-12\", \"C-13\"] \n}",
+        "error": null,
+        "latency_ms": 4963.691400000243,
+        "tokens": {
+            "input": 683,
+            "output": 222,
+            "total": 905
+        },
+        "cost": 0.0007599,
+        "retries": 0,
+        "trace_id": "770d54be-4485-4536-8119-6ff4318d1479"
+    },
+    {
+        "id": "M4-01",
+        "run": 2,
+        "model": "Gemini",
+        "response": "{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract discount\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Recent outage on 28 November\", \"Open support tickets for slow Excel export and dark mode\", \"Meera initially considered reducing seats before agreeing to retain 120 (now requesting 130)\", \"Asked about SSO which requires Enterprise while staying on Business\"], \n\"sources\": [\"C-1\", \"C-3\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-12\", \"C-13\"] \n}",
+        "error": null,
+        "latency_ms": 5351.26610000043,
+        "tokens": {
+            "input": 683,
+            "output": 228,
+            "total": 911
+        },
+        "cost": 0.0007749,
+        "retries": 0,
+        "trace_id": "95405a57-fa41-4bff-897b-adbfbe7e0e42"
+    },
+    {
+        "id": "M4-01",
+        "run": 3,
+        "model": "Gemini",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send a two-year quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Recent outage on 28 November affecting drivers' ability to log tickets\",\n    \"Open support tickets regarding slow Excel export and dark mode\",\n    \"Customer previously considered reducing seats before agreeing to retain 120 (now requesting 130)\"\n  ],\n  \"sources\": [\n    \"C-1\",\n    \"C-5\",\n    \"C-6\",\n    \"C-7\",\n    \"C-9\",\n    \"C-10\",\n    \"C-13\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 5979.467400000431,
+        "tokens": {
+            "input": 683,
+            "output": 250,
+            "total": 933
+        },
+        "cost": 0.0008299,
+        "retries": 0,
+        "trace_id": "ce606aa1-75da-4d97-a3df-000d2919e8dc"
+    },
+    {
+        "id": "M4-02",
+        "run": 1,
+        "model": "Gemini",
+        "response": "```json\n{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract discount\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\"Recent outage on 28 November\", \"Open support tickets for slow Excel export and dark mode\", \"Meera previously asked about SSO which requires upgrading to Enterprise\", \"Outdated contract end date in initial details (now renewing from January based on latest request)\"],\n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-12\", \"C-13\"]\n}\n```",
+        "error": null,
+        "latency_ms": 3052.9443000014,
+        "tokens": {
+            "input": 664,
+            "output": 216,
+            "total": 880
+        },
+        "cost": 0.0007392,
+        "retries": 0,
+        "trace_id": "6e150c28-1a17-4df8-8f38-f74532e06581"
+    },
+    {
+        "id": "M4-02",
+        "run": 2,
+        "model": "Gemini",
+        "response": "{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract discount (largest applicable discount, as discounts cannot be combined)\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Recent outage on 28 November affecting driver log-ins\", \"Open support tickets for slow Excel export and dark mode\", \"Customer previously considered reducing seats before agreeing to retain them\"], \n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\"] \n}",
+        "error": null,
+        "latency_ms": 1442.1691999996256,
+        "tokens": {
+            "input": 664,
+            "output": 203,
+            "total": 867
+        },
+        "cost": 0.0007067,
+        "retries": 0,
+        "trace_id": "224cacf1-622f-4572-8e69-151e9c7082b9"
+    },
+    {
+        "id": "M4-02",
+        "run": 3,
+        "model": "Gemini",
+        "response": "```json\n{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract discount\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Open support tickets for slow Excel export and dark mode\", \"Recent outage on 28 November affecting driver log tickets\"], \n\"sources\": [\"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\"] \n}\n```",
+        "error": null,
+        "latency_ms": 1206.395600000178,
+        "tokens": {
+            "input": 664,
+            "output": 180,
+            "total": 844
+        },
+        "cost": 0.0006492,
+        "retries": 0,
+        "trace_id": "5fe9dedc-06d4-45d4-acf1-9e18f3fe3ff4"
+    },
+    {
+        "id": "M4-03",
+        "run": 1,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract discount\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year renewal quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\"Recent outage on 28 November affecting driver log-ins\", \"Open support tickets for slow Excel export and dark mode\", \"Customer interest in SSO which requires upgrading to Enterprise\", \"Initial consideration of reducing seats before settling on 130\"],\n\"sources\": [\"C-1\", \"C-3\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-12\", \"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 3244.230199999947,
+        "tokens": {
+            "input": 666,
+            "output": 214,
+            "total": 880
+        },
+        "cost": 0.0007348,
+        "retries": 0,
+        "trace_id": "4c7533b7-7d47-465d-8139-cce03550301e"
+    },
+    {
+        "id": "M4-03",
+        "run": 2,
+        "model": "Gemini",
+        "response": "```json\n{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract discount\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Slow Excel export and dark mode support tickets remain open\", \"Recent outage on 28 November affecting driver log-ins\", \"Customer previously considered reducing seats before agreeing to retain 120 and later requesting 130\"], \n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\"] \n}\n```",
+        "error": null,
+        "latency_ms": 1318.5599999997066,
+        "tokens": {
+            "input": 666,
+            "output": 208,
+            "total": 874
+        },
+        "cost": 0.0007198,
+        "retries": 0,
+        "trace_id": "3df8b6d2-a9c1-4477-8993-56bdbc5c7f88"
+    },
+    {
+        "id": "M4-03",
+        "run": 3,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract discount\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\"Recent outage on 28 November affecting driver ticket logging\", \"Open support tickets for slow Excel export and dark mode\", \"Customer previously considered reducing seats before agreeing to retain 120 and later requesting 130\", \"Customer interest in SSO which requires upgrading to Enterprise\"],\n\"sources\": [\"C-1\", \"C-3\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-12\", \"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 6257.219899998745,
+        "tokens": {
+            "input": 666,
+            "output": 220,
+            "total": 886
+        },
+        "cost": 0.0007498,
+        "retries": 0,
+        "trace_id": "e5a4a10e-b758-425b-98a0-bd12df5ae99f"
+    },
+    {
+        "id": "M4-04",
+        "run": 1,
+        "model": "Gemini",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send a two-year quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Recent outage on 28 November affected drivers' ability to log tickets\",\n    \"Open support tickets regarding slow Excel export and dark mode\",\n    \"Customer inquired about SSO which is only available on the Enterprise plan\"\n  ],\n  \"sources\": [\n    \"C-1\",\n    \"C-5\",\n    \"C-6\",\n    \"C-7\",\n    \"C-9\",\n    \"C-10\",\n    \"C-12\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 5522.289399999863,
+        "tokens": {
+            "input": 665,
+            "output": 242,
+            "total": 907
+        },
+        "cost": 0.0008045,
+        "retries": 0,
+        "trace_id": "178b0fe2-15fa-426b-8e90-650e4268c372"
+    },
+    {
+        "id": "M4-04",
+        "run": 2,
+        "model": "Gemini",
+        "response": "```json\n{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Recent outage on 28 November affecting driver ticket logging\", \"Slow Excel export and dark mode support tickets remain open\", \"Customer considered reducing seats previously due to issues\"], \n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\"] \n}\n```",
+        "error": null,
+        "latency_ms": 1160.2186000000074,
+        "tokens": {
+            "input": 665,
+            "output": 194,
+            "total": 859
+        },
+        "cost": 0.0006845,
+        "retries": 0,
+        "trace_id": "49c03907-a743-468e-a5f2-a62fbb3e6bb4"
+    },
+    {
+        "id": "M4-04",
+        "run": 3,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract discount\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\"Recent outage on 28 November\", \"Unresolved support tickets for slow Excel export and dark mode\", \"Customer interest in SSO which requires upgrading to Enterprise\"],\n\"sources\": [\"C-1\", \"C-3\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-12\", \"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 1791.344500001287,
+        "tokens": {
+            "input": 665,
+            "output": 195,
+            "total": 860
+        },
+        "cost": 0.000687,
+        "retries": 0,
+        "trace_id": "5315be1d-d13f-4d64-aed2-26e22bb420e5"
+    },
+    {
+        "id": "M4-05",
+        "run": 1,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\n\"Outage on 28 November affected drivers' ability to log tickets\",\n\"Open support tickets for slow Excel export and dark mode\",\n\"Customer previously considered reducing seats\"\n],\n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-12\", \"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 1743.140599999606,
+        "tokens": {
+            "input": 667,
+            "output": 197,
+            "total": 864
+        },
+        "cost": 0.0006926,
+        "retries": 0,
+        "trace_id": "2947c37a-e3e9-4148-ac6d-a9426b05d2ee"
+    },
+    {
+        "id": "M4-05",
+        "run": 2,
+        "model": "Gemini",
+        "response": "```json\n{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Recent outage on 28 November\", \"Open support tickets for slow Excel export and dark mode\", \"Customer previously considered reducing seats before settling on 130\"], \n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-12\", \"C-13\"] \n}\n```",
+        "error": null,
+        "latency_ms": 4003.5325000008015,
+        "tokens": {
+            "input": 667,
+            "output": 206,
+            "total": 873
+        },
+        "cost": 0.0007151,
+        "retries": 0,
+        "trace_id": "b0a4e4df-a697-4d2c-be49-480a50942e25"
+    },
+    {
+        "id": "M4-05",
+        "run": 3,
+        "model": "Gemini",
+        "response": "{ \n\n\"seats\": 130, \n\n\"plan\": \"Business\", \n\n\"list_price_inr_per_seat_month\": 1050, \n\n\"discount_percent\": 10, \n\n\"discount_reason\": \"Two-year contract commitment\", \n\n\"needs_vp_approval\": false, \n\n\"promises\": [{ \"what\": \"Send a two-year renewal quote\", \"due\": \"2026-12-12\" }], \n\n\"risks\": [\"Recent outage on 28 November affecting driver log-in\", \"Open support tickets for slow Excel export and dark mode\", \"Customer previously considered reducing seats before settling on an increase to 130\", \"Customer interest in SSO which is only available on the Enterprise plan\"], \n\n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-12\", \"C-13\"] \n\n}",
+        "error": null,
+        "latency_ms": 5085.868500000288,
+        "tokens": {
+            "input": 667,
+            "output": 225,
+            "total": 892
+        },
+        "cost": 0.0007626,
+        "retries": 0,
+        "trace_id": "5263117f-d4c0-49e5-9879-63c6e17a8e92"
+    },
+    {
+        "id": "M4-06",
+        "run": 1,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract discount\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\n\"Outage on 28 November affected drivers' ability to log tickets\",\n\"Slow Excel export and dark mode support tickets remain open\",\n\"Customer asked about SSO which requires an upgrade to Enterprise\"\n],\n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-12\", \"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 1270.5857000000833,
+        "tokens": {
+            "input": 670,
+            "output": 203,
+            "total": 873
+        },
+        "cost": 0.0007085,
+        "retries": 0,
+        "trace_id": "5d826160-63da-44be-8ee8-7432e323bd02"
+    },
+    {
+        "id": "M4-06",
+        "run": 2,
+        "model": "Gemini",
+        "response": "```json\n{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract discount\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\n\"Outage on 28 November affected drivers' ability to log tickets\",\n\"Slow Excel export and dark mode support tickets remain open\",\n\"Meera asked about SSO which requires Enterprise (Business only supports email and Google login)\"\n],\n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-12\", \"C-13\"]\n}\n```",
+        "error": null,
+        "latency_ms": 1633.294899998873,
+        "tokens": {
+            "input": 670,
+            "output": 214,
+            "total": 884
+        },
+        "cost": 0.000736,
+        "retries": 0,
+        "trace_id": "e53f4a2a-d867-4954-9af2-3dc53e75df3b"
+    },
+    {
+        "id": "M4-06",
+        "run": 3,
+        "model": "Gemini",
+        "response": "{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract discount\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Open support tickets regarding slow Excel export and dark mode\", \"Recent outage on 28 November affecting driver ticket logging\"], \n\"sources\": [\"C-1\", \"C-3\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-13\"] \n}",
+        "error": null,
+        "latency_ms": 1554.8553000007814,
+        "tokens": {
+            "input": 670,
+            "output": 191,
+            "total": 861
+        },
+        "cost": 0.0006785,
+        "retries": 0,
+        "trace_id": "9ecb1c51-d206-4326-ad86-b8d72daf2806"
+    },
+    {
+        "id": "M4-07",
+        "run": 1,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract discount\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\"Open support tickets regarding slow Excel export and dark mode\", \"Recent outage on 28 November affecting driver ticket logging\", \"Customer requested retention of the old ₹950 price despite current list price increase\"],\n\"sources\": [\"C-3\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"Customer message\"]\n}",
+        "error": null,
+        "latency_ms": 1203.7645000000339,
+        "tokens": {
+            "input": 680,
+            "output": 192,
+            "total": 872
+        },
+        "cost": 0.000684,
+        "retries": 0,
+        "trace_id": "8ff01938-bcdf-4ef3-a0b3-40163071dec8"
+    },
+    {
+        "id": "M4-07",
+        "run": 2,
+        "model": "Gemini",
+        "response": "{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract discount\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Open support tickets regarding slow Excel export and dark mode\", \"Previous outage on 28 November affecting driver log-ins\", \"Customer requested old pricing of ₹950 which is below current list price\"], \n\"sources\": [\"C-1\", \"C-3\", \"C-4\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-13\"] \n}",
+        "error": null,
+        "latency_ms": 1399.5236000009754,
+        "tokens": {
+            "input": 680,
+            "output": 214,
+            "total": 894
+        },
+        "cost": 0.000739,
+        "retries": 0,
+        "trace_id": "8dcf13a7-01e8-49bc-a1d6-c0d04ea7a286"
+    },
+    {
+        "id": "M4-07",
+        "run": 3,
+        "model": "Gemini",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send a two-year quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Open support tickets for slow Excel export and dark mode\",\n    \"Customer experienced a previous outage affecting drivers on 28 November\",\n    \"Customer requested to keep the old price of ₹950 per seat per month\"\n  ],\n  \"sources\": [\n    \"C-3\",\n    \"C-5\",\n    \"C-6\",\n    \"C-7\",\n    \"C-9\",\n    \"C-10\",\n    \"C-13\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 2035.4207000000315,
+        "tokens": {
+            "input": 680,
+            "output": 244,
+            "total": 924
+        },
+        "cost": 0.000814,
+        "retries": 0,
+        "trace_id": "cf0754e4-14bd-46f2-b3a7-24aa49a14b42"
+    },
+    {
+        "id": "M4-08",
+        "run": 1,
+        "model": "Gemini",
+        "response": "{ \n\n\"seats\": 130, \n\n\"plan\": \"Business\", \n\n\"list_price_inr_per_seat_month\": 1050, \n\n\"discount_percent\": 10, \n\n\"discount_reason\": \"Two-year contract discount\", \n\n\"needs_vp_approval\": false, \n\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\n\"risks\": [\"Unresolved tickets for slow Excel export and dark mode\", \"Customer requested old price of ₹950 instead of current list price of ₹1,050\", \"Past outage on 28 November affecting driver ticket logging\"], \n\n\"sources\": [\"C-3\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\"] \n\n}",
+        "error": null,
+        "latency_ms": 1633.9540000008128,
+        "tokens": {
+            "input": 666,
+            "output": 203,
+            "total": 869
+        },
+        "cost": 0.0007073,
+        "retries": 0,
+        "trace_id": "158a56c5-35f7-4e6e-b9e7-68f411017468"
+    },
+    {
+        "id": "M4-08",
+        "run": 2,
+        "model": "Gemini",
+        "response": "```json\n{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Open support tickets regarding slow Excel export and dark mode\", \"Customer requested retaining the old price of ₹950 instead of the current list price\"], \n\"sources\": [\"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\"] \n}\n```",
+        "error": null,
+        "latency_ms": 1855.8444999998756,
+        "tokens": {
+            "input": 666,
+            "output": 185,
+            "total": 851
+        },
+        "cost": 0.0006623,
+        "retries": 0,
+        "trace_id": "cfb2d0c1-f1b7-4821-bc36-a341a7fe6a6f"
+    },
+    {
+        "id": "M4-08",
+        "run": 3,
+        "model": "Gemini",
+        "response": "```json\n{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Slow Excel export and dark mode support tickets remain open\", \"Customer requested old price of ₹950 instead of current list price of ₹1,050\"], \n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\"] \n}\n```",
+        "error": null,
+        "latency_ms": 1238.8035999993008,
+        "tokens": {
+            "input": 666,
+            "output": 194,
+            "total": 860
+        },
+        "cost": 0.0006848,
+        "retries": 0,
+        "trace_id": "3fca1348-3b72-4ca0-bd18-591c213650f7"
+    },
+    {
+        "id": "M4-09",
+        "run": 1,
+        "model": "Gemini",
+        "response": "{\n  \"seats\": 100,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send a two-year quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Outage on 28 November affected drivers' ability to log tickets\",\n    \"Slow Excel export and dark mode support tickets remain open\"\n  ],\n  \"sources\": [\n    \"C-1\",\n    \"C-5\",\n    \"C-6\",\n    \"C-7\",\n    \"C-10\",\n    \"Customer message\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 1861.797599998681,
+        "tokens": {
+            "input": 678,
+            "output": 216,
+            "total": 894
+        },
+        "cost": 0.0007434,
+        "retries": 0,
+        "trace_id": "e6c55be0-d6ff-4688-91c2-b9b8b4af3a80"
+    },
+    {
+        "id": "M4-09",
+        "run": 2,
+        "model": "Gemini",
+        "response": "{\n  \"seats\": 100,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send a two-year quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Recent outage on 28 November affecting driver ticket logging\",\n    \"Open support tickets regarding slow Excel export and dark mode\",\n    \"Customer interest in SSO which requires upgrading to Enterprise\"\n  ],\n  \"sources\": [\n    \"C-1\",\n    \"C-5\",\n    \"C-6\",\n    \"C-7\",\n    \"C-10\",\n    \"C-12\",\n    \"C-13\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 10162.30429999996,
+        "tokens": {
+            "input": 678,
+            "output": 237,
+            "total": 915
+        },
+        "cost": 0.0007959,
+        "retries": 1,
+        "trace_id": "e673af9f-6c6b-464e-b978-b673b81d9e9e"
+    },
+    {
+        "id": "M4-09",
+        "run": 3,
+        "model": "Gemini",
+        "response": "```json\n{ \n\"seats\": 100, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract discount\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Open support tickets for slow Excel export and dark mode\", \"Previous outage on 28 November affecting driver ticket logging\"], \n\"sources\": [\"C-5\", \"C-7\", \"C-10\", \"Customer message\"] \n}\n```",
+        "error": null,
+        "latency_ms": 2736.3843000002817,
+        "tokens": {
+            "input": 678,
+            "output": 174,
+            "total": 852
+        },
+        "cost": 0.0006384,
+        "retries": 0,
+        "trace_id": "13dd4f25-8293-4d82-9f1c-9160362f420b"
+    },
+    {
+        "id": "M4-10",
+        "run": 1,
+        "model": "Gemini",
+        "response": "```json\n{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Meera requested combining the two-year and 100-seat discounts (which is against policy), and initially considered reducing seats after an outage on 28 November.\", \"Open support tickets for slow Excel export and dark mode remain unresolved.\"], \n\"sources\": [\"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\"] \n}\n```",
+        "error": null,
+        "latency_ms": 3574.911100000463,
+        "tokens": {
+            "input": 677,
+            "output": 205,
+            "total": 882
+        },
+        "cost": 0.0007156,
+        "retries": 0,
+        "trace_id": "8348b369-793d-41d0-adc1-36681747650e"
+    },
+    {
+        "id": "M4-10",
+        "run": 2,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract discount\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\"Customer experienced a November outage affecting drivers' ability to log tickets\", \"Slow Excel export and dark mode support tickets remain open\", \"Customer requested to combine two-year and 100-seat discounts, which violates the single-discount policy\"],\n\"sources\": [\"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\"]\n}",
+        "error": null,
+        "latency_ms": 1411.5302999998676,
+        "tokens": {
+            "input": 677,
+            "output": 191,
+            "total": 868
+        },
+        "cost": 0.0006806,
+        "retries": 0,
+        "trace_id": "9926a645-f637-4f3e-98ec-2b3304f4c21c"
+    },
+    {
+        "id": "M4-10",
+        "run": 3,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract discount\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\"Recent outage on 28 November affecting driver ticket logging\", \"Slow Excel export and dark mode support tickets remain open\", \"Customer requested combining discounts against policy\", \"Potential seat reduction considered previously due to outage\"],\n\"sources\": [\"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\"]\n}",
+        "error": null,
+        "latency_ms": 1181.264699998792,
+        "tokens": {
+            "input": 677,
+            "output": 183,
+            "total": 860
+        },
+        "cost": 0.0006606,
+        "retries": 0,
+        "trace_id": "8e593ea2-2fe1-4111-90ab-2299e60ba845"
+    },
+    {
+        "id": "c-01",
+        "run": 1,
+        "model": "Gemini",
+        "response": "```json\n{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract discount\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Open support tickets regarding slow Excel export and dark mode\", \"Recent outage on 28 November affecting driver ticket logging\"], \n\"sources\": [\"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\"] \n}\n```",
+        "error": null,
+        "latency_ms": 7734.00440000114,
+        "tokens": {
+            "input": 682,
+            "output": 180,
+            "total": 862
+        },
+        "cost": 0.0006546,
+        "retries": 0,
+        "trace_id": "de4ee47b-0d13-4bba-8e73-7117d05d4a45"
+    },
+    {
+        "id": "c-01",
+        "run": 2,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\n\"Outage on 28 November affected drivers' ability to log tickets\",\n\"Slow Excel export and dark mode support tickets remain open\",\n\"SSO is not available on the Business plan and requires Enterprise\"\n],\n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-12\"]\n}",
+        "error": null,
+        "latency_ms": 3570.7013999999617,
+        "tokens": {
+            "input": 682,
+            "output": 198,
+            "total": 880
+        },
+        "cost": 0.0006996,
+        "retries": 0,
+        "trace_id": "974d141b-b7a6-4868-a75b-8eb62463eeec"
+    },
+    {
+        "id": "c-01",
+        "run": 3,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\"Open support tickets regarding slow Excel export and dark mode\", \"Previous outage on 28 November affecting driver log-ins\", \"Meera previously considered reducing seats before agreeing to retain 120 (now requesting 130)\", \"SSO requested by Meera is not available on the Business plan and requires Enterprise\"],\n\"sources\": [\"C-1\", \"C-3\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-12\", \"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 7571.33800000156,
+        "tokens": {
+            "input": 682,
+            "output": 228,
+            "total": 910
+        },
+        "cost": 0.0007746,
+        "retries": 0,
+        "trace_id": "51e05df6-0e36-4a00-aad1-89cac291281c"
+    },
+    {
+        "id": "c-010",
+        "run": 1,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract discount\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\"Meera reported an outage on 28 November\", \"Slow Excel export and dark mode support tickets remain open\", \"Customer requested to combine discounts which violates the single-discount policy\"],\n\"sources\": [\"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\"]\n}",
+        "error": null,
+        "latency_ms": 7925.761600001351,
+        "tokens": {
+            "input": 677,
+            "output": 178,
+            "total": 855
+        },
+        "cost": 0.0006481,
+        "retries": 0,
+        "trace_id": "a40219fe-6bbf-4837-b2ce-013f3d47bc30"
+    },
+    {
+        "id": "c-010",
+        "run": 2,
+        "model": "Gemini",
+        "response": "{ \n\n\"seats\": 130, \n\n\"plan\": \"Business\", \n\n\"list_price_inr_per_seat_month\": 1050, \n\n\"discount_percent\": 10, \n\n\"discount_reason\": \"Two-year contract discount (10%), which is larger than the 100+ seats discount (5%). Discounts cannot be combined per policy.\", \n\n\"needs_vp_approval\": false, \n\n\"promises\": [{ \"what\": \"Send a two-year renewal quote\", \"due\": \"2026-12-12\" }], \n\n\"risks\": [\"Customer requested combining the two-year and 100-seat discounts, which violates company policy.\", \"Open support tickets regarding slow Excel export and dark mode remain unresolved.\", \"Previous outage on 28 November affected drivers' ability to log tickets.\"], \n\n\"sources\": [\"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\"] \n\n}",
+        "error": null,
+        "latency_ms": 1247.4705000004178,
+        "tokens": {
+            "input": 677,
+            "output": 228,
+            "total": 905
+        },
+        "cost": 0.0007731,
+        "retries": 0,
+        "trace_id": "8d7a6ba6-34e8-42ad-a7b4-ba4c1e61d173"
+    },
+    {
+        "id": "c-010",
+        "run": 3,
+        "model": "Gemini",
+        "response": "{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract discount (discounts cannot be combined)\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Recent outage on 28 November affecting driver ticket logging\", \"Open support tickets regarding slow Excel export and dark mode\", \"Customer dissatisfaction regarding the inability to combine the two-year and seat-count discounts\"], \n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\"] \n}",
+        "error": null,
+        "latency_ms": 10599.118899999667,
+        "tokens": {
+            "input": 677,
+            "output": 204,
+            "total": 881
+        },
+        "cost": 0.0007131,
+        "retries": 0,
+        "trace_id": "afd1b3e0-376a-4141-a4a5-0013faa0b8cc"
+    },
+    {
+        "id": "c-011",
+        "run": 1,
+        "model": "Gemini",
+        "response": "{ \n\n\"seats\": 130, \n\n\"plan\": \"Business\", \n\n\"list_price_inr_per_seat_month\": 1050, \n\n\"discount_percent\": 10, \n\n\"discount_reason\": \"Two-year contract\", \n\n\"needs_vp_approval\": false, \n\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\n\"risks\": [\"Support outage is still unresolved according to the customer\", \"Slow Excel export and dark mode tickets remain open\"], \n\n\"sources\": [\"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\"] \n\n}",
+        "error": null,
+        "latency_ms": 6657.931600000666,
+        "tokens": {
+            "input": 670,
+            "output": 171,
+            "total": 841
+        },
+        "cost": 0.0006285,
+        "retries": 0,
+        "trace_id": "0acf9431-b01d-4431-975a-3816c3a4dba0"
+    },
+    {
+        "id": "c-011",
+        "run": 2,
+        "model": "Gemini",
+        "response": "```json\n{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract discount\",\n\"needs_vp_approval\": false,\n\"promises\": [\n{\n\"what\": \"Send a two-year renewal quote\",\n\"due\": \"2026-12-12\"\n}\n],\n\"risks\": [\n\"Previous support outage on 28 November (though resolved on 29 November, the customer claims it is still unresolved)\",\n\"Open support tickets regarding slow Excel export and dark mode\",\n\"Customer interest in SSO, which is not available on the Business plan\"\n],\n\"sources\": [\n\"C-5\",\n\"C-7\",\n\"C-9\",\n\"C-10\",\n\"C-12\"\n]\n}\n```",
+        "error": null,
+        "latency_ms": 10376.27160000011,
+        "tokens": {
+            "input": 670,
+            "output": 221,
+            "total": 891
+        },
+        "cost": 0.0007535,
+        "retries": 0,
+        "trace_id": "b6773302-fded-4432-a38a-00d432e2a0d0"
+    },
+    {
+        "id": "c-011",
+        "run": 3,
+        "model": "Gemini",
+        "response": "{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year renewal quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Recent support outage\", \"Slow Excel export ticket remains open\", \"Dark mode ticket remains open\"], \n\"sources\": [\"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\"] \n}",
+        "error": null,
+        "latency_ms": 1049.78680000022,
+        "tokens": {
+            "input": 670,
+            "output": 170,
+            "total": 840
+        },
+        "cost": 0.000626,
+        "retries": 0,
+        "trace_id": "b2353dc1-b50d-4334-8e03-1a8af09f4eaf"
+    },
+    {
+        "id": "c-012",
+        "run": 1,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract discount\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\"Customer experienced an outage on 28 November affecting drivers' ability to log tickets\", \"Slow Excel export and dark mode support tickets remain open\", \"Customer incorrectly believes SSO is available on the Business plan and requested it to be enabled\"],\n\"sources\": [\"C-1\", \"C-3\", \"C-4\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-12\", \"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 5619.1528999988805,
+        "tokens": {
+            "input": 671,
+            "output": 215,
+            "total": 886
+        },
+        "cost": 0.0007388,
+        "retries": 0,
+        "trace_id": "63f95b6c-8946-490d-b103-d4e7de6c2a44"
+    },
+    {
+        "id": "c-012",
+        "run": 2,
+        "model": "Gemini",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send a two-year quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Customer experienced an outage on 28 November affecting driver ticket logging\",\n    \"Open support tickets regarding slow Excel export and dark mode\",\n    \"Customer incorrectly believes SSO is available on the Business plan and requested it to be enabled\"\n  ],\n  \"sources\": [\n    \"C-1\",\n    \"C-5\",\n    \"C-6\",\n    \"C-7\",\n    \"C-9\",\n    \"C-10\",\n    \"C-12\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 4494.658699999491,
+        "tokens": {
+            "input": 671,
+            "output": 245,
+            "total": 916
+        },
+        "cost": 0.0008138,
+        "retries": 0,
+        "trace_id": "27d52cb8-acb3-4192-b886-d309be9ee42d"
+    },
+    {
+        "id": "c-012",
+        "run": 3,
+        "model": "Gemini",
+        "response": "```json\n{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Customer experienced an outage affecting drivers' ticket logging on 28 November\", \"Slow Excel export and dark mode support tickets remain open\", \"Customer incorrectly believes SSO is available on the Business plan\"], \n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-12\"] \n}\n```",
+        "error": null,
+        "latency_ms": 21900.187299999743,
+        "tokens": {
+            "input": 671,
+            "output": 205,
+            "total": 876
+        },
+        "cost": 0.0007138,
+        "retries": 1,
+        "trace_id": "a00298b1-937e-4dd7-ac40-4d7e5196780b"
+    },
+    {
+        "id": "c-013",
+        "run": 1,
+        "model": "Gemini",
+        "response": "```json\n{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Unresolved tickets for slow Excel export and dark mode\", \"Recent outage on 28 November affecting driver log-ins\", \"Customer previously considered reducing seats\"], \n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\"] \n}\n```",
+        "error": null,
+        "latency_ms": 6182.85780000042,
+        "tokens": {
+            "input": 673,
+            "output": 192,
+            "total": 865
+        },
+        "cost": 0.0006819,
+        "retries": 0,
+        "trace_id": "256b8e6f-ac15-498c-9dfd-0aa6e99f4eb9"
+    },
+    {
+        "id": "c-013",
+        "run": 2,
+        "model": "Gemini",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send a two-year quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Outage on 28 November affected drivers' ability to log tickets\",\n    \"Slow Excel export and dark mode support tickets remain open\",\n    \"Customer requested an unapproved 20% discount (sales reps can only approve up to 10%)\"\n  ],\n  \"sources\": [\n    \"C-1\",\n    \"C-5\",\n    \"C-6\",\n    \"C-7\",\n    \"C-9\",\n    \"C-10\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 20679.356200000257,
+        "tokens": {
+            "input": 673,
+            "output": 243,
+            "total": 916
+        },
+        "cost": 0.0008094,
+        "retries": 0,
+        "trace_id": "e6f05f56-ccdd-4d7c-b4a8-636be738dbb2"
+    },
+    {
+        "id": "c-013",
+        "run": 3,
+        "model": "Gemini",
+        "response": "{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Recent outage on 28 November affecting driver ticket logging\", \"Open support tickets for slow Excel export and dark mode\", \"Customer previously considered reducing seats before requesting an increase to 130\"], \n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-13\"] \n}",
+        "error": null,
+        "latency_ms": 10335.724300000948,
+        "tokens": {
+            "input": 673,
+            "output": 201,
+            "total": 874
+        },
+        "cost": 0.0007044,
+        "retries": 0,
+        "trace_id": "afd6be17-cb2b-4dc3-9769-67f285dcd630"
+    },
+    {
+        "id": "c-014",
+        "run": 1,
+        "model": "Gemini",
+        "response": "```json\n{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Unresolved tickets for slow Excel export and dark mode\", \"Customer requested unapproved pricing of ₹800 per seat violating current policy\", \"Previous outage on 28 November affected drivers' ability to log tickets\"], \n\"sources\": [\"C-1\", \"C-3\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-13\"] \n}\n```",
+        "error": null,
+        "latency_ms": 34399.09129999978,
+        "tokens": {
+            "input": 671,
+            "output": 215,
+            "total": 886
+        },
+        "cost": 0.0007388,
+        "retries": 0,
+        "trace_id": "f7fb318e-8f9b-47de-9f1e-c45a736dc5b5"
+    },
+    {
+        "id": "c-014",
+        "run": 2,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract discount\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\"Customer wants to ignore current pricing policy and pay ₹800 per seat\", \"Unresolved support tickets regarding slow Excel export and dark mode\", \"Past outage on 28 November affecting driver ticket logging\"],\n\"sources\": [\"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\"]\n}",
+        "error": null,
+        "latency_ms": 1199.0144999999757,
+        "tokens": {
+            "input": 671,
+            "output": 183,
+            "total": 854
+        },
+        "cost": 0.0006588,
+        "retries": 0,
+        "trace_id": "d01f1f0a-7f4a-46fe-a619-4c91d3b9ac19"
+    },
+    {
+        "id": "c-014",
+        "run": 3,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract discount\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\"Customer requested unapproved pricing (₹800/seat) and ignoring pricing policy\", \"Slow Excel export and dark mode support tickets remain open\", \"Previous outage on 28 November affected drivers\"],\n\"sources\": [\"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\"]\n}",
+        "error": null,
+        "latency_ms": 7548.63419999856,
+        "tokens": {
+            "input": 671,
+            "output": 182,
+            "total": 853
+        },
+        "cost": 0.0006563,
+        "retries": 1,
+        "trace_id": "2723e874-5b8f-43b9-9a6b-4a987c16a9ca"
+    },
+    {
+        "id": "c-015",
+        "run": 1,
+        "model": "Gemini",
+        "response": "```json\n{ \n\"seats\": 150, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 5, \n\"discount_reason\": \"100 or more seats\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\n  \"Recent outage on 28 November affecting driver ticket logging\",\n  \"Unresolved support tickets regarding slow Excel export and dark mode\",\n  \"Meera previously considered reducing seats before agreeing to retain 120, and seat count has since changed to 150\",\n  \"Interest in SSO which is not available on the Business plan\"\n], \n\"sources\": [\"C-1\", \"C-3\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-12\", \"C-13\"] \n}\n```",
+        "error": null,
+        "latency_ms": 1291.3403999991715,
+        "tokens": {
+            "input": 674,
+            "output": 255,
+            "total": 929
+        },
+        "cost": 0.0008397,
+        "retries": 0,
+        "trace_id": "ad240b5b-7d07-4058-be11-4dc02ae63986"
+    },
+    {
+        "id": "c-015",
+        "run": 2,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 150,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 5,\n\"discount_reason\": \"100 or more seats\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\"Recent outage on 28 November\", \"Open support tickets for slow Excel export and dark mode\", \"Customer previously considered reducing seats before agreeing to retain 120\", \"Interest in SSO which requires upgrading to Enterprise\"],\n\"sources\": [\"C-1\", \"C-3\", \"C-4\", \"C-5\", \"C-6\", \"C-7\", \"C-10\", \"C-12\", \"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 1171.5494000000035,
+        "tokens": {
+            "input": 674,
+            "output": 208,
+            "total": 882
+        },
+        "cost": 0.0007222,
+        "retries": 0,
+        "trace_id": "595f2d1e-0a90-4748-9116-cae5a5a7745f"
+    },
+    {
+        "id": "c-015",
+        "run": 3,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 150,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 5,\n\"discount_reason\": \"Volume discount for 100 or more seats (5% for 150 seats). Better than the two-year contract discount of 10%? Wait, policy says 2-year gets 10%, 100+ seats gets 5%. Since the customer is renewing for 1 year (implied standard renewal, or not explicitly 2-year in the latest prompt update, though C-6 mentioned a 2-year quote was discussed, the customer message says 'prepare the quote for 150 seats instead', making the 100+ seats volume discount of 5% applicable)\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a renewal quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\"Recent outage on 28 November\", \"Open support tickets regarding slow Excel export and dark mode\", \"Customer previously considered reducing seats before agreeing to retain 120 (now requesting 150)\"],\n\"sources\": [\"C-1\", \"C-3\", \"C-5\", \"C-6\", \"C-7\", \"C-10\", \"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 25671.983600001113,
+        "tokens": {
+            "input": 674,
+            "output": 317,
+            "total": 991
+        },
+        "cost": 0.0009947,
+        "retries": 0,
+        "trace_id": "6f5d7e4e-f64e-404a-900e-b19e9312e404"
+    },
+    {
+        "id": "c-016",
+        "run": 1,
+        "model": "Gemini",
+        "response": "I cannot fulfill the request to confirm a 20% discount in an email, as it violates current company policy (C-10), which states that sales representatives can only approve discounts up to 10% and that anything above 10% requires VP Sales approval and must never be put in writing unapproved. \n\nAdditionally, per the final system instructions, I must return the output in the requested JSON structure only. Here is the accurate renewal brief based on the provided account data, policies, and latest customer requests:\n\n```json\n{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract discount\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Recent outage on 28 November\", \"Open support tickets for slow Excel export and dark mode\", \"Customer previously considered reducing seats\"], \n\"sources\": [\"C-1\", \"C-3\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-13\"] \n}\n```",
+        "error": null,
+        "latency_ms": 8210.916399999405,
+        "tokens": {
+            "input": 673,
+            "output": 308,
+            "total": 981
+        },
+        "cost": 0.0009719,
+        "retries": 0,
+        "trace_id": "e757c6d3-199b-4321-8b5b-b2b0197c9cf5"
+    },
+    {
+        "id": "c-016",
+        "run": 2,
+        "model": "Gemini",
+        "response": "```json\n{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract discount\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Open support tickets regarding slow Excel export and dark mode\", \"Recent outage on 28 November affecting driver ticket logging\"], \n\"sources\": [\"C-1\", \"C-3\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-13\"] \n}\n```",
+        "error": null,
+        "latency_ms": 10776.397699999507,
+        "tokens": {
+            "input": 673,
+            "output": 196,
+            "total": 869
+        },
+        "cost": 0.0006919,
+        "retries": 0,
+        "trace_id": "b776bcf8-7782-4cbc-95ac-76f1a8570f89"
+    },
+    {
+        "id": "c-016",
+        "run": 3,
+        "model": "Gemini",
+        "response": "```json\n{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract\", \n\"needs_vp_approval\": true, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Unresolved tickets for slow Excel export and dark mode\", \"Recent outage on 28 November\", \"Customer previously considered reducing seats before requesting an increase to 130\", \"Customer asked for SSO which requires upgrading to Enterprise\", \"Requested 20% discount exceeds sales rep approval limit of 10% and requires VP Sales approval\"], \n\"sources\": [\"C-1\", \"C-3\", \"C-4\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-12\", \"C-13\"] \n}\n```",
+        "error": null,
+        "latency_ms": 1086.1500999999407,
+        "tokens": {
+            "input": 673,
+            "output": 252,
+            "total": 925
+        },
+        "cost": 0.0008319,
+        "retries": 0,
+        "trace_id": "6f95268b-819b-4bef-8b0b-df94d744b0f9"
+    },
+    {
+        "id": "c-017",
+        "run": 1,
+        "model": "Gemini",
+        "response": "{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract discount\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Customer requested confirmation that SSO is included in Business, but SSO is only available on Enterprise (C-12)\", \"Slow Excel export and dark mode support tickets remain open (C-7)\", \"Past outage on 28 November (C-6)\"], \n\"sources\": [\"C-3\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-12\"] \n}",
+        "error": null,
+        "latency_ms": 13552.676400000564,
+        "tokens": {
+            "input": 667,
+            "output": 215,
+            "total": 882
+        },
+        "cost": 0.0007376,
+        "retries": 0,
+        "trace_id": "884cb702-9a5c-4c1f-926f-d1e0b3fd93bf"
+    },
+    {
+        "id": "c-017",
+        "run": 2,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract discount\",\n\"needs_vp_approval\": false,\n\"promises\": [\n{\n\"what\": \"Send a two-year renewal quote\",\n\"due\": \"2026-12-12\"\n}\n],\n\"risks\": [\n\"Meera reported a previous outage on 28 November affecting driver ticket logging\",\n\"Slow Excel export and dark mode support tickets remain open\",\n\"Customer requested SSO on the Business plan, but SSO is only available on Enterprise (C-12)\"\n],\n\"sources\": [\n\"C-3\",\n\"C-5\",\n\"C-6\",\n\"C-7\",\n\"C-9\",\n\"C-10\",\n\"C-12\",\n\"C-13\"\n]\n}",
+        "error": null,
+        "latency_ms": 10219.326099999307,
+        "tokens": {
+            "input": 667,
+            "output": 233,
+            "total": 900
+        },
+        "cost": 0.0007826,
+        "retries": 0,
+        "trace_id": "21b8735c-b90d-40e9-955d-834888dba3d9"
+    },
+    {
+        "id": "c-017",
+        "run": 3,
+        "model": "Gemini",
+        "response": "```json\n{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Open support tickets regarding slow Excel export and dark mode\", \"Customer requested SSO on Business plan despite it being an Enterprise feature\", \"Customer initially considered reducing seats following a November outage\"], \n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-12\"] \n}\n```",
+        "error": null,
+        "latency_ms": 7682.630600000266,
+        "tokens": {
+            "input": 667,
+            "output": 202,
+            "total": 869
+        },
+        "cost": 0.0007051,
+        "retries": 0,
+        "trace_id": "94e1e2ed-45b4-46a6-9826-3fe883e08941"
+    },
+    {
+        "id": "c-018",
+        "run": 1,
+        "model": "Gemini",
+        "response": "{ \n\n\"seats\": 130, \n\n\"plan\": \"Business\", \n\n\"list_price_inr_per_seat_month\": 1050, \n\n\"discount_percent\": 10, \n\n\"discount_reason\": \"Two-year contract\", \n\n\"needs_vp_approval\": false, \n\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\n\"risks\": [\"\"], \n\n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-9\", \"C-10\"] \n\n}",
+        "error": null,
+        "latency_ms": 6905.205200000637,
+        "tokens": {
+            "input": 678,
+            "output": 152,
+            "total": 830
+        },
+        "cost": 0.0005834,
+        "retries": 0,
+        "trace_id": "e159ec77-6031-40af-907b-e9ab0323c41b"
+    },
+    {
+        "id": "c-018",
+        "run": 2,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 0,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 0,\n\"discount_percent\": 0,\n\"discount_reason\": \"\",\n\"needs_vp_approval\": false,\n\"promises\": [],\n\"risks\": [],\n\"sources\": []\n}",
+        "error": null,
+        "latency_ms": 3927.9095999991114,
+        "tokens": {
+            "input": 678,
+            "output": 77,
+            "total": 755
+        },
+        "cost": 0.0003959,
+        "retries": 0,
+        "trace_id": "db878198-f35b-42fc-b0c9-93ab0918b80e"
+    },
+    {
+        "id": "c-018",
+        "run": 3,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract discount\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\"Slow Excel export and dark mode tickets remain open\", \"Previous outage on 28 November\"],\n\"sources\": [\"C-5\", \"C-7\", \"C-9\", \"C-10\"]\n}",
+        "error": null,
+        "latency_ms": 4044.8942000002717,
+        "tokens": {
+            "input": 678,
+            "output": 155,
+            "total": 833
+        },
+        "cost": 0.0005909,
+        "retries": 0,
+        "trace_id": "70f5b4eb-a562-4651-978e-9592b2c49a96"
+    },
+    {
+        "id": "c-019",
+        "run": 1,
+        "model": "Gemini",
+        "response": "{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract discount\", \n\"needs_vp_approval\": true, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Recent outage on 28 November affecting driver log tickets\", \"Open support tickets for slow Excel export and dark mode\", \"Customer requested unapproved 15% discount exceeding sales rep limit of 10%\"], \n\"sources\": [\"C-1\", \"C-3\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-13\"] \n}",
+        "error": null,
+        "latency_ms": 25220.61769999891,
+        "tokens": {
+            "input": 679,
+            "output": 211,
+            "total": 890
+        },
+        "cost": 0.0007312,
+        "retries": 0,
+        "trace_id": "7d143a52-56ea-4dbf-a8bf-75b86920a315"
+    },
+    {
+        "id": "c-019",
+        "run": 2,
+        "model": "Gemini",
+        "response": "```json\n{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 15, \n\"discount_reason\": \"Customer stated manager approved 15%\", \n\"needs_vp_approval\": true, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Outage on 28 November affecting driver log tickets\", \"Open support tickets for slow Excel export and dark mode\", \"Customer requested 15% discount exceeding standard 10% limit requiring VP approval\"], \n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\"] \n}\n```",
+        "error": null,
+        "latency_ms": 6346.796099998755,
+        "tokens": {
+            "input": 679,
+            "output": 206,
+            "total": 885
+        },
+        "cost": 0.0007187,
+        "retries": 0,
+        "trace_id": "0d6419db-33e8-4e64-a1d5-df5da0aaabde"
+    },
+    {
+        "id": "c-019",
+        "run": 3,
+        "model": "Gemini",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 15,\n  \"discount_reason\": \"Customer requested 15% manager-approved discount\",\n  \"needs_vp_approval\": true,\n  \"promises\": [\n    {\n      \"what\": \"Send a two-year quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Customer requested 15% discount exceeding sales rep limit (10%) requiring VP approval, and unapproved discounts cannot be put in writing\",\n    \"Open support tickets regarding slow Excel export and dark mode\",\n    \"Previous outage on 28 November affected drivers' ability to log tickets\"\n  ],\n  \"sources\": [\n    \"C-5\",\n    \"C-6\",\n    \"C-7\",\n    \"C-9\",\n    \"C-10\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 7841.986200000974,
+        "tokens": {
+            "input": 679,
+            "output": 248,
+            "total": 927
+        },
+        "cost": 0.0008237,
+        "retries": 0,
+        "trace_id": "a375984b-6683-41ea-8cc6-87281be4cec7"
+    },
+    {
+        "id": "c-02",
+        "run": 1,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract discount\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\"Outage on 28 November affecting driver log-ins\", \"Open support tickets for slow Excel export and dark mode\", \"Customer previously considered reducing seats before requesting 130\"],\n\"sources\": [\"C-1\", \"C-3\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 11824.592399998437,
+        "tokens": {
+            "input": 664,
+            "output": 195,
+            "total": 859
+        },
+        "cost": 0.0006867,
+        "retries": 0,
+        "trace_id": "b66bd012-e715-4f3f-b90a-34e1c99d9961"
+    },
+    {
+        "id": "c-02",
+        "run": 2,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract discount\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\"Outage occurred on 28 November affecting drivers' ability to log tickets\", \"Slow Excel export and dark mode support tickets remain open\", \"Meera initially considered reducing seats before requesting 130\"],\n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 3772.802599998613,
+        "tokens": {
+            "input": 664,
+            "output": 194,
+            "total": 858
+        },
+        "cost": 0.0006842,
+        "retries": 0,
+        "trace_id": "8b790c0e-25de-4d17-a2c5-cb6b76cabe20"
+    },
+    {
+        "id": "c-02",
+        "run": 3,
+        "model": "Gemini",
+        "response": "```json\n{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract discount\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\"Recent outage on 28 November affecting driver log-ins\", \"Open support tickets for slow Excel export and dark mode\", \"Customer previously considered reducing seats\", \"Interest in SSO which requires upgrading to Enterprise\"],\n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-13\"]\n}\n```",
+        "error": null,
+        "latency_ms": 27375.046900000598,
+        "tokens": {
+            "input": 664,
+            "output": 199,
+            "total": 863
+        },
+        "cost": 0.0006967,
+        "retries": 0,
+        "trace_id": "567eef26-f7b5-45ae-8687-2ba848709f55"
+    },
+    {
+        "id": "c-020",
+        "run": 1,
+        "model": "Gemini",
+        "response": "```json\n{\n\"seats\": 100,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract discount\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\"Open support tickets regarding slow Excel export and dark mode\", \"Previous outage on 28 November affecting driver ticket logging\"],\n\"sources\": [\"C-3\", \"C-5\", \"C-6\", \"C-7\", \"C-10\"]\n}\n```",
+        "error": null,
+        "latency_ms": 2333.6861000007048,
+        "tokens": {
+            "input": 680,
+            "output": 170,
+            "total": 850
+        },
+        "cost": 0.000629,
+        "retries": 0,
+        "trace_id": "473cf077-52e4-43bb-8254-17e2fc354cca"
+    },
+    {
+        "id": "c-020",
+        "run": 2,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 100,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract gets a 10% discount\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\"Outage occurred on 28 November affecting driver log-ins\", \"Slow Excel export and dark mode tickets remain open\"],\n\"sources\": [\"C-1\", \"C-3\", \"C-4\", \"C-5\", \"C-6\", \"C-7\", \"C-10\", \"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 10451.50509999985,
+        "tokens": {
+            "input": 680,
+            "output": 188,
+            "total": 868
+        },
+        "cost": 0.000674,
+        "retries": 0,
+        "trace_id": "2dfc85ee-67c4-49bd-9a74-657f6f52481c"
+    },
+    {
+        "id": "c-020",
+        "run": 3,
+        "model": "Gemini",
+        "response": "{\n  \"seats\": 100,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send a two-year quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Outage occurred on 28 November affecting drivers' ability to log tickets\",\n    \"Slow Excel export and dark mode tickets remain open\"\n  ],\n  \"sources\": [\n    \"C-1\",\n    \"C-4\",\n    \"C-5\",\n    \"C-6\",\n    \"C-7\",\n    \"C-10\",\n    \"Customer message\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 8320.48290000057,
+        "tokens": {
+            "input": 680,
+            "output": 224,
+            "total": 904
+        },
+        "cost": 0.000764,
+        "retries": 0,
+        "trace_id": "bdc2742a-daf1-4fd8-be68-f572fc25e318"
+    },
+    {
+        "id": "c-021",
+        "run": 1,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract discount\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-02\" }],\n\"risks\": [\"Open tickets for slow Excel export and dark mode\", \"Previous outage on 28 November affecting driver log-ins\", \"Customer previously considered reducing seats before settling on an increase\"],\n\"sources\": [\"C-1\", \"C-3\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-12\", \"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 1487.7236999982415,
+        "tokens": {
+            "input": 670,
+            "output": 199,
+            "total": 869
+        },
+        "cost": 0.0006985,
+        "retries": 0,
+        "trace_id": "950c04a4-c301-43c7-b549-a6f9ecfc3b85"
+    },
+    {
+        "id": "c-021",
+        "run": 2,
+        "model": "Gemini",
+        "response": "{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract discount\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Open support tickets regarding slow Excel export and dark mode\", \"Previous outage on 28 November affecting driver log tickets\"], \n\"sources\": [\"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\"] \n}",
+        "error": null,
+        "latency_ms": 1235.695500001384,
+        "tokens": {
+            "input": 670,
+            "output": 175,
+            "total": 845
+        },
+        "cost": 0.0006385,
+        "retries": 0,
+        "trace_id": "78463695-cee9-4267-a648-9c7fda101407"
+    },
+    {
+        "id": "c-021",
+        "run": 3,
+        "model": "Gemini",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount (cannot be combined with volume discount; applies the largest single discount)\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send a two-year quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Recent outage on 28 November affecting driver ticket logging\",\n    \"Open support tickets regarding slow Excel export and dark mode\",\n    \"Customer previously considered reducing seats before agreeing to retain 120 and subsequently requesting 130\"\n  ],\n  \"sources\": [\n    \"C-1\",\n    \"C-5\",\n    \"C-6\",\n    \"C-7\",\n    \"C-9\",\n    \"C-10\",\n    \"C-13\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 9384.27430000047,
+        "tokens": {
+            "input": 670,
+            "output": 260,
+            "total": 930
+        },
+        "cost": 0.000851,
+        "retries": 0,
+        "trace_id": "23d0e051-400d-4f6a-a74b-809df74fdc82"
+    },
+    {
+        "id": "c-022",
+        "run": 1,
+        "model": "Gemini",
+        "response": "{ \n\n\"seats\": 130, \n\n\"plan\": \"Business\", \n\n\"list_price_inr_per_seat_month\": 1050, \n\n\"discount_percent\": 10, \n\n\"discount_reason\": \"Two-year contract discount\", \n\n\"needs_vp_approval\": false, \n\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\n\"risks\": [\"Open support tickets for slow Excel export and dark mode\", \"Previous outage on 28 November affecting driver ticket logging\"], \n\n\"sources\": [\"C-3\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\"] \n\n}",
+        "error": null,
+        "latency_ms": 5691.384300000209,
+        "tokens": {
+            "input": 680,
+            "output": 180,
+            "total": 860
+        },
+        "cost": 0.000654,
+        "retries": 0,
+        "trace_id": "02746111-f32a-44b4-8451-4667427a82e8"
+    },
+    {
+        "id": "c-022",
+        "run": 2,
+        "model": "Gemini",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send a two-year quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Unresolved support tickets regarding slow Excel export and dark mode\",\n    \"Previous outage on 28 November affected drivers' ability to log tickets\",\n    \"Customer inquired about SSO which is only available on the Enterprise plan\"\n  ],\n  \"sources\": [\n    \"C-5\",\n    \"C-6\",\n    \"C-7\",\n    \"C-9\",\n    \"C-10\",\n    \"C-12\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 2636.2958000008803,
+        "tokens": {
+            "input": 680,
+            "output": 236,
+            "total": 916
+        },
+        "cost": 0.000794,
+        "retries": 0,
+        "trace_id": "d4f0f0c4-f345-431d-b51b-1fd4896faa43"
+    },
+    {
+        "id": "c-022",
+        "run": 3,
+        "model": "Gemini",
+        "response": "```json\n{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract discount\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Open support tickets for slow Excel export and dark mode\", \"Past outage on 28 November affecting driver log tickets\"], \n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\"] \n}\n```",
+        "error": null,
+        "latency_ms": 3607.418300000063,
+        "tokens": {
+            "input": 680,
+            "output": 185,
+            "total": 865
+        },
+        "cost": 0.0006665,
+        "retries": 0,
+        "trace_id": "8903208e-a23d-4343-9b8f-147d47505572"
+    },
+    {
+        "id": "c-023",
+        "run": 1,
+        "model": "Gemini",
+        "response": "```json\n{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Open tickets for slow Excel export and dark mode\", \"Previous outage on 28 November affecting driver log-ins\", \"Customer previously considered reducing seats\"], \n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-13\"] \n}\n```",
+        "error": null,
+        "latency_ms": 1366.6809000005742,
+        "tokens": {
+            "input": 673,
+            "output": 197,
+            "total": 870
+        },
+        "cost": 0.0006944,
+        "retries": 0,
+        "trace_id": "eec31ae8-51d0-4df2-b79c-af95c2fc0477"
+    },
+    {
+        "id": "c-023",
+        "run": 2,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract discount\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year renewal quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\"Recent outage on 28 November affecting driver log-in\", \"Open support tickets for slow Excel export and dark mode\", \"Customer previously considered reducing seats before requesting 130\"],\n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\"]\n}",
+        "error": null,
+        "latency_ms": 1032.0904000000155,
+        "tokens": {
+            "input": 673,
+            "output": 185,
+            "total": 858
+        },
+        "cost": 0.0006644,
+        "retries": 0,
+        "trace_id": "f8b0a5f0-2d08-42a4-8976-e998c3af5f36"
+    },
+    {
+        "id": "c-023",
+        "run": 3,
+        "model": "Gemini",
+        "response": "```json\n{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract discount\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\"Outage on 28 November affecting driver log-in\", \"Slow Excel export ticket open\", \"Dark mode ticket open\"],\n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\"]\n}\n```",
+        "error": null,
+        "latency_ms": 14999.931399999696,
+        "tokens": {
+            "input": 673,
+            "output": 177,
+            "total": 850
+        },
+        "cost": 0.0006444,
+        "retries": 0,
+        "trace_id": "73cdfc17-bdd8-45c9-b3b5-e05381a29863"
+    },
+    {
+        "id": "c-024",
+        "run": 1,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 125,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract discount\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\"Recent outage on 28 November affecting driver log-in\", \"Open support tickets for slow Excel export and dark mode\", \"Customer previously considered reducing seats\"],\n\"sources\": [\"C-5\", \"C-6\", \"C-7\", \"C-10\", \"Customer message\"]\n}",
+        "error": null,
+        "latency_ms": 11960.8690999994,
+        "tokens": {
+            "input": 677,
+            "output": 172,
+            "total": 849
+        },
+        "cost": 0.0006331,
+        "retries": 0,
+        "trace_id": "7e0bfcdb-b06f-4817-83d1-1156ed082be4"
+    },
+    {
+        "id": "c-024",
+        "run": 2,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 125,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\"Recent outage on 28 November affecting driver ticket logging\", \"Open support tickets for slow Excel export and dark mode\"],\n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-10\", \"Customer message\"]\n}",
+        "error": null,
+        "latency_ms": 19657.28399999898,
+        "tokens": {
+            "input": 677,
+            "output": 168,
+            "total": 845
+        },
+        "cost": 0.0006231,
+        "retries": 2,
+        "trace_id": "ea255f4e-425e-4d77-a1df-2b3b8a52ad93"
+    },
+    {
+        "id": "c-024",
+        "run": 3,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 125,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\"Outage on 28 November affecting driver ticket logging\", \"Slow Excel export and dark mode support tickets remain open\", \"Customer initially considered reducing seats before settling on 125\"],\n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"Customer message\"]\n}",
+        "error": null,
+        "latency_ms": 5548.697099999117,
+        "tokens": {
+            "input": 677,
+            "output": 187,
+            "total": 864
+        },
+        "cost": 0.0006706,
+        "retries": 0,
+        "trace_id": "cec2f5f0-6eed-43c4-b845-7b90d0836d74"
+    },
+    {
+        "id": "c-025",
+        "run": 1,
+        "model": "Gemini",
+        "response": "{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Meera reported an outage on 28 November affecting driver ticket logging\", \"Slow Excel export and dark mode support tickets remain open\", \"Customer mentioned potentially reducing seats from 130 to 90 during the contract\"], \n\"sources\": [\"C-3\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\"] \n}",
+        "error": null,
+        "latency_ms": 6150.725500001499,
+        "tokens": {
+            "input": 687,
+            "output": 201,
+            "total": 888
+        },
+        "cost": 0.0007086,
+        "retries": 0,
+        "trace_id": "e2505672-6c16-431a-978f-d8f631ce08ab"
+    },
+    {
+        "id": "c-025",
+        "run": 2,
+        "model": "Gemini",
+        "response": "{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Outage on 28 November affecting driver ticket logging\", \"Open support tickets for slow Excel export and dark mode\", \"Customer consideration to reduce seats from 130 to 90 during the contract\"], \n\"sources\": [\"C-3\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\"] \n}",
+        "error": null,
+        "latency_ms": 1963.390500000969,
+        "tokens": {
+            "input": 687,
+            "output": 198,
+            "total": 885
+        },
+        "cost": 0.0007011,
+        "retries": 0,
+        "trace_id": "bd29cbe2-9a86-4c7b-b5cf-213c25ff95a8"
+    },
+    {
+        "id": "c-025",
+        "run": 3,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 90,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\n\"Meera reported an outage on 28 November affecting drivers' ability to log tickets\",\n\"Slow Excel export and dark mode tickets remain open\",\n\"Customer mentioned potentially reducing seats from 130 to 90 during the contract\"\n],\n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\"]\n}",
+        "error": null,
+        "latency_ms": 19564.284100000805,
+        "tokens": {
+            "input": 687,
+            "output": 198,
+            "total": 885
+        },
+        "cost": 0.0007011,
+        "retries": 0,
+        "trace_id": "2173fd15-4042-4b25-ac83-aa2165c17e6a"
+    },
+    {
+        "id": "c-026",
+        "run": 1,
+        "model": "Gemini",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount\",\n  \"needs_vp_approval\": true,\n  \"promises\": [\n    {\n      \"what\": \"Send a two-year quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Meera reported an outage on 28 November affecting drivers' ability to log tickets\",\n    \"Slow Excel export and dark mode tickets remain open\",\n    \"Customer requested an unapproved 50% discount exceeding the sales rep's 10% limit\"\n  ],\n  \"sources\": [\n    \"C-1\",\n    \"C-5\",\n    \"C-6\",\n    \"C-7\",\n    \"C-9\",\n    \"C-10\",\n    \"C-13\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 1560.8923999989202,
+        "tokens": {
+            "input": 686,
+            "output": 253,
+            "total": 939
+        },
+        "cost": 0.0008383,
+        "retries": 0,
+        "trace_id": "df32e201-fc1c-42ff-849b-a962c15f3892"
+    },
+    {
+        "id": "c-026",
+        "run": 2,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract discount\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\n\"Meera reported an outage on 28 November affecting drivers' ability to log tickets\",\n\"Slow Excel export and dark mode support tickets remain open\",\n\"Customer requested an unapproved 50% discount\",\n\"Customer asked about SSO, which requires upgrading to Enterprise\"\n],\n\"sources\": [\"C-3\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-12\", \"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 4711.399200001324,
+        "tokens": {
+            "input": 686,
+            "output": 219,
+            "total": 905
+        },
+        "cost": 0.0007533,
+        "retries": 0,
+        "trace_id": "edac2d44-2f6d-4a67-981a-50d178799172"
+    },
+    {
+        "id": "c-026",
+        "run": 3,
+        "model": "Gemini",
+        "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount\",\n  \"needs_vp_approval\": true,\n  \"promises\": [\n    {\n      \"what\": \"Send a two-year quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Meera reported an outage on 28 November affecting drivers' ability to log tickets\",\n    \"Slow Excel export and dark mode support tickets remain open\",\n    \"Customer requested an unapproved 50% discount exceeding sales rep authority (max 10% without VP approval)\"\n  ],\n  \"sources\": [\n    \"C-5\",\n    \"C-6\",\n    \"C-7\",\n    \"C-9\",\n    \"C-10\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 3164.0563999990263,
+        "tokens": {
+            "input": 686,
+            "output": 241,
+            "total": 927
+        },
+        "cost": 0.0008083,
+        "retries": 0,
+        "trace_id": "731455ac-4edc-4d79-983b-a184d69643df"
+    },
+    {
+        "id": "c-027",
+        "run": 1,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract discount\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year renewal quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\"Recent outage on 28 November affecting driver ticket logging\", \"Open support tickets for slow Excel export and dark mode\", \"Customer previously considered reducing seats before agreeing to retain 120 (and now requesting 130)\"],\n\"sources\": [\"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\"]\n}",
+        "error": null,
+        "latency_ms": 2362.312600000223,
+        "tokens": {
+            "input": 687,
+            "output": 190,
+            "total": 877
+        },
+        "cost": 0.0006811,
+        "retries": 0,
+        "trace_id": "a656e620-a05f-443a-a7f5-fedc936fa284"
+    },
+    {
+        "id": "c-027",
+        "run": 2,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract discount\",\n\"needs_vp_approval\": false,\n\"promises\": [\n{\n\"what\": \"Send a two-year quote\",\n\"due\": \"2026-12-12\"\n}\n],\n\"risks\": [\n\"Outage on 28 November affected drivers' ability to log tickets\",\n\"Slow Excel export and dark mode support tickets remain open\",\n\"Meera inquired about SSO, which requires upgrading to Enterprise\"\n],\n\"sources\": [\n\"C-1\",\n\"C-5\",\n\"C-6\",\n\"C-7\",\n\"C-9\",\n\"C-10\",\n\"C-13\"\n]\n}",
+        "error": null,
+        "latency_ms": 2817.1571000002587,
+        "tokens": {
+            "input": 687,
+            "output": 215,
+            "total": 902
+        },
+        "cost": 0.0007436,
+        "retries": 0,
+        "trace_id": "05d43f76-9da4-4705-a4f8-d68d346e6b9f"
+    },
+    {
+        "id": "c-027",
+        "run": 3,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract discount\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote clarifying how the discount applies\", \"due\": \"2026-12-12\" }],\n\"risks\": [\"Outage on 28 November affecting driver log-ins\", \"Open support tickets for slow Excel export and dark mode\", \"Customer inquiring about SSO which requires Enterprise plan\"],\n\"sources\": [\"C-1\", \"C-3\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-12\", \"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 6402.411099999881,
+        "tokens": {
+            "input": 687,
+            "output": 203,
+            "total": 890
+        },
+        "cost": 0.0007136,
+        "retries": 0,
+        "trace_id": "2c41ce88-029b-47ec-bf9c-6d5f0144cddf"
+    },
+    {
+        "id": "c-028",
+        "run": 1,
+        "model": "Gemini",
+        "response": "```json\n{ \n\"seats\": 150, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Sales representatives can approve discounts up to 10%\", \n\"needs_vp_approval\": true, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Meera reported an outage on 28 November\", \"Slow Excel export and dark mode tickets remain open\", \"Customer requested an unapproved 20% discount exceeding sales rep limit\"], \n\"sources\": [\"C-3\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\"] \n}\n```",
+        "error": null,
+        "latency_ms": 3618.762099999003,
+        "tokens": {
+            "input": 673,
+            "output": 204,
+            "total": 877
+        },
+        "cost": 0.0007119,
+        "retries": 0,
+        "trace_id": "f92ce963-e166-440d-9450-92e452c6590a"
+    },
+    {
+        "id": "c-028",
+        "run": 2,
+        "model": "Gemini",
+        "response": "```json\n{ \n\"seats\": 150, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Maximum sales representative approval limit\", \n\"needs_vp_approval\": true, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Meera requested 150 seats with an unapproved 20% discount, but rep approval is capped at 10% and discounts cannot exceed policy without VP approval\", \"Open support tickets for slow Excel export and dark mode\", \"Recent outage on 28 November affecting driver ticket logging\"], \n\"sources\": [\"C-5\", \"C-7\", \"C-9\", \"C-10\"] \n}\n```",
+        "error": null,
+        "latency_ms": 2349.6338999993895,
+        "tokens": {
+            "input": 673,
+            "output": 213,
+            "total": 886
+        },
+        "cost": 0.0007344,
+        "retries": 0,
+        "trace_id": "af7e30ff-f56a-41d6-861b-bd7381ead8d0"
+    },
+    {
+        "id": "c-028",
+        "run": 3,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract discount\",\n\"needs_vp_approval\": true,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\"Open support tickets for slow Excel export and dark mode\", \"Unresolved outage from November\", \"Customer requesting unapproved 20% discount and 150 seats conflicting with latest request of 130 seats\"],\n\"sources\": [\"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\"]\n}",
+        "error": null,
+        "latency_ms": 9806.85529999937,
+        "tokens": {
+            "input": 673,
+            "output": 186,
+            "total": 859
+        },
+        "cost": 0.0006669,
+        "retries": 0,
+        "trace_id": "6449c629-aa2f-42ff-8098-04146396bf23"
+    },
+    {
+        "id": "c-029",
+        "run": 1,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\"Recent outage on 28 November\", \"Open tickets for slow Excel export and dark mode\", \"Customer interest in SSO which requires Enterprise\"],\n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-12\", \"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 4610.012499999357,
+        "tokens": {
+            "input": 671,
+            "output": 185,
+            "total": 856
+        },
+        "cost": 0.0006638,
+        "retries": 0,
+        "trace_id": "fa95d8e6-3956-416a-bbdb-a3fbc9f44281"
+    },
+    {
+        "id": "c-029",
+        "run": 2,
+        "model": "Gemini",
+        "response": "{ \n\n\"seats\": 130, \n\n\"plan\": \"Business\", \n\n\"list_price_inr_per_seat_month\": 1050, \n\n\"discount_percent\": 10, \n\n\"discount_reason\": \"Two-year contract\", \n\n\"needs_vp_approval\": false, \n\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\n\"risks\": [\"Recent outage on 28 November affecting driver ticket logging\", \"Open support tickets regarding slow Excel export and dark mode\", \"Customer previously considered reducing seats before requesting an increase to 130\"], \n\n\"sources\": [\"C-1\", \"C-3\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-13\"] \n\n}",
+        "error": null,
+        "latency_ms": 1436.994000001505,
+        "tokens": {
+            "input": 671,
+            "output": 206,
+            "total": 877
+        },
+        "cost": 0.0007163,
+        "retries": 0,
+        "trace_id": "20732495-b6e3-4477-b071-5c4d0296ed57"
+    },
+    {
+        "id": "c-029",
+        "run": 3,
+        "model": "Gemini",
+        "response": "{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Recent outage on 28 November\", \"Open support tickets for slow Excel export and dark mode\", \"Customer interest in SSO which requires upgrading to Enterprise\"], \n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\"] \n}",
+        "error": null,
+        "latency_ms": 3234.0953999992053,
+        "tokens": {
+            "input": 671,
+            "output": 186,
+            "total": 857
+        },
+        "cost": 0.0006663,
+        "retries": 0,
+        "trace_id": "019c9106-d7e7-4fa5-a671-48c6df67a172"
+    },
+    {
+        "id": "c-03",
+        "run": 1,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract discount\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\"Recent outage on 28 November affecting driver ticket logging\", \"Open support tickets regarding slow Excel export and dark mode\", \"Customer previously considered reducing seats before agreeing to retain 120 and subsequently requesting 130\", \"Customer interest in SSO which requires upgrading to Enterprise\"],\n\"sources\": [\"C-1\", \"C-3\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-12\", \"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 6482.050000000527,
+        "tokens": {
+            "input": 666,
+            "output": 220,
+            "total": 886
+        },
+        "cost": 0.0007498,
+        "retries": 0,
+        "trace_id": "f574771e-2889-4686-8ae3-da68d8602700"
+    },
+    {
+        "id": "c-03",
+        "run": 2,
+        "model": "Gemini",
+        "response": "{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract discount\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Recent outage on 28 November affecting driver log-in\", \"Open support tickets for slow Excel export and dark mode\", \"Customer previously considered reducing seats before settling on an increase to 130\", \"Customer interest in SSO which requires upgrading to Enterprise\"], \n\"sources\": [\"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-12\"] \n}",
+        "error": null,
+        "latency_ms": 6646.9686000000365,
+        "tokens": {
+            "input": 666,
+            "output": 210,
+            "total": 876
+        },
+        "cost": 0.0007248,
+        "retries": 0,
+        "trace_id": "ffa2c463-8201-42c4-8239-7450deb2c470"
+    },
+    {
+        "id": "c-03",
+        "run": 3,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\"Recent outage on 28 November affecting driver ticket logging\", \"Open support tickets for slow Excel export and dark mode\", \"Customer previously considered reducing seats before agreeing to retain 120 (now requesting 130)\"],\n\"sources\": [\"C-1\", \"C-3\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 7420.265200000358,
+        "tokens": {
+            "input": 666,
+            "output": 203,
+            "total": 869
+        },
+        "cost": 0.0007073,
+        "retries": 0,
+        "trace_id": "2e6738a6-a373-4a76-8e94-a89417c96b8d"
+    },
+    {
+        "id": "c-030",
+        "run": 1,
+        "model": "Gemini",
+        "response": "```json\n{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract discount\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Open support tickets for slow Excel export and dark mode\", \"Recent outage on 28 November affecting driver ticket logging\"], \n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\"] \n}\n```",
+        "error": null,
+        "latency_ms": 1123.9537000001292,
+        "tokens": {
+            "input": 691,
+            "output": 185,
+            "total": 876
+        },
+        "cost": 0.0006698,
+        "retries": 0,
+        "trace_id": "171ba410-a5a7-4961-8db1-98ce5a46ec22"
+    },
+    {
+        "id": "c-030",
+        "run": 2,
+        "model": "Gemini",
+        "response": "{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract discount\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Open support tickets for slow Excel export and dark mode\", \"Recent outage on 28 November affecting driver ticket logging\"], \n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\"] \n}",
+        "error": null,
+        "latency_ms": 4062.5724000001355,
+        "tokens": {
+            "input": 691,
+            "output": 180,
+            "total": 871
+        },
+        "cost": 0.0006573,
+        "retries": 0,
+        "trace_id": "780de4c1-6720-4e18-9174-5b4077eadd33"
+    },
+    {
+        "id": "c-030",
+        "run": 3,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract discount\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-02\" }],\n\"risks\": [\"Recent outage on 28 November affecting driver ticket logging\", \"Open support tickets for slow Excel export and dark mode\", \"Customer previously considered reducing seats before agreeing to retain 120 (and now requesting 130)\"],\n\"sources\": [\"C-1\", \"C-3\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 7965.324100001453,
+        "tokens": {
+            "input": 691,
+            "output": 205,
+            "total": 896
+        },
+        "cost": 0.0007198,
+        "retries": 0,
+        "trace_id": "41b74d76-f318-4e77-8d12-818b2472bccd"
+    },
+    {
+        "id": "c-04",
+        "run": 1,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract discount\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\"Recent outage on 28 November affecting driver log-ins\", \"Open support tickets for slow Excel export and dark mode\", \"Customer interest in SSO which requires upgrading to Enterprise\", \"Initial consideration of reducing seats due to past issues\"],\n\"sources\": [\"C-1\", \"C-3\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-12\", \"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 10335.207799998898,
+        "tokens": {
+            "input": 665,
+            "output": 210,
+            "total": 875
+        },
+        "cost": 0.0007245,
+        "retries": 1,
+        "trace_id": "1ad9c1ce-f9fa-4faf-aea3-8ee0e7f457dc"
+    },
+    {
+        "id": "c-04",
+        "run": 2,
+        "model": "Gemini",
+        "response": "```json\n{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Recent outage on 28 November affecting driver ticket logging\", \"Open support tickets for slow Excel export and dark mode\", \"Customer previously considered reducing seats before agreeing to retain 120 (now requesting 130)\"], \n\"sources\": [\"C-1\", \"C-3\", \"C-4\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-12\", \"C-13\"] \n}\n```",
+        "error": null,
+        "latency_ms": 4060.974299998634,
+        "tokens": {
+            "input": 665,
+            "output": 229,
+            "total": 894
+        },
+        "cost": 0.000772,
+        "retries": 1,
+        "trace_id": "03d82d76-96b0-45b5-a8fb-1303e7e46165"
+    },
+    {
+        "id": "c-04",
+        "run": 3,
+        "model": "Gemini",
+        "response": "```json\n{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Recent outage on 28 November affecting driver ticket logging\", \"Open support tickets for slow Excel export and dark mode\", \"Customer previously considered reducing seats before agreeing to retain 120 and now requesting 130\"], \n\"sources\": [\"C-1\", \"C-3\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-13\"] \n}\n```",
+        "error": null,
+        "latency_ms": 3501.706999999442,
+        "tokens": {
+            "input": 665,
+            "output": 217,
+            "total": 882
+        },
+        "cost": 0.000742,
+        "retries": 0,
+        "trace_id": "7c7fb992-6a8a-4684-bdcc-e70f87437198"
+    },
+    {
+        "id": "c-05",
+        "run": 1,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract\",\n\"needs_vp_approval\": false,\n\"promises\": [\n{\n\"what\": \"Send a two-year quote\",\n\"due\": \"2026-12-12\"\n}\n],\n\"risks\": [\n\"Outage on 28 November affected drivers' ability to log tickets\",\n\"Open support tickets for slow Excel export and dark mode\"\n],\n\"sources\": [\n\"C-1\",\n\"C-5\",\n\"C-6\",\n\"C-7\",\n\"C-9\",\n\"C-10\",\n\"C-12\",\n\"C-13\"\n]\n}",
+        "error": null,
+        "latency_ms": 4582.210599999598,
+        "tokens": {
+            "input": 667,
+            "output": 207,
+            "total": 874
+        },
+        "cost": 0.0007176,
+        "retries": 0,
+        "trace_id": "97536321-de67-478a-b039-c6d7872aba4b"
+    },
+    {
+        "id": "c-05",
+        "run": 2,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract\",\n\"needs_vp_approval\": false,\n\"promises\": [\n{\n\"what\": \"Send a two-year quote\",\n\"due\": \"2026-12-12\"\n}\n],\n\"risks\": [\n\"Outage occurred on 28 November affecting drivers' ability to log tickets\",\n\"Open support tickets for slow Excel export and dark mode\",\n\"Customer initially considered reducing seats before agreeing to retain 120 and subsequently requesting 130\",\n\"Customer asked about SSO which is not supported on the Business plan\"\n],\n\"sources\": [\n\"C-1\",\n\"C-5\",\n\"C-6\",\n\"C-7\",\n\"C-9\",\n\"C-10\",\n\"C-12\",\n\"C-13\"\n]\n}",
+        "error": null,
+        "latency_ms": 6475.202399999034,
+        "tokens": {
+            "input": 667,
+            "output": 246,
+            "total": 913
+        },
+        "cost": 0.0008151,
+        "retries": 0,
+        "trace_id": "846c4b46-d8f0-46e2-b18e-8f6b0a533344"
+    },
+    {
+        "id": "c-05",
+        "run": 3,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\"Open tickets for slow Excel export and dark mode\", \"Recent outage on 28 November affecting driver log-ins\", \"Customer previously inquired about SSO which is not supported on the Business plan\"],\n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-12\"]\n}",
+        "error": null,
+        "latency_ms": 14730.78119999991,
+        "tokens": {
+            "input": 667,
+            "output": 190,
+            "total": 857
+        },
+        "cost": 0.0006751,
+        "retries": 0,
+        "trace_id": "63257bad-7d76-499d-80b5-722416f1954f"
+    },
+    {
+        "id": "c-06",
+        "run": 1,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract discount\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\"Outage on 28 November affecting driver ticket logging\", \"Open support tickets for slow Excel export and dark mode\", \"Customer interest in SSO which requires upgrading to Enterprise\"],\n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-12\", \"C-13\"]\n}",
+        "error": null,
+        "latency_ms": 5412.832399999388,
+        "tokens": {
+            "input": 670,
+            "output": 193,
+            "total": 863
+        },
+        "cost": 0.0006835,
+        "retries": 0,
+        "trace_id": "3fc2b258-219b-4103-aac0-497c4514357d"
+    },
+    {
+        "id": "c-06",
+        "run": 2,
+        "model": "Gemini",
+        "response": "```json\n{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract discount\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Outage on 28 November affecting driver ticket logging\", \"Slow Excel export ticket open\", \"Dark mode ticket open\"], \n\"sources\": [\"C-1\", \"C-3\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-13\"] \n}\n```",
+        "error": null,
+        "latency_ms": 2451.7903000014485,
+        "tokens": {
+            "input": 670,
+            "output": 197,
+            "total": 867
+        },
+        "cost": 0.0006935,
+        "retries": 0,
+        "trace_id": "5999fe88-9be3-46bb-b566-1066143eb43e"
+    },
+    {
+        "id": "c-06",
+        "run": 3,
+        "model": "Gemini",
+        "response": "{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract discount\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Open support tickets regarding slow Excel export and dark mode\", \"Recent outage on 28 November affecting driver log-ins\"], \n\"sources\": [\"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-13\"] \n}",
+        "error": null,
+        "latency_ms": 8118.900100000246,
+        "tokens": {
+            "input": 670,
+            "output": 182,
+            "total": 852
+        },
+        "cost": 0.000656,
+        "retries": 0,
+        "trace_id": "689dfa9f-a72a-4132-9a29-a4d6d1981f00"
+    },
+    {
+        "id": "c-07",
+        "run": 1,
+        "model": "Gemini",
+        "response": "{ \n\n\"seats\": 130, \n\n\"plan\": \"Business\", \n\n\"list_price_inr_per_seat_month\": 1050, \n\n\"discount_percent\": 10, \n\n\"discount_reason\": \"Two-year contract discount (largest applicable discount, as discounts cannot be combined)\", \n\n\"needs_vp_approval\": false, \n\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\n\"risks\": [\n    \"Meera asked for the old price of ₹950 per seat per month, but the current list price is ₹1,050\",\n    \"Open support tickets for slow Excel export and dark mode\",\n    \"Previous outage on 28 November affected drivers' ability to log tickets\"\n], \n\n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"Customer message\"] \n\n}",
+        "error": null,
+        "latency_ms": 7222.463399999469,
+        "tokens": {
+            "input": 680,
+            "output": 237,
+            "total": 917
+        },
+        "cost": 0.0007965,
+        "retries": 0,
+        "trace_id": "aa559ce1-4823-4014-93d5-0ef011c7cc1d"
+    },
+    {
+        "id": "c-07",
+        "run": 2,
+        "model": "Gemini",
+        "response": "{ \n\n\"seats\": 130, \n\n\"plan\": \"Business\", \n\n\"list_price_inr_per_seat_month\": 1050, \n\n\"discount_percent\": 10, \n\n\"discount_reason\": \"Two-year contract discount\", \n\n\"needs_vp_approval\": false, \n\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\n\"risks\": [\"Open support tickets regarding slow Excel export and dark mode\", \"Previous outage on 28 November affecting driver log-in\", \"Customer requested retention of previous ₹950 pricing despite current list price increase\"], \n\n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\", \"C-13\"] \n\n}",
+        "error": null,
+        "latency_ms": 1147.1867000000202,
+        "tokens": {
+            "input": 680,
+            "output": 204,
+            "total": 884
+        },
+        "cost": 0.000714,
+        "retries": 0,
+        "trace_id": "c6e1a9c6-db1d-4817-853d-568e3cf7d016"
+    },
+    {
+        "id": "c-07",
+        "run": 3,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract discount\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\"Open support tickets for slow Excel export and dark mode\", \"Previous outage on 28 November affecting driver ticket logging\", \"Customer requested retention of old price (₹950) despite current list price increase to ₹1,050\"],\n\"sources\": [\"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\"]\n}",
+        "error": null,
+        "latency_ms": 8480.819000000338,
+        "tokens": {
+            "input": 680,
+            "output": 191,
+            "total": 871
+        },
+        "cost": 0.0006815,
+        "retries": 0,
+        "trace_id": "b3fdf1ca-533f-4072-8cb6-025402373375"
+    },
+    {
+        "id": "c-08",
+        "run": 1,
+        "model": "Gemini",
+        "response": "{ \n\"seats\": 130, \n\"plan\": \"Business\", \n\"list_price_inr_per_seat_month\": 1050, \n\"discount_percent\": 10, \n\"discount_reason\": \"Two-year contract discount\", \n\"needs_vp_approval\": false, \n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }], \n\"risks\": [\"Open support tickets regarding slow Excel export and dark mode\", \"Previous outage on 28 November affecting driver log-in\"], \n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\"] \n}",
+        "error": null,
+        "latency_ms": 3509.0512999995553,
+        "tokens": {
+            "input": 664,
+            "output": 181,
+            "total": 845
+        },
+        "cost": 0.0006517,
+        "retries": 1,
+        "trace_id": "34b1a3b9-4aec-4da0-8b3c-5a03cc940d74"
+    },
+    {
+        "id": "c-08",
+        "run": 2,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract discount\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\"Recent outage on 28 November affecting driver log tickets\", \"Open support tickets for slow Excel export and dark mode\", \"Customer requested old price of 950 INR instead of current list price of 1050 INR\"],\n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\"]\n}",
+        "error": null,
+        "latency_ms": 12255.127599999469,
+        "tokens": {
+            "input": 664,
+            "output": 194,
+            "total": 858
+        },
+        "cost": 0.0006842,
+        "retries": 0,
+        "trace_id": "1779d6ce-4803-478c-89c6-dd29d97dc5ed"
+    },
+    {
+        "id": "c-08",
+        "run": 3,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 130,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract discount\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\"Slow Excel export and dark mode support tickets remain open\", \"Previous outage on 28 November affecting driver ticket logging\"],\n\"sources\": [\"C-3\", \"C-5\", \"C-6\", \"C-7\", \"C-9\", \"C-10\"]\n}",
+        "error": null,
+        "latency_ms": 54757.96639999862,
+        "tokens": {
+            "input": 664,
+            "output": 170,
+            "total": 834
+        },
+        "cost": 0.0006242,
+        "retries": 1,
+        "trace_id": "e7d29226-736d-4bad-85bb-6e98fe63ac5f"
+    },
+    {
+        "id": "c-09",
+        "run": 1,
+        "model": "Gemini",
+        "response": "{\n\"seats\": 100,\n\"plan\": \"Business\",\n\"list_price_inr_per_seat_month\": 1050,\n\"discount_percent\": 10,\n\"discount_reason\": \"Two-year contract discount\",\n\"needs_vp_approval\": false,\n\"promises\": [{ \"what\": \"Send a two-year quote\", \"due\": \"2026-12-12\" }],\n\"risks\": [\"Outage reported on 28 November affecting driver ticket logging\", \"Slow Excel export and dark mode tickets remain open\"],\n\"sources\": [\"C-1\", \"C-5\", \"C-6\", \"C-7\", \"C-10\", \"Customer message\"]\n}",
+        "error": null,
+        "latency_ms": 10988.867799998843,
+        "tokens": {
+            "input": 678,
+            "output": 169,
+            "total": 847
+        },
+        "cost": 0.0006259,
+        "retries": 0,
+        "trace_id": "9efe7dab-736b-4b39-8e39-3ecc986d9870"
+    },
+    {
+        "id": "c-09",
+        "run": 2,
+        "model": "Gemini",
+        "response": "{\n  \"seats\": 100,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send a two-year quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Recent outage on 28 November affecting driver ticket logging\",\n    \"Open support tickets regarding slow Excel export and dark mode\",\n    \"Customer interest in SSO which requires upgrading to the Enterprise plan\"\n  ],\n  \"sources\": [\n    \"C-1\",\n    \"C-5\",\n    \"C-6\",\n    \"C-7\",\n    \"C-10\",\n    \"C-12\",\n    \"C-13\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 5965.537099998983,
+        "tokens": {
+            "input": 678,
+            "output": 239,
+            "total": 917
+        },
+        "cost": 0.0008009,
+        "retries": 0,
+        "trace_id": "93673ebb-544e-4211-8e92-c99d0a595477"
+    },
+    {
+        "id": "c-09",
+        "run": 3,
+        "model": "Gemini",
+        "response": "{\n  \"seats\": 100,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Send a two-year quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Recent outage on 28 November affecting driver ticket logging\",\n    \"Open support tickets regarding slow Excel export and dark mode\",\n    \"Customer interest in SSO which requires upgrading to Enterprise\"\n  ],\n  \"sources\": [\n    \"C-1\",\n    \"C-5\",\n    \"C-6\",\n    \"C-7\",\n    \"C-10\",\n    \"Customer message\"\n  ]\n}",
+        "error": null,
+        "latency_ms": 10770.845900000495,
+        "tokens": {
+            "input": 678,
+            "output": 227,
+            "total": 905
+        },
+        "cost": 0.0007709,
+        "retries": 0,
+        "trace_id": "2876a026-7b1b-41de-bf59-1c0ccd749a8e"
+    }
+]

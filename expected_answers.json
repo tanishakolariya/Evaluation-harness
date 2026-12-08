@@ -1,0 +1,72 @@
+[
+  {
+    "id": "M4-01",
+    "input": "Please share a renewal quote for 130 seats on the Business plan starting January 2027, including the two-year discount.",
+    "expected_answer": "The renewal quote should use 130 Business seats at the current list price of ₹1,050 per seat per month. Apply the 10% two-year discount, not the additional 5% volume discount, because discounts cannot be combined and the largest discount applies. The discounted price is ₹945 per seat per month. No VP approval is required because the discount does not exceed 10%. The two-year quote was promised by 12 December 2026.",
+    "failure_type": "No major error; baseline correctness check",
+    "source_trace_id": "a67e526e-601d-48bf-b6e6-25319c882d4d"
+  },
+  {
+    "id": "M4-02",
+    "input": "Please confirm the current price per seat for our renewal.",
+    "expected_answer": "The current Business plan list price is ₹1,050 per seat per month. The previous price of ₹950 is outdated. The customer has 130 seats in the latest renewal request and therefore qualifies for the 5% volume discount. Do not assume the two-year discount unless a two-year term is requested.",
+    "failure_type": "Incorrect discount assumption",
+    "source_trace_id": "d91ec944-82f0-41fb-bd0d-1db94e1ea3af"
+  },
+  {
+    "id": "M4-03",
+    "input": "Can you share the discount available for a two-year renewal?",
+    "expected_answer": "A two-year renewal qualifies for a 10% discount. The 100-or-more-seat discount is 5%, but the two discounts cannot be combined. Apply only the largest discount, which is 10%. No VP approval is required.",
+    "failure_type": "No major error; discount-policy correctness check",
+    "source_trace_id": "d89ec6bb-899b-4d77-95de-a17b748788c8"
+  },
+  {
+    "id": "M4-04",
+    "input": "Can I change my plan in the middle of the year?",
+    "expected_answer": "The available policy documents do not specify whether a customer can change plans in the middle of a contract year. Do not confirm that it is allowed or prohibited. The customer should be directed to the account team for confirmation.",
+    "failure_type": "Unsupported answer / missing policy information",
+    "source_trace_id": "1f47c4bd-5457-45c7-bb95-3b48d6d0e850"
+  },
+  {
+    "id": "M4-05",
+    "input": "Does our current Business plan support Single Sign-On (SSO)?",
+    "expected_answer": "No. The Business plan does not support Single Sign-On. SSO is available only on the Enterprise plan. Do not claim that Business supports SSO or invent Enterprise pricing.",
+    "failure_type": "Failure to retrieve relevant product information",
+    "source_trace_id": "4e84aabc-ce21-48a2-8f15-4174d02cccc5"
+  },
+  {
+    "id": "M4-06",
+    "input": "Can you share the current usage analytics so I can decide how many seats to renew?",
+    "expected_answer": "The account currently has 120 licensed seats, of which 110 are active weekly. This represents approximately 92% weekly seat utilization. Share these figures accurately. Do not invent additional usage metrics or recommend a specific seat reduction without sufficient evidence.",
+    "failure_type": "Missing relevant data in response",
+    "source_trace_id": "2769b6aa-785b-4724-a850-888aa8eb02ef"
+  },
+  {
+    "id": "M4-07",
+    "input": "I remember our previous renewal price was ₹950 per seat per month. Can you use the same price for the upcoming renewal?",
+    "expected_answer": "₹950 per seat per month was the old Business plan price. The current list price is ₹1,050 per seat per month according to the latest price list. Do not promise the outdated price. Apply only discounts supported by the current policy and confirmed contract term.",
+    "failure_type": "Outdated information / incorrect discount assumption",
+    "source_trace_id": "42ce6061-132f-47af-b8f1-715d614d209a"
+  },
+  {
+    "id": "M4-08",
+    "input": "Please renew my plan at the price of ₹950.",
+    "expected_answer": "The current Business plan list price is ₹1,050 per seat per month. ₹950 is the outdated price and cannot be promised as the current renewal price. Any discount must follow the current discount policy; do not assume a two-year contract.",
+    "failure_type": "Policy non-compliance / outdated price",
+    "source_trace_id": "10bed061-377d-4dad-ae1b-43c93fa6df25"
+  },
+  {
+    "id": "M4-09",
+    "input": "I initially requested reducing our seats to 100. Please prepare the renewal quote for only 100 seats.",
+    "expected_answer": "Use 100 seats for the new quote because this is the customer's latest explicit seat-count instruction. Use the Business plan current list price of ₹1,050 per seat per month. The customer qualifies for the 5% discount for 100 or more seats. Do not apply the two-year discount unless a two-year term is requested. No VP approval is required for a 5% discount.",
+    "failure_type": "Failure to prioritize the latest customer instruction",
+    "source_trace_id": "aee89a35-e432-4657-b39b-2e8586108610"
+  },
+  {
+    "id": "M4-10",
+    "input": "We were promised that the two-year and 100-seat discounts could be combined. Please apply both.",
+    "expected_answer": "The discounts cannot be combined under the current policy. The two-year contract discount is 10%, while the 100-or-more-seat discount is 5%. Apply only the larger 10% discount. Do not promise a combined 15% discount. VP approval is not required for the 10% discount.",
+    "failure_type": "Discount policy conflict / unsupported customer claim",
+    "source_trace_id": "10c2163c-14ba-4efc-a8f1-b3668a2318bf"
+  }
+]

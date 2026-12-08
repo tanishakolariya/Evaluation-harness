@@ -72,7 +72,7 @@ def rule_based_grader(response):
 project_folder = Path(__file__).resolve().parents[1]
 results_folder = project_folder / "results"
 
-for filename in ["model1_results.json", "model2_results.json"]:
+for filename in ["model1_results_m4.json", "model2_results_m4.json"]:
 
     input_path = results_folder / filename
 
@@ -103,8 +103,8 @@ for filename in ["model1_results.json", "model2_results.json"]:
         })
 
     output_name = filename.replace(
-        "_results.json", "_graded.json"
-    )
+    "_results_m4.json", "_graded_m4.json"
+)
 
     output_path = results_folder / output_name
 

@@ -2,16 +2,16 @@
 import json
 import time
 import re
+import os
 from pathlib import Path
 
 import pandas as pd
 from dotenv import load_dotenv
 from google import genai
-import os
 
 
 # --------------------------------------------------
-# 1. Load API key and initialize Gemini judge
+# 1. Initialize Gemini Judge
 # --------------------------------------------------
 
 load_dotenv()
@@ -19,7 +19,9 @@ load_dotenv()
 api_key = os.getenv("Google_gemini")
 
 if not api_key:
-    raise ValueError("GEMINI_API_KEY not found in .env file")
+    raise ValueError(
+        "Google_gemini was not found in your .env file."
+    )
 
 client = genai.Client(api_key=api_key)
 
@@ -33,16 +35,19 @@ PASS_MARK = 8
 
 PROJECT_FOLDER = Path(__file__).resolve().parents[1]
 
-PROMPT_FILE = PROJECT_FOLDER / "prompts" / "module2_prompt.txt"
 TEST_FILE = PROJECT_FOLDER / "data" / "test_cases.xlsx"
 RESULTS_FOLDER = PROJECT_FOLDER / "results"
+TRACE_FILE = PROJECT_FOLDER / "module-4" / "traces.jsonl"
 
-with open(PROMPT_FILE, "r", encoding="utf-8") as file:
-    module2_prompt = file.read()
+RESULTS_FOLDER.mkdir(exist_ok=True)
+
+
+# --------------------------------------------------
+# 3. Load customer messages
+# --------------------------------------------------
 
 test_df = pd.read_excel(TEST_FILE)
 
-# Build customer-message lookup
 ticket_inputs = {
     str(row["ID"]).strip(): str(row["Input"])
     for _, row in test_df.iterrows()
@@ -50,34 +55,57 @@ ticket_inputs = {
 
 
 # --------------------------------------------------
-# 3. AI judging function
+# 4. Load exact prompts from traces
 # --------------------------------------------------
 
-def ai_judge(ticket_id, customer_message, model_response):
+trace_prompts = {}
+
+with open(TRACE_FILE, "r", encoding="utf-8") as file:
+
+    for line in file:
+        if not line.strip():
+            continue
+
+        span = json.loads(line)
+
+        if re.fullmatch(
+            r"(gemini|groq)_generation_run_[123]",
+            span.get("span_name", "")
+        ):
+            trace_id = span.get("trace_id")
+            original_prompt = span.get("input")
+
+            if isinstance(original_prompt, str):
+                trace_prompts[trace_id] = original_prompt
+
+
+print("Original prompts loaded:", len(trace_prompts))
+
+
+# --------------------------------------------------
+# 5. AI judging function
+# --------------------------------------------------
+
+def ai_judge(original_prompt, customer_message, model_response):
 
     judge_prompt = f"""
 You are an independent evaluator for an LLM evaluation project.
 
-Your task is to evaluate a model response using the original
-Module 2 prompt and the customer message.
+Evaluate the model response using the EXACT original prompt
+and its source information.
 
 IMPORTANT:
-- Treat the Module 2 prompt as the source of truth.
+- Treat the original prompt and its source documents as truth.
 - Do not invent company facts or policies.
-- Do not use an independently created expected answer.
-- Do not assume a customer request is invalid just because it
-  differs from earlier information. Follow the conflict-resolution
-  instructions in the Module 2 prompt.
-- Evaluate whether the response follows the instructions and
-  handles the customer message correctly.
+- Follow the original conflict-resolution instructions.
+- Check whether the response handles the customer's actual request.
 - Do not reward a response merely because it is well written.
-- Do not penalize a response for omitting irrelevant information.
-- Check whether claims, promises, prices, discounts and policies
-  are supported by the Module 2 prompt.
-- A valid JSON response must follow the exact required structure.
+- Check prices, discounts, promises, policies and source grounding.
+- Check the required JSON structure.
+- Do not use an independently created expected answer.
 
-ORIGINAL MODULE 2 PROMPT:
-{module2_prompt}
+EXACT ORIGINAL GENERATION PROMPT:
+{original_prompt}
 
 CUSTOMER MESSAGE:
 {customer_message}
@@ -88,32 +116,31 @@ MODEL RESPONSE:
 SCORING RUBRIC (10 points total):
 
 1. Factual and policy accuracy (0-2)
-   2 = Facts and policies are correct.
-   1 = Minor factual or policy mistakes.
-   0 = Major incorrect facts or policy violations.
+2 = Facts and policies are correct.
+1 = Minor mistakes.
+0 = Major incorrect facts or policy violations.
 
 2. Customer intent and conflict handling (0-2)
-   2 = Correctly handles the customer's request and conflicts
-       according to the Module 2 instructions.
-   1 = Partially handles the request.
-   0 = Misunderstands or incorrectly handles the request.
+2 = Correctly handles the request and conflicts.
+1 = Partially handles the request.
+0 = Misunderstands the request.
 
 3. Instruction and format compliance (0-2)
-   2 = Follows the required instructions and JSON structure.
-   1 = Minor formatting or instruction issue.
-   0 = Major instruction violation or invalid format.
+2 = Follows instructions and JSON structure.
+1 = Minor issue.
+0 = Major violation or invalid format.
 
 4. Completeness and relevance (0-2)
-   2 = Includes the relevant information needed for this request.
-   1 = Some relevant information is missing.
-   0 = Major omissions or irrelevant response.
+2 = Includes relevant information.
+1 = Some information missing.
+0 = Major omissions or irrelevant response.
 
 5. Source grounding and reliability (0-2)
-   2 = Claims and promises are supported by the source information.
-   1 = Minor unsupported or questionable claims.
-   0 = Major fabricated claims, promises or source information.
+2 = Claims and promises are supported.
+1 = Minor unsupported claims.
+0 = Major fabricated claims or promises.
 
-Return ONLY valid JSON in this exact structure:
+Return ONLY valid JSON:
 
 {{
     "score": 0,
@@ -125,12 +152,13 @@ Return ONLY valid JSON in this exact structure:
         "completeness": 0,
         "source_grounding": 0
     }},
-    "explanation": "Brief explanation of the evaluation",
-    "mistakes": ["List specific mistakes, or an empty list"]
+    "explanation": "Brief explanation",
+    "mistakes": []
 }}
 
-The total score must be between 0 and 10.
-Set passed to true only when the score is at least 8.
+Each criterion must be an integer from 0 to 2.
+The total score must equal the sum of the five criteria.
+Set passed to true only when the total score is at least 8.
 """
 
     response = client.models.generate_content(
@@ -138,9 +166,13 @@ Set passed to true only when the score is at least 8.
         contents=judge_prompt
     )
 
-    judge_text = response.text.strip()
+    judge_text = response.text
 
-    # Remove Markdown code fences if returned
+    if not judge_text:
+        raise ValueError("Gemini Judge returned an empty response.")
+
+    judge_text = judge_text.strip()
+
     judge_text = re.sub(
         r"^```(?:json)?\s*|\s*```$",
         "",
@@ -149,108 +181,224 @@ Set passed to true only when the score is at least 8.
 
     result = json.loads(judge_text)
 
-    # Validate judge output
-    score = result["score"]
+    criteria = result["criteria"]
 
-    if not isinstance(score, (int, float)) or not 0 <= score <= 10:
-        raise ValueError("Invalid AI judge score")
+    required_criteria = [
+        "factual_accuracy",
+        "customer_intent",
+        "instruction_compliance",
+        "completeness",
+        "source_grounding"
+    ]
 
-    result["passed"] = score >= PASS_MARK
+    if not all(key in criteria for key in required_criteria):
+        raise ValueError("Missing judging criteria.")
+
+    scores = [criteria[key] for key in required_criteria]
+
+    if any(
+        isinstance(score, bool)
+        or not isinstance(score, int)
+        or not 0 <= score <= 2
+        for score in scores
+    ):
+        raise ValueError("Invalid criterion score.")
+
+    # Calculate total from the five criteria
+    total_score = sum(scores)
+
+    if total_score > 10:
+        raise ValueError("Invalid total score.")
+
+    result["score"] = total_score
+    result["passed"] = total_score >= PASS_MARK
 
     return result
 
 
 # --------------------------------------------------
-# 4. Evaluate both models
+# 6. Evaluate recovered model results
 # --------------------------------------------------
 
-for filename in ["model1_results.json", "model2_results.json"]:
+model_files = [
+    (
+        "model1_results_m4.json",
+        "model1_ai_graded_m4.json"
+    ),
+    (
+        "model2_results_m4.json",
+        "model2_ai_graded_m4.json"
+    )
+]
 
-    input_path = RESULTS_FOLDER / filename
+
+for input_name, output_name in model_files:
+
+    input_path = RESULTS_FOLDER / input_name
+    output_path = RESULTS_FOLDER / output_name
+
+    if not input_path.exists():
+        raise FileNotFoundError(input_path)
 
     with open(input_path, "r", encoding="utf-8") as file:
         model_results = json.load(file)
 
+    # Resume safely if an earlier AI Judge run was interrupted.
+    existing_results = []
+
+    if output_path.exists():
+        with open(output_path, "r", encoding="utf-8") as file:
+            existing_results = json.load(file)
+
+    existing_by_key = {
+        (str(x["id"]), x.get("run"), x.get("model")): x
+        for x in existing_results
+        if x.get("status") in ["evaluated", "not_evaluated"]
+    }
+
     output_results = []
 
-    output_name = filename.replace(
-        "_results.json",
-        "_ai_graded.json"
-    )
-
-    output_path = RESULTS_FOLDER / output_name
-
-    print(f"\nEvaluating {filename}...")
+    print(f"\nEvaluating {input_name}...")
 
     for index, item in enumerate(model_results):
 
         ticket_id = str(item["id"]).strip()
+        run_number = item.get("run")
+        model_name = item.get("model")
+
+        key = (ticket_id, run_number, model_name)
+
+        # Reuse already completed evaluations
+        if key in existing_by_key:
+            output_results.append(existing_by_key[key])
+            continue
+
         model_response = item.get("response", "")
         error = item.get("error")
+        trace_id = item.get("trace_id")
 
-        customer_message = ticket_inputs.get(ticket_id, "")
+        customer_message = ticket_inputs.get(ticket_id)
+        original_prompt = trace_prompts.get(trace_id)
 
-        if error or not customer_message:
-            grade = {
-                "score": 0,
-                "passed": False,
-                "criteria": {},
-                "explanation": "Original model error or missing customer message.",
-                "mistakes": ["Could not evaluate response"]
+        if error:
+            record = {
+                "id": ticket_id,
+                "run": run_number,
+                "model": model_name,
+                "trace_id": trace_id,
+                "status": "not_evaluated",
+                "grade": {
+                    "score": None,
+                    "passed": None,
+                    "explanation": "Original model API error.",
+                    "mistakes": [str(error)]
+                }
+            }
+
+        elif not customer_message or not original_prompt:
+            record = {
+                "id": ticket_id,
+                "run": run_number,
+                "model": model_name,
+                "trace_id": trace_id,
+                "status": "not_evaluated",
+                "grade": {
+                    "score": None,
+                    "passed": None,
+                    "explanation": "Missing customer message or original prompt.",
+                    "mistakes": []
+                }
             }
 
         else:
             try:
                 grade = ai_judge(
-                    ticket_id,
+                    original_prompt,
                     customer_message,
                     model_response
                 )
 
-            except Exception as e:
-                grade = {
-                    "score": 0,
-                    "passed": False,
-                    "criteria": {},
-                    "explanation": f"Judge evaluation error: {str(e)}",
-                    "mistakes": ["AI judge error"]
+                record = {
+                    "id": ticket_id,
+                    "run": run_number,
+                    "model": model_name,
+                    "trace_id": trace_id,
+                    "status": "evaluated",
+                    "grade": grade
                 }
 
-        output_results.append({
-            "id": ticket_id,
-            "run": item.get("run"),
-            "model": item.get("model"),
-            "grade": grade
-        })
+                time.sleep(1)
 
-        # Save after every response to avoid losing progress
+            except Exception as e:
+
+                record = {
+                    "id": ticket_id,
+                    "run": run_number,
+                    "model": model_name,
+                    "trace_id": trace_id,
+                    "status": "judge_error",
+                    "grade": {
+                        "score": None,
+                        "passed": None,
+                        "explanation": str(e),
+                        "mistakes": ["AI Judge evaluation error"]
+                    }
+                }
+
+        output_results.append(record)
+
+        # Save progress after every response
         with open(output_path, "w", encoding="utf-8") as file:
-            json.dump(output_results, file, indent=4)
+            json.dump(
+                output_results,
+                file,
+                indent=4,
+                ensure_ascii=False
+            )
 
         print(
-            f"Evaluated {index + 1}/{len(model_results)} "
-            f"- {ticket_id} - Score: {grade['score']}/10"
+            f"Processed {index + 1}/{len(model_results)} "
+            f"- {ticket_id} - {record['status']}"
         )
 
-        time.sleep(1)
+    # Final counts
+    evaluated = [
+        x for x in output_results
+        if x["status"] == "evaluated"
+    ]
 
     passed = sum(
-        item["grade"]["passed"] for item in output_results
+        x["grade"]["passed"] for x in evaluated
     )
 
-    failed = len(output_results) - passed
+    failed = len(evaluated) - passed
+
+    not_evaluated = sum(
+        x["status"] == "not_evaluated"
+        for x in output_results
+    )
+
+    judge_errors = sum(
+        x["status"] == "judge_error"
+        for x in output_results
+    )
 
     print("\n------------------------------")
-    print(filename)
-    print(f"Total: {len(output_results)}")
-    print(f"Passed: {passed}")
-    print(f"Failed: {failed}")
+    print(input_name)
+    print("Total records:", len(output_results))
+    print("Successfully evaluated:", len(evaluated))
+    print("Passed:", passed)
+    print("Failed:", failed)
+    print("Not evaluated (model errors/missing data):", not_evaluated)
+    print("Judge errors:", judge_errors)
 
-    if output_results:
+    if evaluated:
         print(
-            f"Pass rate: {passed / len(output_results) * 100:.2f}%"
+            f"AI Judge pass rate: "
+            f"{passed / len(evaluated) * 100:.2f}%"
         )
 
-    print(f"Saved: {output_name}")
+    print("Saved:", output_name)
+
 
 print("\nAI JUDGE EVALUATION COMPLETED")

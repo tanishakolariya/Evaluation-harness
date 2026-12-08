@@ -1,0 +1,9 @@
+C-5: Current Price List
+
+Business plan costs ₹1,050 per seat per month.
+
+A two-year contract receives a 10% discount.
+Customers with 100 or more seats receive a 5% discount.
+
+Discounts cannot be combined.
+Apply only the largest discount.
